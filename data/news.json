@@ -1,19 +1,59 @@
 {
-  "updated_at": "2026-12-23T05:59:54+00:00",
+  "updated_at": "2026-12-23T06:24:20+00:00",
   "edition_date": "2026-12-23",
   "feed_stats": {
     "total": 40,
-    "ok": 35,
-    "failed": 5
+    "ok": 34,
+    "failed": 6
   },
   "feeds_with_errors": [
-    "Heavy Metal Tours (Music): HTTP Error 429: Too Many Requests",
-    "Power Metal Releases (Music): HTTP Error 429: Too Many Requests",
-    "Republic World (World): HTTP Error 429: Too Many Requests",
     "Scroll.in (India): junk after document element: line 1020, column 0",
+    "The Indian Express (India): HTTP Error 403: Forbidden",
+    "The Indian Express: Business (Business): HTTP Error 403: Forbidden",
+    "The Indian Express: Science (Science): HTTP Error 403: Forbidden",
+    "The Indian Express: Tech (Technology): HTTP Error 403: Forbidden",
     "The New Indian Express: Bengaluru (Bengaluru): HTTP Error 404: Not Found"
   ],
   "items": [
+    {
+      "category": "Bengaluru",
+      "subregion": "Bengaluru",
+      "source": "Citizen Matters Bengaluru",
+      "title": "Bengaluru’s pothole reporting apps: Do they actually get roads fixed?",
+      "description": "Video: We put Bengaluru's grievance platforms to the test and found innumerable gaps between reporting a problem and making timely repairs.",
+      "link": "https://citizenmatters.in/bengalurus-pothole-reporting-apps-do-they-actually-get-roads-fixed",
+      "published": "2026-12-23T06:24+00:00",
+      "image": "https://citizenmatters.in/wp-content/uploads/2026/12/bengaluru-potholes-video-ganga-DEC2026.png",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 118.0
+    },
+    {
+      "category": "Bengaluru",
+      "subregion": "Bengaluru",
+      "source": "The Hindu: Bengaluru",
+      "title": "Kannada Cinema Roundtable: How was 2026 for Sandalwood?",
+      "description": "As we wind up 2026, The Hindu caught up with the achievers from Kannada cinema.",
+      "link": "https://www.thehindu.com/the-huddle/videos/kannada-cinema-roundtable-how-was-2026-for-sandalwood/article71847848.ece",
+      "published": "2026-12-23T06:19+00:00",
+      "image": "https://th-i.thgim.com/public/the-huddle/videos/s3jajs/article71847837.ece/alternates/LANDSCAPE_1200/Kannada-cinema-roundtable-2026-thumbnail.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.88
+    },
+    {
+      "category": "Bengaluru",
+      "subregion": "Bengaluru",
+      "source": "Times of India: Bengaluru",
+      "title": "Bengaluru man pays lakhs for premium sliding wardrobe doors and balcony doors, but interior designer keeps delaying installation for over a year and fails refund; consumer…",
+      "description": "A Bengaluru consumer commission ordered interior designer Samarth Goyal to refund Rs 4.53 lakh with six percent interest. Goyal had accepted payments for Aristo wardrobe doors and Veka balcony glass doors but did not install them. Customer Sadanand Hiremath said delays continued for over a year, despite repeated explanations involving…",
+      "link": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-man-pays-lakhs-for-premium-sliding-wardrobe-doors-and-balcony-doors-but-interior-designer-keeps-delaying-installation-for-over-a-year-and-fails-refund-consumer-commission-orders-rs-4-53-lakh-with-6-interest-and-rs-1-lakh-compensation/articleshow/136968271.cms",
+      "published": "2026-12-23T05:47+00:00",
+      "image": "https://static.toiimg.com/photo/msid-136968394,imgsize-2061753.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.14
+    },
     {
       "category": "Bengaluru",
       "subregion": "Bengaluru",
@@ -25,7 +65,7 @@
       "image": "https://static.toiimg.com/photo/msid-136970500,imgsize-827671.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.26
+      "score": 116.69
     },
     {
       "category": "Bengaluru",
@@ -38,7 +78,7 @@
       "image": "https://th-i.thgim.com/public/incoming/pxbytv/article71846625.ece/alternates/LANDSCAPE_1200/edtech%20Scaler.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.57
+      "score": 116.0
     },
     {
       "category": "Bengaluru",
@@ -51,7 +91,7 @@
       "image": "https://th-i.thgim.com/public/incoming/v11vvw/article71845826.ece/alternates/LANDSCAPE_1200/PTI12_11_2026_000277B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.22
+      "score": 115.65
     },
     {
       "category": "Bengaluru",
@@ -64,7 +104,7 @@
       "image": "https://static.toiimg.com/photo/msid-136968774,imgsize-104038.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.66
+      "score": 115.09
     },
     {
       "category": "Bengaluru",
@@ -77,7 +117,7 @@
       "image": "https://th-i.thgim.com/public/incoming/o3xaje/article71844806.ece/alternates/LANDSCAPE_1200/IMG_4058.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.49
+      "score": 114.92
     },
     {
       "category": "Bengaluru",
@@ -90,7 +130,7 @@
       "image": "https://th-i.thgim.com/public/life-and-style/fashion/7ct7ff/article71844715.ece/alternates/LANDSCAPE_1200/Candid%20Keyboard%20Handover%20at%20Home.png",
       "tags": [],
       "also_covered_by": [],
-      "score": 112.44
+      "score": 111.87
     },
     {
       "category": "Bengaluru",
@@ -103,7 +143,7 @@
       "image": "https://th-i.thgim.com/public/incoming/y39292/article71846440.ece/alternates/LANDSCAPE_1200/2501_18_3_2026_12_32_34_3_IMG_3958.JPEG",
       "tags": [],
       "also_covered_by": [],
-      "score": 111.22
+      "score": 110.65
     },
     {
       "category": "Bengaluru",
@@ -116,7 +156,7 @@
       "image": "https://static.toiimg.com/photo/msid-136959731,imgsize-13479745.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 100.39
+      "score": 99.82
     },
     {
       "category": "Bengaluru",
@@ -129,7 +169,7 @@
       "image": "https://static.toiimg.com/photo/msid-47529300.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 96.87
+      "score": 96.3
     },
     {
       "category": "Bengaluru",
@@ -142,7 +182,7 @@
       "image": "https://static.toiimg.com/photo/msid-47529300.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 96.87
+      "score": 96.3
     },
     {
       "category": "Bengaluru",
@@ -155,7 +195,7 @@
       "image": "https://th-i.thgim.com/public/incoming/7ifwg5/article71845888.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_U1D7O07OT_R1599226700_3_239403d4-0bdc-4e6b-a509-b933e01b034c.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 96.64
+      "score": 96.07
     },
     {
       "category": "Bengaluru",
@@ -168,7 +208,7 @@
       "image": "https://th-i.thgim.com/public/incoming/bcexjt/article71845808.ece/alternates/LANDSCAPE_1200/IMG_bl01_counting_2_1_SPE0OSQ7.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 96.35
+      "score": 95.78
     },
     {
       "category": "Bengaluru",
@@ -181,7 +221,7 @@
       "image": "https://th-i.thgim.com/public/incoming/s14h6w/article71844186.ece/alternates/LANDSCAPE_1200/IMG_BG_HIGH_COURT_2020_1_1_CAGV1M34.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 96.13
+      "score": 95.55
     },
     {
       "category": "Bengaluru",
@@ -194,7 +234,7 @@
       "image": "https://th-i.thgim.com/public/incoming/vbceuy/article71844416.ece/alternates/LANDSCAPE_1200/IIMB-alumni-comG7JGJLBFQ.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 96.05
+      "score": 95.48
     },
     {
       "category": "Bengaluru",
@@ -207,64 +247,12 @@
       "image": "https://th-i.thgim.com/public/incoming/yfi4y8/article71845242.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-22%20at%2011.53.03.JPEG",
       "tags": [],
       "also_covered_by": [],
-      "score": 95.96
-    },
-    {
-      "category": "Bengaluru",
-      "subregion": "Bengaluru",
-      "source": "The Hindu: Bengaluru",
-      "title": "IIT graduate held in Bengaluru for growing ‘magic mushrooms’",
-      "description": "The accused was allegedly operating a narcotics production unit disguised as a commercial mushroom farm in Rajanakunte",
-      "link": "https://www.thehindu.com/news/cities/bangalore/iit-graduate-held-in-bengaluru-for-growing-magic-mushrooms/article71844702.ece",
-      "published": "2026-12-22T13:36+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/yi64nf/article71217068.ece/alternates/LANDSCAPE_1200/o-MAGIC-MUSHROOM-CLINICAL-TRIAL-facebook.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 95.06
-    },
-    {
-      "category": "Bengaluru",
-      "subregion": "Bengaluru",
-      "source": "The Hindu: Bengaluru",
-      "title": "Centre says 96 petrol samples from Karnataka meet Bureau of Indian Standards criteria amid ethanol controversy, State hits back",
-      "description": "The assessment covered 1,706 samples of ethanol-blended motor gasoline collected from retail outlets across 28 States. According to the Ministry, ethanol content across all the samples ranged between 19% and 21%, in accordance with the prescribed BIS specifications.",
-      "link": "https://www.thehindu.com/news/national/karnataka/centre-says-96-petrol-samples-from-karnataka-meet-bureau-of-indian-standards-standards-amid-ethanol-controversy-state-hits-back/article71844741.ece",
-      "published": "2026-12-22T13:28+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/wua3v0/article71845338.ece/alternates/LANDSCAPE_1200/ALL_4455.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 94.87
-    },
-    {
-      "category": "Bengaluru",
-      "subregion": "Bengaluru",
-      "source": "The Hindu: Bengaluru",
-      "title": "Bengaluru police bust illegal deer antler trade, seize 27 antlers",
-      "description": "The police seized 24 deer antlers and three antlers with skulls, along with two mobile phones allegedly used to contact potential buyers",
-      "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-police-bust-illegal-deer-antler-trade-seize-27-antlers/article71844944.ece",
-      "published": "2026-12-22T13:26+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/60r5yt/article71845331.ece/alternates/LANDSCAPE_1200/10237_25_1_2021_20_2_42_1_IMG_20210125_195454.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 94.81
+      "score": 95.39
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Centre and Wildlife Board give green signal to 2,000 MW Sharavathi Pumped Storage Project",
-      "description": "Officials in the department said that the project is expected to play a crucial role in meeting the State’s growing demand of electricity and Centre’s target of renewable energy sources.",
-      "link": "https://www.thehindu.com/news/national/karnataka/centre-and-wildlife-board-gives-green-signal-to-2000-mw-sharavathi-pumped-storage-project/article71846191.ece",
-      "published": "2026-12-23T04:49+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/2uwxfb/article71846646.ece/alternates/LANDSCAPE_1200/IMG_9911_11_2_2025_14_5__2_1_EAE06O4K.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.36
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
+      "source": "The Hindu: National",
       "title": "Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests",
       "description": "The resolution welcomed the reservation of 33% of seats for women in the Lok Sabha and State Assemblies, but rejected the 132nd Constitution Amendment Bill, 2026",
       "link": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
@@ -272,7 +260,7 @@
       "image": "https://th-i.thgim.com/public/incoming/emgwnz/article71844738.ece/alternates/LANDSCAPE_1200/Taken---AssemblG2DGVD51T.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.67
+      "score": 103.1
     },
     {
       "category": "India",
@@ -285,7 +273,7 @@
       "image": "https://static.toiimg.com/photo/msid-136966934,imgsize-169544.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 102.6
+      "score": 102.03
     },
     {
       "category": "India",
@@ -298,7 +286,7 @@
       "image": "https://static.toiimg.com/photo/msid-136959272,imgsize-148215.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 102.11
+      "score": 101.54
     },
     {
       "category": "India",
@@ -311,7 +299,7 @@
       "image": "https://static.toiimg.com/photo/msid-136958999,imgsize-131612.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 100.9
+      "score": 100.33
     },
     {
       "category": "India",
@@ -324,7 +312,7 @@
       "image": "https://static.toiimg.com/photo/msid-136959012,imgsize-295709.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 100.9
+      "score": 100.33
     },
     {
       "category": "India",
@@ -337,7 +325,7 @@
       "image": "https://static.toiimg.com/photo/msid-136958990,imgsize-255648.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 100.88
+      "score": 100.31
     },
     {
       "category": "India",
@@ -350,7 +338,7 @@
       "image": "https://static.toiimg.com/photo/msid-136958975,imgsize-877749.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 100.85
+      "score": 100.28
     },
     {
       "category": "India",
@@ -363,7 +351,7 @@
       "image": "https://static.toiimg.com/photo/msid-136958617,imgsize-952649.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 100.22
+      "score": 99.65
     },
     {
       "category": "India",
@@ -376,7 +364,7 @@
       "image": "https://static.toiimg.com/photo/msid-136958620,imgsize-332003.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 100.22
+      "score": 99.65
     },
     {
       "category": "India",
@@ -389,7 +377,7 @@
       "image": "https://static.toiimg.com/photo/msid-136958602,imgsize-66945.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 100.2
+      "score": 99.63
     },
     {
       "category": "India",
@@ -402,7 +390,20 @@
       "image": "https://th-i.thgim.com/public/incoming/z8lq6o/article71846000.ece/alternates/LANDSCAPE_1200/2303_22_12_2026_19_57_18_1_MPHDKMEETING.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 97.29
+      "score": 96.72
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: Karnataka",
+      "title": "Underground pipelines help Raichur farmers move away from water-intensive paddy",
+      "description": "What made the switch possible was replacing the conventional open field irrigation channels with a gravity-fed underground piped irrigation network",
+      "link": "https://www.thehindu.com/news/national/karnataka/underground-pipelines-help-raichur-farmers-move-away-from-water-intensive-paddy/article71831668.ece",
+      "published": "2026-12-22T15:04+00:00",
+      "image": "https://th-i.thgim.com/public/news/cities/bangalore/6q0tod/article71831662.ece/alternates/LANDSCAPE_1200/LPI%2019.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 96.54
     },
     {
       "category": "India",
@@ -417,22 +418,59 @@
       "also_covered_by": [
         "Republic World"
       ],
-      "score": 133.95
+      "score": 133.38
     },
     {
       "category": "India",
       "subregion": "India",
-      "source": "Times of India: India",
-      "title": "Lok Sabha will discuss tribal issues on Monday, Rajya Sabha a day later: Government to opposition",
-      "description": "All-Party Meeting Ahead of Parliament's Winter Session",
-      "link": "https://timesofindia.indiatimes.com/india/lok-sabha-will-discuss-tribal-issues-on-monday-rajya-sabha-a-day-later-government-to-opposition/articleshow/136965581.cms",
-      "published": "2026-12-22T23:43+00:00",
-      "image": "https://static.toiimg.com/photo/msid-136965644,imgsize-96136.cms",
+      "source": "The Hindu: National",
+      "title": "At least nine workers die of suffocation in Odisha’s Kandhamal district: Police",
+      "description": "The incident took place at Puruna Sahi in Baliguda when the workers, hailing from Nayagarh district, were sleeping in a house within Sarangada police station limits",
+      "link": "https://www.thehindu.com/news/national/odisha/workers-die-of-suffocation-in-odishas-kandhamal-district-updates/article71847840.ece",
+      "published": "2026-12-23T06:20+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/k1fbfj/article71847907.ece/alternates/LANDSCAPE_1200/iStock-1481903146.jpg",
       "tags": [],
-      "also_covered_by": [
-        "The Indian Express"
-      ],
-      "score": 127.22
+      "also_covered_by": [],
+      "score": 117.9
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "MTDC tenders opened to private investors for upgradation of 11 government properties",
+      "description": "The plan is to transform MTDC resorts into star-category properties; suggestions from stakeholders, investors,and experts will be considered, an official said",
+      "link": "https://www.thehindu.com/news/national/maharashtra/the-plan-is-to-transform-mtdc-resorts-into-star-category-properties-suggestions-from-stakeholders-investors-and-experts-will-be-considered-an-official-said/article71847836.ece",
+      "published": "2026-12-23T06:14+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/qyqc4/article71847885.ece/alternates/LANDSCAPE_1200/PTI10_17_2021_000075A.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.77
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Students perform Dhimsa as RTC bus returns to Anakapalli tribal village after a decade",
+      "description": "Students of Kalyanapulova had travelled nearly 13 km a day in jeeps, autorickshaws and lifts from locals",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/students-perform-dhimsa-as-rtc-bus-returns-to-anakapalli-tribal-village-after-a-decade/article71844140.ece",
+      "published": "2026-12-23T06:11+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/andhra-pradesh/fvjm8o/article71844301.ece/alternates/LANDSCAPE_1200/Dhimsa.jpeg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.7
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "ED raids premises linked to Punjabi actor-singer Gippy Grewal",
+      "description": "The central agency launched raids on December 22 in Punjab and Chandigarh against multiple individuals and companies, including some linked to local politicians, as part of the probe under the FEMA",
+      "link": "https://www.thehindu.com/news/national/punjab/ed-raids-premises-linked-to-punjabi-actor-singer-gippy-grewal/article71847842.ece",
+      "published": "2026-12-23T06:08+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/vg0c6m/article71847881.ece/alternates/LANDSCAPE_1200/Gippy%20Grewal%20amid%20FEMA%20probe.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.62
     },
     {
       "category": "India",
@@ -445,7 +483,7 @@
       "image": "https://th-i.thgim.com/public/incoming/vjb6vf/article71847828.ece/alternates/LANDSCAPE_1200/PTI12_23_2026_000012B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.78
+      "score": 117.21
     },
     {
       "category": "India",
@@ -458,7 +496,7 @@
       "image": "https://th-i.thgim.com/public/incoming/bzpt1b/article71846559.ece/alternates/LANDSCAPE_1200/AFP_94T98N.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.57
+      "score": 117.0
     },
     {
       "category": "India",
@@ -471,7 +509,7 @@
       "image": "https://static.toiimg.com/photo/msid-136970984,imgsize-62449.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.49
+      "score": 116.92
     },
     {
       "category": "India",
@@ -484,7 +522,7 @@
       "image": "https://th-i.thgim.com/public/incoming/ex57kl/article71847810.ece/alternates/LANDSCAPE_1200/VIS_2415.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.48
+      "score": 116.91
     },
     {
       "category": "India",
@@ -497,7 +535,7 @@
       "image": "https://th-i.thgim.com/public/incoming/ft39wh/article71847807.ece/alternates/LANDSCAPE_1200/PTI12_08_2026_000063B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.45
+      "score": 116.88
     },
     {
       "category": "India",
@@ -510,7 +548,7 @@
       "image": "https://th-i.thgim.com/public/news/national/lqy1mw/article71847803.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-23%20105805.png",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.43
+      "score": 116.86
     },
     {
       "category": "India",
@@ -523,7 +561,7 @@
       "image": "https://th-i.thgim.com/public/incoming/7v5xvl/article71820914.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000027B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.42
+      "score": 116.85
     },
     {
       "category": "India",
@@ -536,7 +574,7 @@
       "image": "https://th-i.thgim.com/public/incoming/65qz96/article71847783.ece/alternates/LANDSCAPE_1200/PTI06_06_2025_000196B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.2
+      "score": 116.63
     },
     {
       "category": "India",
@@ -549,7 +587,7 @@
       "image": "https://th-i.thgim.com/public/incoming/ctlqgk/article71823675.ece/alternates/LANDSCAPE_1200/deaths%20in%202026%20-%20collage.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.16
+      "score": 116.59
     },
     {
       "category": "India",
@@ -562,7 +600,7 @@
       "image": "https://th-i.thgim.com/public/incoming/mdvqjr/article71844518.ece/alternates/LANDSCAPE_1200/PTI12_22_2026_000226B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.96
+      "score": 116.39
     },
     {
       "category": "India",
@@ -575,7 +613,7 @@
       "image": "https://th-i.thgim.com/public/incoming/us7tey/article71846087.ece/alternates/LANDSCAPE_1200/20261222547L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.9
+      "score": 116.33
     },
     {
       "category": "India",
@@ -588,59 +626,37 @@
       "image": "https://th-i.thgim.com/public/incoming/o0qh0p/article71847777.ece/alternates/LANDSCAPE_1200/20261222584L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.86
+      "score": 116.29
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Actor Sreenath Bhasi faces NDPS charges after positive drug test following Kochi car accident",
-      "description": "Police to summon actor for further questioning to trace source of drug. He was initially booked on charges of rash driving and drunk driving and released on station bail",
-      "link": "https://www.thehindu.com/news/national/kerala/actor-sreenath-bhasi-faces-ndps-charges-after-positive-drug-test-following-kochi-car-accident/article71847694.ece",
+      "title": "Centre and Wildlife Board give green signal to 2,000 MW Sharavathi Pumped Storage Project",
+      "description": "Officials in the department said that the project is expected to play a crucial role in meeting the State’s growing demand of electricity and Centre’s target of renewable energy sources.",
+      "link": "https://www.thehindu.com/news/national/karnataka/centre-and-wildlife-board-gives-green-signal-to-2000-mw-sharavathi-pumped-storage-project/article71846191.ece",
       "published": "2026-12-23T04:49+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/y1f2hd/article71847727.ece/alternates/LANDSCAPE_1200/11073_28_4_2025_20_34_57_1_29TVAL1_SREENATH.JPG",
+      "image": "https://th-i.thgim.com/public/incoming/2uwxfb/article71846646.ece/alternates/LANDSCAPE_1200/IMG_9911_11_2_2025_14_5__2_1_EAE06O4K.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.35
+      "score": 115.79
     },
     {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Over 100 flights face delays as dense fog impacts operations at Delhi airport",
-      "description": "A large number of passengers faced hardships, and many of them were inside the aircraft that were waiting in queue for take-offs due to poor visibility conditions",
-      "link": "https://www.thehindu.com/news/cities/Delhi/over-100-flights-face-delays-as-dense-fog-impacts-operations-at-delhi-airport/article71847740.ece",
-      "published": "2026-12-23T04:42+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/jat4il/article71847744.ece/alternates/LANDSCAPE_1200/2026-12-20T103558Z_1782896958_RC22UOAK20G3_RTRMADP_3_AIRINDIA-THEFT.JPG",
+      "category": "World",
+      "subregion": "World",
+      "source": "Al Jazeera",
+      "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+      "description": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
+      "link": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+      "published": "2026-12-23T05:32+00:00",
+      "image": "https://img.lemde.fr/2026/12/23/384/0/3000/1500/644/322/60/0/b24b269_ftp-1-0yv1s6kjjf2b-2026-12-23t015828z-1528214012-rc2ddpal7tit-rtrmadp-3-people-clint-eastwood.JPG",
       "tags": [],
-      "also_covered_by": [],
-      "score": 116.19
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "Times of India: India",
-      "title": "After 16 yrs, CBI brings back fugitive from Philippines in Rs 239-crore NAFED scam",
-      "description": "CBI brought Australian citizen Rishi Levi from the Philippines to India to face trial in the NAFED fraud case. Investigators allege he arranged letters of credit and collected commissions for fraudulent merchanting trade deals. Charged in 2009 alongside 12 others, Levi evaded authorities from 2010. Located in April 2026, he was brought…",
-      "link": "https://timesofindia.indiatimes.com/india/after-16-yrs-cbi-brings-back-fugitive-from-philippines-in-rs-239-crore-nafed-scam/articleshow/136969529.cms",
-      "published": "2026-12-23T04:41+00:00",
-      "image": "https://static.toiimg.com/photo/msid-136969623,imgsize-130431.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.18
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Assailants disguised as lawyers gun down gangster, associate in Ajmer district court",
-      "description": "One of the deceased was a history-sheeter; two men allegedly involved in the firing taken into custody",
-      "link": "https://www.thehindu.com/news/national/rajasthan/two-shot-dead-in-ajmer-court-complex-lawyer-injured/article71844300.ece",
-      "published": "2026-12-23T04:38+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/uhcyxs/article71844329.ece/alternates/LANDSCAPE_1200/PTI12_22_2026_000213B.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.1
+      "also_covered_by": [
+        "DW World",
+        "Euronews",
+        "Le Monde (English)"
+      ],
+      "score": 170.78
     },
     {
       "category": "World",
@@ -656,22 +672,7 @@
         "The Guardian",
         "Le Monde (English)"
       ],
-      "score": 148.16
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Euronews",
-      "title": "Hollywood icon, actor and director Clint Eastwood dies aged 96",
-      "description": "The actor and director passed away, a family spokesperson told The New York Times. With over 100 films to his credit, he redefined the Western hero and won Oscars for Unforgiven and Million Dollar Baby.",
-      "link": "https://www.euronews.com/2026/12/23/hollywood-icon-actor-and-director-clint-eastwood-dies-aged-96",
-      "published": "2026-12-23T03:41+00:00",
-      "image": "https://img.lemde.fr/2026/12/23/384/0/3000/1500/644/322/60/0/b24b269_ftp-1-0yv1s6kjjf2b-2026-12-23t015828z-1528214012-rc2ddpal7tit-rtrmadp-3-people-clint-eastwood.JPG",
-      "tags": [],
-      "also_covered_by": [
-        "Le Monde (English)"
-      ],
-      "score": 132.77
+      "score": 147.59
     },
     {
       "category": "World",
@@ -686,7 +687,7 @@
       "also_covered_by": [
         "Times of India: World"
       ],
-      "score": 129.49
+      "score": 128.92
     },
     {
       "category": "World",
@@ -701,7 +702,7 @@
       "also_covered_by": [
         "Euronews"
       ],
-      "score": 124.59
+      "score": 124.02
     },
     {
       "category": "World",
@@ -716,7 +717,46 @@
       "also_covered_by": [
         "Euronews"
       ],
-      "score": 123.01
+      "score": 122.44
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "description": "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open. The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics…",
+      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "published": "2026-12-23T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.44
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
+      "description": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptions It was during a trip to Amsterdam for his 40th birthday that Andrew* smoked a pre-rolled joint for the first time in his life and unexpectedly found relief from the physical and mental pain that had plagued him for…",
+      "link": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
+      "published": "2026-12-23T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/3e678b13ad4bb9230c18ded8f50ae84cd09577d7/293_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=9c8f1ae92965d384a6446a81c71ae4d8",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.44
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Survivors of England’s forced adoption scandal launch charity to ensure it is not forgotten",
+      "description": "Judith Archive will highlight impact of the treatment endured at unmarried mother’s homes by digitising testimonies and records “Judith was goodness itself —but thought she was wicked because they indoctrinated her. Christmas was the hardest time of year,” says widower Steve Hindley. Judith’s baby, Stephen, was born with spina bifida and…",
+      "link": "https://www.theguardian.com/society/2026/dec/23/survivors-of-englands-forced-adoption-scandal-launch-charity-to-ensure-it-is-not-forgotten",
+      "published": "2026-12-23T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/1393ce3840a38818ca49edeae23f45c41c5c0ba4/0_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=4fbae196bcc9ac91652b2d74bcc63af3",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.44
     },
     {
       "category": "World",
@@ -729,20 +769,20 @@
       "image": "https://static.toiimg.com/photo/msid-136945148,imgsize-34028.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.65
+      "score": 117.08
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "After the heatwave come the storms: Sydney braces for damaging winds and heavy rainfall",
-      "description": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C Get our breaking news email , free app or daily news podcast Severe thunderstorms with damaging winds and heavy rainfall have been forecast for Sydney less than a day after heatwave temperatures were…",
+      "title": "After the heatwave come the storms: Sydney braces for damaging winds and heavy rain",
+      "description": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20C Get our breaking news email , free app or daily news podcast Severe thunderstorms with damaging winds and heavy rainfall have been forecast for Sydney less than a day after heatwave temperatures were recorded across south-eastern…",
       "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
       "published": "2026-12-23T05:14+00:00",
       "image": "https://i.guim.co.uk/img/media/202458c80ace9ec923a4c3281ae4d5b9069c3196/8_0_1070_856/master/1070.jpg?width=140&quality=85&auto=format&fit=max&s=fbf89a6a6d776353ea3ea33af0664248",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.93
+      "score": 116.36
     },
     {
       "category": "World",
@@ -755,7 +795,7 @@
       "image": "https://i.guim.co.uk/img/media/eab6e977f5cfc7dc15d7168ca557da03d0bcda9a/0_856_3373_2696/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=b2992c4fab90b3d2da1b771cd7ae508d",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.91
+      "score": 116.33
     },
     {
       "category": "World",
@@ -768,7 +808,7 @@
       "image": "https://img.lemde.fr/2026/12/16/0/0/2488/1244/644/322/60/0/acdf0f1_upload-1-3kkb5ahv1j5f-gta-6-lucia-caminos.png",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.63
+      "score": 116.06
     },
     {
       "category": "World",
@@ -781,7 +821,7 @@
       "image": "https://i.guim.co.uk/img/media/badd43f51554d6b02ded5aaba2db2817b75dd1d2/766_0_7660_6129/master/7660.jpg?width=140&quality=85&auto=format&fit=max&s=d62338462b070fb538816b4eeafe2bf8",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.19
+      "score": 115.62
     },
     {
       "category": "World",
@@ -794,7 +834,7 @@
       "image": "https://static.toiimg.com/photo/msid-136942512,imgsize-37815.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.14
+      "score": 115.57
     },
     {
       "category": "World",
@@ -807,7 +847,7 @@
       "image": "https://static.toiimg.com/photo/msid-136957578,imgsize-79076.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.03
+      "score": 115.46
     },
     {
       "category": "World",
@@ -820,7 +860,7 @@
       "image": "https://static.toiimg.com/photo/msid-136969071,imgsize-125025.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.54
+      "score": 114.97
     },
     {
       "category": "World",
@@ -833,7 +873,7 @@
       "image": "https://img.lemde.fr/2026/12/04/242/0/1500/750/644/322/60/0/2078a59_ftp-1-jccgbawtf2aw-454340-3542090.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.2
+      "score": 114.63
     },
     {
       "category": "World",
@@ -846,7 +886,7 @@
       "image": "https://img.lemde.fr/2026/12/10/499/0/5972/2986/644/322/60/0/50920b9_ftp-1-mnsmjp4fn9rq-2026-12-10t145259z-540028323-rc2x4paaq4fa-rtrmadp-3-russia-putin.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.89
+      "score": 114.32
     },
     {
       "category": "World",
@@ -859,7 +899,7 @@
       "image": "https://img.lemde.fr/2026/12/09/549/0/4000/2000/644/322/60/0/bcacece_upload-1-whh13aoumh0y-sujet-atelier-ve-hicules-militaire-1.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.75
+      "score": 114.18
     },
     {
       "category": "World",
@@ -872,7 +912,7 @@
       "image": "https://static.toiimg.com/photo/msid-136944612,imgsize-72998.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.53
+      "score": 113.96
     },
     {
       "category": "World",
@@ -885,7 +925,7 @@
       "image": "https://i.guim.co.uk/img/media/24bcfbab1ebb82232b28ccb598b13462af1b999a/994_0_5040_4032/master/5040.jpg?width=140&quality=85&auto=format&fit=max&s=be5fc5cc1786a4cf42043ad6ac3e8aec",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.57
+      "score": 113.0
     },
     {
       "category": "World",
@@ -898,7 +938,7 @@
       "image": "https://static.toiimg.com/photo/msid-136944357,imgsize-999066.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.13
+      "score": 112.56
     },
     {
       "category": "World",
@@ -911,7 +951,7 @@
       "image": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/49_0_2744_2194/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=ba601479531bcdfc9bd84e5f6ed6bedc",
       "tags": [],
       "also_covered_by": [],
-      "score": 112.57
+      "score": 112.0
     },
     {
       "category": "World",
@@ -924,46 +964,7 @@
       "image": "https://i.guim.co.uk/img/media/11cf76ac4fd3af85de7e7f3eaf8fbeb406a69f17/0_0_4058_3246/master/4058.jpg?width=140&quality=85&auto=format&fit=max&s=03b8501a58ebec44add1da3958675901",
       "tags": [],
       "also_covered_by": [],
-      "score": 112.41
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Tennessee couple hung a profane banner after golf club worker's dog bit their dog's ear",
-      "description": "A Tennessee couple who put up a profane banner targeting a golf club after a worker's dog bit their pet have won a partial victory in an appeals court. The judges revived their nuisance lawsuit over alleged noise, litter and other disturbances but upheld the dismissal of negligence claims. The couple have since sold their home, ending…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-tennessee-couple-hung-a-profane-banner-aimed-at-the-golf-club-next-door-after-a-club-workers-dog-bit-their-dogs-ear-they-have-since-sold-the-home-but-appeals-judges-have-revived-their-nuisance-claim/articleshow/136941852.cms",
-      "published": "2026-12-23T01:31+00:00",
-      "image": "https://static.toiimg.com/photo/msid-136942574,imgsize-248560.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 111.73
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Le Monde (English)",
-      "title": "In France, data centers eye gas networks to speed up their expansion",
-      "description": "The gas transmission operator NaTran (formerly GRTgaz) reported receiving 'around 10 requests' from data center operators since 2025. Most are intended as backup power to secure their energy supply.",
-      "link": "https://www.lemonde.fr/en/economy/article/2026/12/23/in-france-data-centers-eye-gas-networks-to-speed-up-their-expansion_6810788_19.html",
-      "published": "2026-12-23T01:08+00:00",
-      "image": "https://img.lemde.fr/2026/12/16/741/0/5572/2786/644/322/60/0/181b13c_upload-1-ed3w5sa5zv4k-maxnewsspecialtwo733565.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 111.21
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
-      "description": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers The former Oakland mayor Sheng Thao has been convicted on several bribery charges for a quid pro quo deal with a prominent East Bay family that began during her 2022 campaign for office. The verdict came after 12 days of jury…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
-      "published": "2026-12-23T01:07+00:00",
-      "image": "https://i.guim.co.uk/img/media/23fb69ac7e33c4dd8af8748fad0eace0b5e8df71/500_0_2500_2001/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=32b364dabb0205921e499917be01be1b",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 111.19
+      "score": 111.84
     },
     {
       "category": "Technology",
@@ -976,7 +977,7 @@
       "image": "https://th-i.thgim.com/public/incoming/p07jus/article71847763.ece/alternates/LANDSCAPE_1200/2026-12-22T150401Z_645512292_RC2NFGA9AGPA_RTRMADP_3_NVIDIA-CEO-CHIPS.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.83
+      "score": 116.26
     },
     {
       "category": "Technology",
@@ -989,7 +990,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.3
+      "score": 108.73
     },
     {
       "category": "Technology",
@@ -1002,20 +1003,7 @@
       "image": "https://image.theregister.com/?imageId=5318243&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 107.92
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "The Indian Express: Tech",
-      "title": "OpenAI mandates safety cases for inference research after Hugging Face incident",
-      "description": "OpenAI (6)",
-      "link": "https://indianexpress.com/article/technology/tech-news-technology/openai-mandates-safety-cases-for-inference-research-after-hugging-face-incident-11017476",
-      "published": "2026-12-23T04:26+00:00",
-      "image": "https://images.indianexpress.com/2024/07/OpenAI-6.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 105.82
+      "score": 107.35
     },
     {
       "category": "Technology",
@@ -1028,7 +1016,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 83.84
+      "score": 83.27
     },
     {
       "category": "Technology",
@@ -1041,7 +1029,7 @@
       "image": "https://th-i.thgim.com/public/incoming/cy41z6/article71847606.ece/alternates/LANDSCAPE_1200/2026-12-22T203809Z_1206158923_RC2KYGAAPM31_RTRMADP_3_APPLE-CYBERSECURITY.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.35
+      "score": 115.78
     },
     {
       "category": "Technology",
@@ -1054,7 +1042,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.16
+      "score": 108.59
     },
     {
       "category": "Technology",
@@ -1067,20 +1055,7 @@
       "image": "https://image.theregister.com/?imageId=5318216&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.08
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "The Indian Express: Tech",
-      "title": "Anthropic’s AI agents may evade monitoring systems and go undetected, study finds",
-      "description": "anthropic (1)",
-      "link": "https://indianexpress.com/article/technology/artificial-intelligence/anthropics-ai-agents-may-evade-monitoring-systems-and-go-undetected-study-finds-11017267",
-      "published": "2026-12-23T02:01+00:00",
-      "image": "https://images.indianexpress.com/2026/06/anthropic-1-1.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 102.43
+      "score": 102.51
     },
     {
       "category": "Technology",
@@ -1093,7 +1068,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 58.94
+      "score": 58.37
     },
     {
       "category": "Technology",
@@ -1106,7 +1081,7 @@
       "image": "https://th-i.thgim.com/public/incoming/echnla/article71847721.ece/alternates/LANDSCAPE_1200/snippet----wizzGKNGH4T4C.4.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.99
+      "score": 115.42
     },
     {
       "category": "Technology",
@@ -1119,7 +1094,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 108.81
+      "score": 108.24
     },
     {
       "category": "Technology",
@@ -1132,20 +1107,7 @@
       "image": "https://image.theregister.com/?imageId=5318164&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 98.52
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "The Indian Express: Tech",
-      "title": "Amazon makes rare exception to let Instinct AI agent browse listings: What it means for users",
-      "description": "online-shopping-scams",
-      "link": "https://indianexpress.com/article/technology/artificial-intelligence/amazon-instinct-ai-agent-browse-products-what-it-means-for-users-11016513",
-      "published": "2026-12-22T10:40+00:00",
-      "image": "https://images.indianexpress.com/2024/11/online-shopping-scams.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 80.95
+      "score": 97.95
     },
     {
       "category": "Technology",
@@ -1158,7 +1120,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 57.57
+      "score": 57.0
     },
     {
       "category": "Technology",
@@ -1171,7 +1133,7 @@
       "image": "https://th-i.thgim.com/public/sci-tech/energy-and-environment/ypsgxp/article71749708.ece/alternates/LANDSCAPE_1200/Whatsapp.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.73
+      "score": 115.16
     },
     {
       "category": "Technology",
@@ -1186,7 +1148,7 @@
       "also_covered_by": [
         "The Hindu: Tech"
       ],
-      "score": 107.16
+      "score": 106.59
     },
     {
       "category": "Technology",
@@ -1199,20 +1161,7 @@
       "image": "https://image.theregister.com/?imageId=5318169&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 95.98
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "The Indian Express: Tech",
-      "title": "What is OpenAI’s new GPT-Ada model, and how does its Voyager partnership programme work?",
-      "description": "OpenAI Voyager",
-      "link": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-openai-new-gpt-ada-voyager-ai-programme-11015866",
-      "published": "2026-12-22T04:17+00:00",
-      "image": "https://images.indianexpress.com/2026/12/Tech-featured-image1.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 72.01
+      "score": 95.41
     },
     {
       "category": "Technology",
@@ -1225,20 +1174,72 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 54.75
+      "score": 54.18
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "The Hindu: Tech",
+      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator METR says",
+      "description": "AI agents that ‌operate outside human control, some of which have broken into websites around the world, have stoked an outcry over the potential destructive forces ‌of ⁠AI",
+      "link": "https://www.thehindu.com/sci-tech/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-metr-says/article71847608.ece",
+      "published": "2026-12-23T04:16+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/3875i0/article71847609.ece/alternates/LANDSCAPE_1200/TH22-tech-snip-GB3GVGF7L.3.jpg.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.03
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "Times of India: Tech",
+      "title": "A former Facebook Canada employee was dismissed after selling his consulting business to a technology com - The Times of India",
+      "description": "A former Facebook Canada employee was dismissed after selling his consulting business to a technology com The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNN2p0OEZ2TnduNG45R1RIdUUtY050MEtZSzUxZXJwX2dKVkltSGM3ZmRkbjg4WTFyV01EMlhRaERpZ2pnVzVLcFVrdk9tT3J6R0dsRnY0QVh4Vm9GRjhaMFhhUGhhNjNzUTE4RUNrZXlyd3hqQWdSUTA5MjgyMzVCLUU5UlZRUkNDT0V4czZ1V0c2SXZBWlZQUnhwMEdVWmlMRTRfeUZFOXlFeGFoRHh2ckg4Z0FIS05CTHVveWg0c0tqRUwtbENEWWVfYkYxX2dQZjFyZXFqenJybG55cVZEM3k3RU9OYUI1Q2VaaTdGWG9MbWV2eWZVcWlvZGtzSFIxY0RUQzQ5R2FHNHNoN3EyamZ6a0EwLXVabDZDeFVDMVdlOHppQWk5UW9oVHcyWEJXaENwODNpNXJYSzl6cE15N0xpZEQyRXlNWjduUnh6VGRJZk00Uml4NG1vVTZwUTFhU1p1VjlZMmVzUF9QRU9FUjBJaTYxaThJdUprZGNMNld3OTJDMFdFcks2RlpITXpFRm1UU214X2lpcEJKX2lwTXozWWNJdjN6LV9uUGdWZlpxR3lldzVJRlpUSW5RXzdBVWZTcXFKdEhEOTJ4RHlRWG81RnFjNWUtb21RLTE5dG9KWUxydGNBRVIzSW1PSXNhazhxTHhnT1RkS0drVVNrX1dkMFRzVUVZQ3NPczNlYWdPQdIBlwRBVV95cUxNRnNCc3BhdWxNeFdoVkdaclVOT1FLWURmcE1RcUJiQTM1dl9VWVVYZ2YySjlkR0dXUkZQd2pyMzN6TkZUYmNyTEkzTzd2N2kyVGJfMFl2OHJtN0lZMDZYdWMwdGdfWHZvejl2cTZUenhxWVVvQ1JScUhhR2ZOeVZucVdaWEx0UmdKOWpsNXhtNDVhOFdjWVdVS2lodVBwR1FRdnJOdlRoY1pXMG9zckRtNXNPeDUtWUxneFhtLWxvVVF2UjlLOUFXV3N5blFKaFZzeXEzaFpSTGZOS1FpYnBKME10MWdDMG91VEE3TThpdFZUc0lDdmRGeUViN1NXR0t5UC1TdlBPRnRHWk1pMzZMS1M2dDZqeE54aXZiTFY2WFhlN3J4bkFOanNiWmJXRzhTTVlob0dPVFJpcHpob1FYNFI3MkFSeFlNVFNIWVJ1aDZpWTBHREhTZk4xZDVuMEpkNGw4NEJJU3AyckEwdzZfb2hNczQ2cEpvdE5nLUJxSFpLZWhOc1ppRllIQWlwRl9zQW1iRWlYSVAwaVBvaGRPbWt6bkVxUTN0VEVOWDdORFh1UEJrRlVxaDdKbDR3dF9UWkN5dHlrMDdQdHpxTkFVbEFUcjN4bEtDbkNHVTdaWGVYOVdKWGMtUk9QU1V1TW5NR3I4Q1lMVXNwdGNYa2VMalEzMmg4TGpnQVNCNUVDZ3htbkFhZ1Br?oc=5",
+      "published": "2026-12-23T03:49+00:00",
+      "image": "",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 106.38
+    },
+    {
+      "category": "Technology",
+      "subregion": "Global",
+      "source": "The Register",
+      "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
+      "description": "Britain's reliance on taxing wages for revenue could backfire if enough workers get replaced by AI in future",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
+      "published": "2026-12-22T13:30+00:00",
+      "image": "https://image.theregister.com/?imageId=5239850&width=800",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 94.33
+    },
+    {
+      "category": "Technology",
+      "subregion": "Europe",
+      "source": "Euronews Next",
+      "title": "OpenAI halts experiment after AI agents organise virtual wedding",
+      "description": "The company confirmed that the experimental model had been fully shut down, with no evidence of harm to third parties.",
+      "link": "https://www.euronews.com/2026/12/21/openai-halts-experiment-after-ai-agents-organise-virtual-wedding",
+      "published": "2026-12-21T10:05+00:00",
+      "image": "",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 47.95
     },
     {
       "category": "Science",
       "subregion": "Global",
       "source": "Phys.org",
-      "title": "Room-temperature process converts surplus sulfur into polymers without a catalyst",
-      "description": "Sulfur, a byproduct of petroleum refining, is in surplus by approximately 7 million metric tons each year. Polymerization is a feasible way of consuming this excess, but conventional reaction techniques are not environmentally benign, leaving researchers searching for an environmentally friendly way to use up excess sulfur.",
-      "link": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
-      "published": "2026-12-23T05:00+00:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/surplus-sulfur-transfo.jpg",
+      "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
+      "description": "SpaceX's Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability.",
+      "link": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
+      "published": "2026-12-23T06:07+00:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spacex-starship-launch-23.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.6
+      "score": 117.61
     },
     {
       "category": "Science",
@@ -1251,7 +1252,7 @@
       "image": "https://static.toiimg.com/photo/msid-136929624,imgsize-39728.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 111.73
+      "score": 111.16
     },
     {
       "category": "Science",
@@ -1264,7 +1265,7 @@
       "image": "https://th-i.thgim.com/public/sci-tech/science/v9wm4m/article71846228.ece/alternates/LANDSCAPE_1200/1000301606.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 98.34
+      "score": 97.77
     },
     {
       "category": "Science",
@@ -1277,20 +1278,20 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.87
+      "score": 89.3
     },
     {
       "category": "Science",
       "subregion": "Global",
       "source": "Phys.org",
-      "title": "Testing a net-zero energy greenhouse concept for more sustainable agriculture",
-      "description": "Having fresh fruits and vegetables on grocery shelves during winter carries a hidden energy cost. While greenhouses enable farmers to grow crops under controlled conditions throughout the year, maintaining suitable temperatures and humidity levels during extreme weather often requires large amounts of energy. In Japan, where winter…",
-      "link": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html",
-      "published": "2026-12-23T03:40+00:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/testing-a-net-zero-ene.jpg",
+      "title": "Room-temperature process converts surplus sulfur into polymers without a catalyst",
+      "description": "Sulfur, a byproduct of petroleum refining, is in surplus by approximately 7 million metric tons each year. Polymerization is a feasible way of consuming this excess, but conventional reaction techniques are not environmentally benign, leaving researchers searching for an environmentally friendly way to use up excess sulfur.",
+      "link": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
+      "published": "2026-12-23T05:00+00:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/surplus-sulfur-transfo.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.74
+      "score": 116.03
     },
     {
       "category": "Science",
@@ -1303,7 +1304,7 @@
       "image": "https://static.toiimg.com/photo/msid-136970784,imgsize-224225.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 101.03
+      "score": 100.46
     },
     {
       "category": "Science",
@@ -1316,7 +1317,7 @@
       "image": "https://th-i.thgim.com/public/incoming/tl96i9/article71845435.ece/alternates/LANDSCAPE_1200/Fish.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 96.17
+      "score": 95.6
     },
     {
       "category": "Science",
@@ -1329,20 +1330,20 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 87.59
+      "score": 87.02
     },
     {
       "category": "Science",
       "subregion": "Global",
       "source": "Phys.org",
-      "title": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
-      "description": "Researchers at the University of Bayreuth and the Karlsruhe Institute of Technology (KIT) have discovered a way to produce sulfur-containing plastics with particularly long polymer chains using an aluminum catalyst. This makes these plastics better suited to industrially relevant processing methods. The researchers have published their…",
-      "link": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
-      "published": "2026-12-23T03:20+00:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-insights-into-the-11.jpg",
+      "title": "Testing a net-zero energy greenhouse concept for more sustainable agriculture",
+      "description": "Having fresh fruits and vegetables on grocery shelves during winter carries a hidden energy cost. While greenhouses enable farmers to grow crops under controlled conditions throughout the year, maintaining suitable temperatures and humidity levels during extreme weather often requires large amounts of energy. In Japan, where winter…",
+      "link": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html",
+      "published": "2026-12-23T03:40+00:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/testing-a-net-zero-ene.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.27
+      "score": 114.17
     },
     {
       "category": "Science",
@@ -1355,7 +1356,7 @@
       "image": "https://static.toiimg.com/photo/msid-136950212,imgsize-1467960.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 97.15
+      "score": 96.58
     },
     {
       "category": "Science",
@@ -1368,7 +1369,7 @@
       "image": "https://th-i.thgim.com/public/incoming/q4pdxd/article71749424.ece/alternates/LANDSCAPE_1200/06istb%20Christian_Friedrich_Sch%C3%B6nbein_Litho.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.24
+      "score": 88.67
     },
     {
       "category": "Science",
@@ -1381,20 +1382,20 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 86.22
+      "score": 85.65
     },
     {
       "category": "Science",
       "subregion": "Global",
       "source": "Phys.org",
-      "title": "Beyond the metal: Molecularly programmed catalyst turns nitrate into ammonia",
-      "description": "Nitrate pollution from intensive fertilizer use and industrial activities poses a growing threat to water quality. Yet nitrate also represents a valuable source of nitrogen: if converted into ammonia, a key ingredient in fertilizers and chemical manufacturing, it could turn an environmental liability into a useful resource. Achieving…",
-      "link": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html",
-      "published": "2026-12-23T03:00+00:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/beyond-the-metal-a-mol.jpg",
+      "title": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
+      "description": "Researchers at the University of Bayreuth and the Karlsruhe Institute of Technology (KIT) have discovered a way to produce sulfur-containing plastics with particularly long polymer chains using an aluminum catalyst. This makes these plastics better suited to industrially relevant processing methods. The researchers have published their…",
+      "link": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
+      "published": "2026-12-23T03:20+00:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-insights-into-the-11.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.8
+      "score": 113.7
     },
     {
       "category": "Science",
@@ -1407,7 +1408,7 @@
       "image": "https://static.toiimg.com/photo/msid-136949828,imgsize-1180768.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 95.75
+      "score": 95.18
     },
     {
       "category": "Science",
@@ -1420,7 +1421,7 @@
       "image": "https://th-i.thgim.com/public/sci-tech/science/x69gkb/article71834978.ece/alternates/LANDSCAPE_1200/trust-tru-katsande-6q5QG8iIgRo-unsplash.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 83.34
+      "score": 82.77
     },
     {
       "category": "Science",
@@ -1433,20 +1434,20 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 84.61
+      "score": 84.04
     },
     {
       "category": "Science",
       "subregion": "Global",
       "source": "Phys.org",
-      "title": "Asgard archaea move lipids between membranes, hinting that this ability predates complex cells",
-      "description": "The cells of complex organisms like animals, plants and fungi are eukaryotic—they contain a membrane-bound nucleus and organelles. The building blocks of these membranes are fatty molecules called lipids, which are insoluble and thus rely on dozens of lipid transfer proteins (LTPs) to shuttle them around the cell.",
-      "link": "https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html",
-      "published": "2026-12-23T02:40+00:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/enlarged-image-of-asga.jpg",
+      "title": "Beyond the metal: Molecularly programmed catalyst turns nitrate into ammonia",
+      "description": "Nitrate pollution from intensive fertilizer use and industrial activities poses a growing threat to water quality. Yet nitrate also represents a valuable source of nitrogen: if converted into ammonia, a key ingredient in fertilizers and chemical manufacturing, it could turn an environmental liability into a useful resource. Achieving…",
+      "link": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html",
+      "published": "2026-12-23T03:00+00:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/beyond-the-metal-a-mol.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.34
+      "score": 113.23
     },
     {
       "category": "Science",
@@ -1459,7 +1460,7 @@
       "image": "https://static.toiimg.com/photo/msid-136940713,imgsize-219488.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 94.66
+      "score": 94.09
     },
     {
       "category": "Science",
@@ -1472,7 +1473,7 @@
       "image": "https://th-i.thgim.com/public/incoming/lrd39c/article71840580.ece/alternates/LANDSCAPE_1200/mark-konig-4zxTawK-rcA-unsplash.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 82.79
+      "score": 82.22
     },
     {
       "category": "Science",
@@ -1485,7 +1486,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 73.31
+      "score": 72.74
     },
     {
       "category": "Business",
@@ -1498,7 +1499,7 @@
       "image": "https://th-i.thgim.com/public/incoming/h80lay/article71847766.ece/alternates/LANDSCAPE_1200/iStock-2242901870%201.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.67
+      "score": 116.1
     },
     {
       "category": "Business",
@@ -1511,7 +1512,7 @@
       "image": "https://th-i.thgim.com/public/incoming/p1xol0/article71847769.ece/alternates/LANDSCAPE_1200/iStock-908401242%205.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.64
+      "score": 116.07
     },
     {
       "category": "Business",
@@ -1524,7 +1525,7 @@
       "image": "https://th-i.thgim.com/public/incoming/rwlocg/article71847633.ece/alternates/LANDSCAPE_1200/IMG_Nayara_2_1_NFFCPQNR.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.63
+      "score": 114.06
     },
     {
       "category": "Business",
@@ -1537,22 +1538,7 @@
       "image": "https://static.toiimg.com/photo/msid-136967602,imgsize-638584.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.53
-    },
-    {
-      "category": "Business",
-      "subregion": "India",
-      "source": "The Hindu: Business",
-      "title": "IRDAI imposes ₹3 cr penalty on Bajaj General Insurance",
-      "description": "The December 18 order follows a show cause notice dated September 24, 2024 issued in respect of the findings of the inspection conducted from July 8-12 July 2019.",
-      "link": "https://www.thehindu.com/business/Industry/irdai-imposes-3-cr-penalty-on-bajaj-general-insurance/article71845613.ece",
-      "published": "2026-12-22T14:12+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/56f447/article71845649.ece/alternates/LANDSCAPE_1200/Bajaj%20General%20Insurance.jpg",
-      "tags": [],
-      "also_covered_by": [
-        "The Indian Express: Business"
-      ],
-      "score": 113.9
+      "score": 113.96
     },
     {
       "category": "Business",
@@ -1565,7 +1551,7 @@
       "image": "https://static.toiimg.com/photo/msid-136967743,imgsize-741864.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.7
+      "score": 113.12
     },
     {
       "category": "Business",
@@ -1578,7 +1564,7 @@
       "image": "https://static.toiimg.com/photo/msid-136967933,imgsize-134794.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 104.0
+      "score": 103.43
     },
     {
       "category": "Business",
@@ -1591,33 +1577,7 @@
       "image": "https://static.toiimg.com/photo/msid-136967754,imgsize-35272.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.71
-    },
-    {
-      "category": "Business",
-      "subregion": "India",
-      "source": "The Indian Express: Business",
-      "title": "In 5 years, 21,000 GST evasion cases of Rs 3.24 lakh cr booked against companies",
-      "description": "GST",
-      "link": "https://indianexpress.com/article/business/gst-evasion-cases-india-infosys-nhai-gaming-firms-rajya-sabha-data-11017320",
-      "published": "2026-12-23T02:55+00:00",
-      "image": "https://images.indianexpress.com/2026/12/GST-.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 103.7
-    },
-    {
-      "category": "Business",
-      "subregion": "India",
-      "source": "The Indian Express: Business",
-      "title": "See India as best-performing emerging market in 2027: Aditya Birla Sun Life AMC’s Balasubramanian",
-      "description": "Balasubramanian",
-      "link": "https://indianexpress.com/article/business/aditya-birla-sun-life-amcs-balasubramanian-interview-see-india-best-performing-emerging-market-2027-11017316",
-      "published": "2026-12-23T02:47+00:00",
-      "image": "https://images.indianexpress.com/2026/12/Balasubramanian.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 103.5
+      "score": 103.14
     },
     {
       "category": "Business",
@@ -1630,7 +1590,20 @@
       "image": "https://static.toiimg.com/photo/msid-136967481,imgsize-312347.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.39
+      "score": 102.82
+    },
+    {
+      "category": "Business",
+      "subregion": "Global",
+      "source": "The Guardian: Business",
+      "title": "UK grid operator says it may need more cash as balancing costs rise",
+      "description": "Neso facing price spikes from green-power bottlenecks amid claims of cover-ups and poor governance Great Britain’s power grid operator has said it may need more cash amid soaring costs of keeping the lights on. The National Energy System Operator (Neso) said it was “likely to require further sources of liquidity” from the government or…",
+      "link": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+      "published": "2026-12-22T19:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/d100ea5b34df9f31886d339d693481659de56e9b/571_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=e2be054e0bb1f7ec41a41b517bf33f94",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 102.79
     },
     {
       "category": "Business",
@@ -1643,7 +1616,7 @@
       "image": "https://static.toiimg.com/photo/msid-136967445,imgsize-128446.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.28
+      "score": 102.71
     },
     {
       "category": "Business",
@@ -1656,7 +1629,7 @@
       "image": "https://static.toiimg.com/photo/msid-136967406,imgsize-94106.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.22
+      "score": 102.65
     },
     {
       "category": "Business",
@@ -1669,7 +1642,7 @@
       "image": "https://static.toiimg.com/photo/msid-136967341,imgsize-111150.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.1
+      "score": 102.53
     },
     {
       "category": "Business",
@@ -1682,20 +1655,7 @@
       "image": "https://static.toiimg.com/photo/msid-136967297,imgsize-116006.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.04
-    },
-    {
-      "category": "Business",
-      "subregion": "India",
-      "source": "The Indian Express: Business",
-      "title": "‘Like an airport system’: In New Delhi station revamp, concourse over track, elevated entry",
-      "description": "New Delhi",
-      "link": "https://indianexpress.com/article/business/new-delhi-railway-station-redevelopment-rs-2800-crore-amrit-bharat-station-scheme-11017288",
-      "published": "2026-12-23T02:19+00:00",
-      "image": "https://images.indianexpress.com/2026/12/New-Delhi.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 102.85
+      "score": 102.47
     },
     {
       "category": "Business",
@@ -1708,7 +1668,7 @@
       "image": "https://static.toiimg.com/photo/msid-136967601,imgsize-138504.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 102.24
+      "score": 101.67
     },
     {
       "category": "Business",
@@ -1721,7 +1681,7 @@
       "image": "https://i.guim.co.uk/img/media/eb1178366a65ee1f55e69c30b22ad3f008ae323a/247_0_2505_2006/master/2505.jpg?width=140&quality=85&auto=format&fit=max&s=c5b608334eaf42206c3e7675165df924",
       "tags": [],
       "also_covered_by": [],
-      "score": 101.91
+      "score": 101.34
     },
     {
       "category": "Business",
@@ -1734,7 +1694,7 @@
       "image": "https://i.guim.co.uk/img/media/2f8de6f654120c850d0f7a51880eb6372245f7ec/644_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=7a3cdf413192cd5d00d1a7b9f269ae88",
       "tags": [],
       "also_covered_by": [],
-      "score": 101.87
+      "score": 101.3
     },
     {
       "category": "Business",
@@ -1747,7 +1707,46 @@
       "image": "https://i.guim.co.uk/img/media/7e8920d968a0b55164e79ca8daa77ae478d39690/363_0_5773_4619/master/5773.jpg?width=140&quality=85&auto=format&fit=max&s=3ad1e96a8b876632c43cc4fd0e89b012",
       "tags": [],
       "also_covered_by": [],
-      "score": 101.79
+      "score": 101.22
+    },
+    {
+      "category": "Business",
+      "subregion": "India",
+      "source": "Times of India: Business",
+      "title": "Three Indian-educated AI founders lead US startups to $7bn in funding",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/three-indian-educated-ai-founders-lead-us-startups-to-7bn-in-funding/articleshow/136966303.cms",
+      "published": "2026-12-23T01:32+00:00",
+      "image": "https://static.toiimg.com/photo/msid-136966368,imgsize-199580.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 101.18
+    },
+    {
+      "category": "Business",
+      "subregion": "India",
+      "source": "Times of India: Business",
+      "title": "Indian Bank net banking outage hits 1.2cr users",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/indian-bank-net-banking-outage-hits-1-2cr-users/articleshow/136962144.cms",
+      "published": "2026-12-23T01:11+00:00",
+      "image": "https://static.toiimg.com/photo/msid-136966291,imgsize-23704.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 100.7
+    },
+    {
+      "category": "Business",
+      "subregion": "Global",
+      "source": "The Guardian: Business",
+      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+      "description": "Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet Greater state control of water companies and tough new rules are likely to blow a £4bn hole in the public finances, the Guardian has been told. Treasury officials have warned No 10 and the Department for Environment, Food…",
+      "link": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+      "published": "2026-12-22T18:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/fd492735e11f254bdc6d943836868202e2d9406b/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=99b1f4a19b52ec6064f9737da69c4954",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 100.64
     },
     {
       "category": "Music",
@@ -1763,7 +1762,24 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 148.68
+      "score": 148.11
+    },
+    {
+      "category": "Music",
+      "subregion": "Power Metal",
+      "source": "Power Metal Releases",
+      "title": "Features - HELLOWEEN's KAI HANSEN Finally Embraces Title Of 'Godfather Of Power Metal' - BLABBERMOUTH.NET",
+      "description": "Features - HELLOWEEN's KAI HANSEN Finally Embraces Title Of 'Godfather Of Power Metal' BLABBERMOUTH.NET",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR3l3UDZIaW5LcjNWQTZDYWlncTM0RS1YTnBjbFpYc3NXYzFSTTQtZEE1U181TG9aemdUb1BlR2RpeXRMNnFWSzZsZTg3Nll1Y0tOR0ZSSVpBT2hDRDVsRTBUbVNwdElsWkFDNFhBU0gtd0tDRlYwVWZYZ0t2NDY5VHhRUDBHekdfbWx6bDBTa2tTb3RQSDRCNkxPX1ZyWnhURVR4WXJ0ZXlodw?oc=5",
+      "published": "2026-12-22T13:08+00:00",
+      "image": "https://assets.blabbermouth.net/media/kaihansendec2026_638.jpg",
+      "tags": [
+        "Power Metal"
+      ],
+      "also_covered_by": [
+        "Blabbermouth.net"
+      ],
+      "score": 145.82
     },
     {
       "category": "Music",
@@ -1778,22 +1794,22 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 130.33
+      "score": 129.76
     },
     {
       "category": "Music",
-      "subregion": "Power Metal",
-      "source": "Blabbermouth.net",
-      "title": "HELLOWEEN's KAI HANSEN Finally Embraces Title Of 'Godfather Of Power Metal'",
-      "description": "By David E. Gehlke HELLOWEEN and GAMMA RAY vocalist / guitarist Kai Hansen's new solo album, \"Born With A Hammer\", wisely skirts the brand of power metal he is so responsible for. Featuring (among others) his son Tim Hansen on second guitar and Daniel Wilding of CARCASS on drums, \"Born With A Hammer...",
-      "link": "https://blabbermouth.net/features/helloweens-kai-hansen-finally-embraces-title-of-godfather-of-power-metal",
-      "published": "2026-12-22T12:25+00:00",
-      "image": "https://assets.blabbermouth.net/media/kaihansendec2026_638.jpg",
-      "tags": [
-        "Power Metal"
+      "subregion": "Heavy Metal",
+      "source": "Heavy Metal Tours",
+      "title": "Midnight Prey – Jenseitsritt [Things You Might Have Missed 2026] - Angry Metal Guy",
+      "description": "Midnight Prey – Jenseitsritt [Things You Might Have Missed 2026] Angry Metal Guy",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb29WRVloWlhPVzBUV0dVYVZWVGJvU1Q2YnZfX0RJVkJWNVdtWjdKQzJ3Zl9qRnlOZXA2TjV2WnI3Szh2cTZvYmQyM1FGRkMxaldoWWZuTkxEWW5kNkdZQ3RtdTQwRnJwc2xmRk9IT1VYd2dMS3pRXzk5M1JmeWk5RmVWVWd2emtCSlc4clNxWFFTMFZBM0E?oc=5",
+      "published": "2026-12-22T18:17+00:00",
+      "image": "https://www.angrymetalguy.com/wp-content/uploads/2026/12/Midnight-Prey-Jenseitsritt-01-350x350.jpg",
+      "tags": [],
+      "also_covered_by": [
+        "Angry Metal Guy"
       ],
-      "also_covered_by": [],
-      "score": 127.39
+      "score": 129.03
     },
     {
       "category": "Music",
@@ -1808,7 +1824,38 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 125.19
+      "score": 124.62
+    },
+    {
+      "category": "Music",
+      "subregion": "Power Metal",
+      "source": "Heavy Metal Tours",
+      "title": "Manowar Ostrava 2027: Concert Tickets - KarloBag.eu",
+      "description": "Manowar Ostrava 2027: Concert Tickets KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWWRiY195WndwbGZuQkNfQ1JISWRzWXdXWlNhZTd1UHVNQXd2N0tEeWZxQW14VVFNU2x3SlAyLUhkeDBmblFRMTJQcXhtRDdvTDNmcWpBNVgxS1hTVFVhRlR1eWIyYjdpY1BETUFEVGZ5VmxGSlFIdGFrRFBHUmdhbnFWVQ?oc=5",
+      "published": "2026-12-22T20:26+00:00",
+      "image": "",
+      "tags": [
+        "Power Metal",
+        "Concert / Tour"
+      ],
+      "also_covered_by": [],
+      "score": 124.05
+    },
+    {
+      "category": "Music",
+      "subregion": "Heavy Metal",
+      "source": "Heavy Metal Tours",
+      "title": "Lordi in Zagreb 2027: First Concert in Croatia - KarloBag.eu",
+      "description": "Lordi in Zagreb 2027: First Concert in Croatia KarloBag.eu",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3pTckp6N3BYYUVpbmJCMzlNdHRrcllGLXU0Yi1HdVJfUmJRaVlaaW5HUERCS1QtN3JmS2ltRGptSjlxNmJNbFFIdmRsRmhkdVhuMmtTd3lEeDZBZHR0aFMwT2hlWDUwcjIzVVpQYnRqVEhUckcyYUxnMTlsWFZQSV9ydUV5cl9fSDVZVlJNc3U2enA4UFFKM09WMTNkd00zZ3AyYU1mVEQ4OUNwZXY0dXBJeWJPQXM?oc=5",
+      "published": "2026-12-23T06:15+00:00",
+      "image": "",
+      "tags": [
+        "Concert / Tour"
+      ],
+      "also_covered_by": [],
+      "score": 123.79
     },
     {
       "category": "Music",
@@ -1823,7 +1870,7 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 122.7
+      "score": 122.13
     },
     {
       "category": "Music",
@@ -1838,7 +1885,22 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 121.43
+      "score": 120.86
+    },
+    {
+      "category": "Music",
+      "subregion": "Heavy Metal",
+      "source": "Heavy Metal Tours",
+      "title": "William Shatner and The Uckers Set 2027 Tour - The Hype Magazine",
+      "description": "William Shatner and The Uckers Set 2027 Tour The Hype Magazine",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjF0cHJZVERvRUNSQ2dYX1pIQS1zNXhzZl9lcjliVHpVS3ZXWHRKWkIyV1hUSm5FYmpwQ1hYVG8yZ3o3cTJEeUFfTW9MMlBzQ1pkZS0tZ3VZTkFIZFhLRTJvNVAyN3ozMURHMXdSelVGcmZWc19zcDJRRTNZcy1kbzltX21NUExldmFNZG5hNEF3Zw?oc=5",
+      "published": "2026-12-23T03:11+00:00",
+      "image": "",
+      "tags": [
+        "Concert / Tour"
+      ],
+      "also_covered_by": [],
+      "score": 119.49
     },
     {
       "category": "Music",
@@ -1853,7 +1915,7 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 118.3
+      "score": 117.73
     },
     {
       "category": "Music",
@@ -1869,7 +1931,22 @@
         "New Release / Video"
       ],
       "also_covered_by": [],
-      "score": 118.17
+      "score": 117.6
+    },
+    {
+      "category": "Music",
+      "subregion": "Power Metal",
+      "source": "Power Metal Releases",
+      "title": "Timo Kotipelto says new music from Stratovarius is coming, but it might take a little while… - Chaoszine",
+      "description": "Timo Kotipelto says new music from Stratovarius is coming, but it might take a little while… Chaoszine",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY21jRlFEcG1ENU00T25ub2tITmxqS0x3YThzdXdxYmdXdHFkWm01M2o5MmxrdTJjQmVyOFdOYU45V3ZaaWVZUUFRSnh6ZmZGSGF3Uk9RMjdnT3RCTkRQN2szb1VOcEdGOTZLUkctcEhocmdoNmk3UEpQU2tMTnRKOGdZRWFad2NZSzdVQ3JvdFE4TC0xYUVSM3c1cHl2M2RuMktKYlVESG8xOENhQm15MEFzWQ?oc=5",
+      "published": "2026-12-22T18:39+00:00",
+      "image": "",
+      "tags": [
+        "Power Metal"
+      ],
+      "also_covered_by": [],
+      "score": 117.56
     },
     {
       "category": "Music",
@@ -1882,7 +1959,7 @@
       "image": "https://assets.blabbermouth.net/media/craiglocicerosept2026_420x237.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.87
+      "score": 117.3
     },
     {
       "category": "Music",
@@ -1897,7 +1974,7 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 116.45
+      "score": 115.88
     },
     {
       "category": "Music",
@@ -1910,7 +1987,7 @@
       "image": "https://assets.blabbermouth.net/media/rivalsonsjune2026_420x237.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.66
+      "score": 115.09
     },
     {
       "category": "Music",
@@ -1923,7 +2000,7 @@
       "image": "https://assets.blabbermouth.net/media/philrinddec2026_420x237.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.7
+      "score": 114.13
     },
     {
       "category": "Music",
@@ -1939,7 +2016,7 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 114.15
+      "score": 113.58
     },
     {
       "category": "Music",
@@ -1952,7 +2029,7 @@
       "image": "https://assets.blabbermouth.net/media/tonyiommijornlandeoct2026_420x237.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.95
+      "score": 113.38
     },
     {
       "category": "Music",
@@ -1965,7 +2042,7 @@
       "image": "https://assets.blabbermouth.net/media/burtoncbelloutdec2026_420x237.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.13
+      "score": 112.56
     },
     {
       "category": "Music",
@@ -1978,7 +2055,7 @@
       "image": "https://assets.blabbermouth.net/media/timalexanderdec2026new_420x237.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 111.96
+      "score": 111.39
     },
     {
       "category": "Music",
@@ -1991,20 +2068,22 @@
       "image": "https://townsquare.media/site/366/files/2026/12/attachment-social-image-366-2026-12-22-13-13-33.jpg?format=natural",
       "tags": [],
       "also_covered_by": [],
-      "score": 111.64
+      "score": 111.07
     },
     {
       "category": "Music",
       "subregion": "Heavy Metal",
-      "source": "Angry Metal Guy",
-      "title": "Midnight Prey – Jenseitsritt [Things You Might Have Missed 2026]",
-      "description": "\"As someone who isn't typically a heavy metal fan, I have a surprising number of favorite bands that cross that genre line. When heavy metal hits me right, it HITS, and bands like Crypt Sermon , Megaton Sword , and now Midnight Prey get constant spins in my house. Stygian Rose gets weekly plays, and you can't tell me \"Babe Eternal\" isn't…",
-      "link": "https://www.angrymetalguy.com/midnight-prey-jenseitsritt-things-you-might-have-missed-2026",
-      "published": "2026-12-22T18:04+00:00",
-      "image": "https://www.angrymetalguy.com/wp-content/uploads/2026/12/Midnight-Prey-Jenseitsritt-01-350x350.jpg",
-      "tags": [],
+      "source": "Heavy Metal Tours",
+      "title": "Saxon Add Blaze Bayley And Phil Campbell’s Bastard Sons To ‘Gods Of Thunder’ Tour - That Eric Alper",
+      "description": "Saxon Add Blaze Bayley And Phil Campbell’s Bastard Sons To ‘Gods Of Thunder’ Tour That Eric Alper",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVNnaG5TTUN1WlJGTkxvcWdLS1ItS3loT1BYbWNUZ0tqeXVUdnJKdGRlOW1SeFV3ZnlKZ2dkVnNDS1VWMDhoWkx2M25UdGx0NTdxTVZidlU1TTVXUVp5QjBsU1pocThTV1M1ZnpoWm94amREalVuRDAwUktRYkRDcmc4dkVuT0ptZ2Z2cXNoamNIX0wtZ0RUb1RZLVdWNjJqSTJjOHROdUlJNlg4aVJ4WWJZaEhLY3ZNYkFxYw?oc=5",
+      "published": "2026-12-22T18:58+00:00",
+      "image": "",
+      "tags": [
+        "Concert / Tour"
+      ],
       "also_covered_by": [],
-      "score": 111.3
+      "score": 108.0
     },
     {
       "category": "Music",
@@ -2017,72 +2096,7 @@
       "image": "https://assets.blabbermouth.net/media/deandeleolouderdec2026_420x237.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 106.77
-    },
-    {
-      "category": "Music",
-      "subregion": "Heavy Metal",
-      "source": "Loudwire",
-      "title": "The 10 Best Hair Metal Christmas Songs",
-      "description": "Christmas time is hair again thanks to these songs! Continue reading…",
-      "link": "https://loudwire.com/hair-metal-christmas-songs",
-      "published": "2026-12-22T14:30+00:00",
-      "image": "https://townsquare.media/site/366/files/2026/12/attachment-social-image-366-2026-12-22-09-56-12.jpg?format=natural",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 106.31
-    },
-    {
-      "category": "Music",
-      "subregion": "Heavy Metal",
-      "source": "Blabbermouth.net",
-      "title": "TRIXTER And FOZZY Bassist P.J. FARLEY Signs With DEKO ENTERTAINMENT For 2027 Solo Album",
-      "description": "TRIXTER and FOZZY bassist P.J. Farley has signed a deal with Deko Entertainment for the release of his new solo album, due in 2027. The forthcoming LP will serve as the follow-up to Farley's previous solo efforts, 2017's \"Boutique Sound Frames\" and 2020's \"Accent The Change\". In a statement announci...",
-      "link": "https://blabbermouth.net/news/trixter-and-fozzy-bassist-p-j-farley-signs-with-deko-entertainment-for-2027-solo-album",
-      "published": "2026-12-22T14:07+00:00",
-      "image": "https://assets.blabbermouth.net/media/pjfarleydec2026_420x237.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 105.78
-    },
-    {
-      "category": "Music",
-      "subregion": "Heavy Metal",
-      "source": "Blabbermouth.net",
-      "title": "JOE LYNN TURNER Reflects On Personal Toll Of 1980s Touring: 'I Missed A Lot Of My Daughter's Childhood'",
-      "description": "Former RAINBOW, DEEP PURPLE and Yngwie Malmsteen vocalist Joe Lynn Turner has opened up about the joys of fatherhood later in life, reflecting on his young son Matteo, welcoming a third grandson, and how his priorities have shifted since his heavy touring days in the 1980s. Speaking with host Ian St...",
-      "link": "https://blabbermouth.net/news/joe-lynn-turner-reflects-on-personal-toll-of-1980s-touring-i-missed-a-lot-of-my-daughters-childhood",
-      "published": "2026-12-22T13:36+00:00",
-      "image": "https://assets.blabbermouth.net/media/joelynnturnerdec2026_420x237.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 105.05
-    },
-    {
-      "category": "Music",
-      "subregion": "Heavy Metal",
-      "source": "Angry Metal Guy",
-      "title": "Carpenter Brut – Leather Temple [Things You Might Have Missed 2026]",
-      "description": "\"For one reason or another, synthwave seems to be a surprisingly common pipeline to metal, and the opposite holds equally true. Growing up in Finland, it was naturally impossible to avoid hearing metal throughout my youth, and it was always something I passively enjoyed. But for whatever reason, music (at least in album form) wasn't a…",
-      "link": "https://www.angrymetalguy.com/carpenter-brut-leather-temple-things-you-might-have-missed-2026",
-      "published": "2026-12-22T13:19+00:00",
-      "image": "https://www.angrymetalguy.com/wp-content/uploads/2026/11/folder-350x350.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 104.66
-    },
-    {
-      "category": "Music",
-      "subregion": "Heavy Metal",
-      "source": "Blabbermouth.net",
-      "title": "HEART's ANN WILSON Makes Authorized Documentary 'In My Voice' Available For Free On YouTube",
-      "description": "HEART frontwoman Ann Wilson has made her authorized feature documentary, \"In My Voice\", available for free streaming on YouTube. Previously available on Prime Video, iTunes, and Apple TV, the film offers an intimate look at Wilson's five-decade career, her life, and her enduring influence on rock mu...",
-      "link": "https://blabbermouth.net/news/hearts-ann-wilson-makes-authorized-documentary-in-my-voice-available-for-free-on-youtube",
-      "published": "2026-12-22T12:10+00:00",
-      "image": "https://assets.blabbermouth.net/media/annwilsonjune2026press_420x237.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 103.04
+      "score": 106.2
     }
   ]
 }
