@@ -20,7 +20,6 @@
     --india-bg: #fff8ed;
     --sport: #15803d;
     --sport-bg: #f0fdf4;
-    --music: #7f1d1d;
     --badge-bg: #ece7dc;
     --shadow: 0 1px 0 rgba(24,24,27,.06);
   }
@@ -38,7 +37,6 @@
     --india-bg: #231c12;
     --sport: #4ade80;
     --sport-bg: #102016;
-    --music: #fca5a5;
     --badge-bg: #27272e;
     --shadow: none;
   }
@@ -143,7 +141,6 @@
   .tabs button.active { background: var(--ink); color: var(--paper); }
   .tabs button[data-cat="Bengaluru"].active { background: var(--blr); color: #fff; }
   .tabs button[data-cat="India"].active { background: var(--india); color: #fff; }
-  .tabs button[data-cat="Music"].active { background: #7f1d1d; color: #fff; }
   .tabs button[data-cat="Sports"].active { background: var(--sport); color: #fff; }
   .search-wrap { flex: 0 1 230px; min-width: 170px; }
   .search-wrap input {
@@ -176,7 +173,6 @@
   }
   .kicker.blr { color: var(--blr); }
   .kicker.india { color: var(--india); }
-  .kicker.music { color: var(--music); }
   .kicker.sport { color: var(--sport); }
   .pill {
     background: var(--badge-bg);
@@ -186,7 +182,6 @@
     font-size: 11px;
     font-weight: 600;
   }
-  .pill.power { background: #7f1d1d; color: #fef2f2; }
   .pill.cricket { background: #166534; color: #f0fdf4; }
   .pill.tour { background: #1e3a8a; color: #eff6ff; }
   .save-btn {
@@ -279,7 +274,6 @@
   }
   .read-link.blr { color: var(--blr); }
   .read-link.india { color: var(--india); }
-  .read-link.music { color: var(--music); }
   .read-link.sport { color: var(--sport); }
   .read-link:hover { text-decoration: underline; }
 
@@ -359,7 +353,7 @@
     color: var(--muted);
   }
 
-  /* Compact 3-column row: Business, Technology, Music (Power Metal) */
+  /* Compact 3-column row: Business, Technology, Music */
   .compact-col h3.col-title {
     margin: 0 0 10px;
     padding-bottom: 6px;
@@ -370,7 +364,6 @@
     justify-content: space-between;
     align-items: baseline;
   }
-  .compact-col.music-col h3.col-title { border-bottom-color: #7f1d1d; color: var(--music); }
   .compact-item { padding: 10px 0; border-bottom: 1px solid var(--rule); }
   .compact-item:last-child { border-bottom: 0; }
   .compact-item h4 {
@@ -491,7 +484,7 @@
 
 <script>
 const DESKS = ['Home', 'Bengaluru', 'India', 'World', 'Business', 'Technology', 'Music', 'Sports', 'Science', 'Saved'];
-const DESK_LABELS = { Home: 'Front Page', Music: 'Music · Power Metal', Saved: 'Saved Stories' };
+const DESK_LABELS = { Home: 'Front Page', Saved: 'Saved Stories' };
 const SAVE_KEY = 'dwb_saved_links_v3';
 const THEME_KEY = 'dwb_theme_v1';
 
@@ -581,7 +574,8 @@ function badgesHtml(item) {
   }
   const tags = Array.isArray(item.tags) ? item.tags : [];
   tags.forEach(t => {
-    const cls = t === 'Power Metal' ? 'power' : (t === 'Cricket' ? 'cricket' : (t.includes('Concert') ? 'tour' : ''));
+    if (t === 'Power Metal') return;
+    const cls = t === 'Cricket' ? 'cricket' : (t.includes('Concert') ? 'tour' : '');
     parts.push(`<span class="pill ${cls}">${esc(t)}</span>`);
   });
   return parts.join('');
@@ -590,7 +584,6 @@ function badgesHtml(item) {
 function kickerClass(cat) {
   if (cat === 'Bengaluru') return 'blr';
   if (cat === 'India') return 'india';
-  if (cat === 'Music') return 'music';
   if (cat === 'Sports') return 'sport';
   return '';
 }
@@ -630,7 +623,7 @@ function cardHtml(item, opts = {}) {
   const showImg = opts.showImage !== false && item.image && safeUrl(item.image) !== '#';
   const label = item.category === 'India' && item.subregion === 'Karnataka'
     ? 'Karnataka'
-    : (item.category === 'Sports' ? item.subregion : (item.category === 'Music' ? 'Power Metal' : item.category));
+    : (item.category === 'Sports' ? item.subregion : item.category);
   const ctaText = item.category === 'Music' && (item.tags || []).includes('New Release / Video')
     ? 'Open release ↗' : 'Read ↗';
   return `
@@ -773,7 +766,7 @@ function renderHome(all) {
       <div class="grid-3">
         ${compactColHtml('Business', 'Business', biz)}
         ${compactColHtml('Technology', 'Technology', tech)}
-        ${compactColHtml('Music', 'Music · Power Metal', music, true)}
+        ${compactColHtml('Music', 'Music', music, false)}
       </div>
     </section>
 
@@ -828,13 +821,12 @@ function render() {
     const musicAll = state.items.filter(x => x.category === 'Music');
     html = `
       <div class="desk-head">
-        <h2 style="color:var(--music);">Music — Power Metal News, Concerts &amp; Releases</h2>
+        <h2>Music Briefing</h2>
         <span style="font-size:13px;color:var(--muted);">${musicAll.length} stories</span>
       </div>
-      <p style="margin:0 0 16px;font-size:13px;color:var(--muted);">Showing Power Metal news, tours, photos, and release announcements. Videos link directly to the original publisher to avoid copyright issues.</p>
       ${musicAll.length
         ? `<div class="grid-3">${musicAll.map(x => cardHtml(x, { showImage: true })).join('')}</div>`
-        : '<div class="notice">No Power Metal stories in the latest update.</div>'}`;
+        : '<div class="notice">No music stories in the latest update.</div>'}`;
   } else {
     const base = state.active === 'Home' ? state.items : state.items.filter(x => x.category === state.active);
     const shown = filterItems(base);
