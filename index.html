@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#1c1917">
-<title>Daily World Briefing — Morning Edition</title>
+<title>Daily World Briefing</title>
 <style>
   :root {
     --paper: #f6f3ec;
@@ -18,9 +18,9 @@
     --blr-bg: #f0fdfa;
     --india: #b45309;
     --india-bg: #fff8ed;
-    --metal: #991b1b;
-    --metal-bg: #1c1917;
-    --metal-ink: #fafaf9;
+    --sport: #15803d;
+    --sport-bg: #f0fdf4;
+    --music: #7f1d1d;
     --badge-bg: #ece7dc;
     --shadow: 0 1px 0 rgba(24,24,27,.06);
   }
@@ -36,9 +36,9 @@
     --blr-bg: #122120;
     --india: #f59e0b;
     --india-bg: #231c12;
-    --metal: #ef4444;
-    --metal-bg: #181314;
-    --metal-ink: #fafaf9;
+    --sport: #4ade80;
+    --sport-bg: #102016;
+    --music: #fca5a5;
     --badge-bg: #27272e;
     --shadow: none;
   }
@@ -143,7 +143,8 @@
   .tabs button.active { background: var(--ink); color: var(--paper); }
   .tabs button[data-cat="Bengaluru"].active { background: var(--blr); color: #fff; }
   .tabs button[data-cat="India"].active { background: var(--india); color: #fff; }
-  .tabs button[data-cat="Music"].active { background: var(--metal); color: #fff; }
+  .tabs button[data-cat="Music"].active { background: #7f1d1d; color: #fff; }
+  .tabs button[data-cat="Sports"].active { background: var(--sport); color: #fff; }
   .search-wrap { flex: 0 1 230px; min-width: 170px; }
   .search-wrap input {
     width: 100%;
@@ -175,7 +176,8 @@
   }
   .kicker.blr { color: var(--blr); }
   .kicker.india { color: var(--india); }
-  .kicker.music { color: var(--metal); }
+  .kicker.music { color: var(--music); }
+  .kicker.sport { color: var(--sport); }
   .pill {
     background: var(--badge-bg);
     color: var(--ink);
@@ -185,6 +187,7 @@
     font-weight: 600;
   }
   .pill.power { background: #7f1d1d; color: #fef2f2; }
+  .pill.cricket { background: #166534; color: #f0fdf4; }
   .pill.tour { background: #1e3a8a; color: #eff6ff; }
   .save-btn {
     margin-left: auto;
@@ -235,6 +238,7 @@
     border-bottom: 1px solid var(--rule);
     padding-bottom: 5px;
   }
+  .subhead.sport { color: var(--sport); }
 
   /* Lead Story */
   .hero {
@@ -275,10 +279,11 @@
   }
   .read-link.blr { color: var(--blr); }
   .read-link.india { color: var(--india); }
-  .read-link.music { color: var(--metal); }
+  .read-link.music { color: var(--music); }
+  .read-link.sport { color: var(--sport); }
   .read-link:hover { text-decoration: underline; }
 
-  /* Dedicated Regional & Music Bands */
+  /* Dedicated Bands */
   .blr-band {
     background: var(--blr-bg);
     border: 1px solid var(--rule);
@@ -299,32 +304,16 @@
   .india-band .desk-head { border-top: 0; margin: 0 0 8px; padding-top: 0; }
   .india-band h2 { color: var(--india); }
 
-  .music-band {
-    background: var(--metal-bg);
-    color: var(--metal-ink);
-    border: 1px solid #3f3f46;
-    border-top: 4px solid var(--metal);
+  .sports-band {
+    background: var(--sport-bg);
+    border: 1px solid var(--rule);
+    border-top: 4px solid var(--sport);
     padding: 20px 22px 24px;
     margin-top: 34px;
   }
-  .music-band .desk-head { border-top: 0; margin: 0 0 6px; padding-top: 0; }
-  .music-band h2 { color: #fca5a5; }
-  .music-band .desk-link { color: #d6d3d1; }
-  .music-note { margin: 0 0 16px; font-size: 12.5px; color: #a8a29e; }
-  .music-band .story {
-    background: #242124;
-    border-color: #3f3f46;
-    color: #fafaf9;
-  }
-  .music-band .story p,
-  .music-band .meta-line,
-  .music-band .story-foot { color: #d6d3d1; }
-  .music-band .story-foot { border-top-color: #3f3f46; }
-  .music-band .read-link { color: #fca5a5; }
-  .music-band .kicker { color: #fca5a5; }
-  .music-band .save-btn { color: #a8a29e; }
-  .music-band .save-btn.saved { color: #fbbf24; }
-  .music-band .story-thumb { aspect-ratio: 16 / 10; border-color: #3f3f46; }
+  .sports-band .desk-head { border-top: 0; margin: 0 0 6px; padding-top: 0; }
+  .sports-band h2 { color: var(--sport); }
+  .sports-note { margin: 0 0 10px; font-size: 12.5px; color: var(--muted); }
 
   /* Grids & Cards */
   .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
@@ -370,7 +359,7 @@
     color: var(--muted);
   }
 
-  /* Compact columns */
+  /* Compact 3-column row: Business, Technology, Music (Power Metal) */
   .compact-col h3.col-title {
     margin: 0 0 10px;
     padding-bottom: 6px;
@@ -381,6 +370,7 @@
     justify-content: space-between;
     align-items: baseline;
   }
+  .compact-col.music-col h3.col-title { border-bottom-color: #7f1d1d; color: var(--music); }
   .compact-item { padding: 10px 0; border-bottom: 1px solid var(--rule); }
   .compact-item:last-child { border-bottom: 0; }
   .compact-item h4 {
@@ -391,6 +381,14 @@
   }
   .compact-item h4 a { text-decoration: none; }
   .compact-item h4 a:hover { text-decoration: underline; }
+  .compact-thumb {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border: 1px solid var(--rule);
+    margin-bottom: 6px;
+    display: block;
+  }
 
   /* States & Footer */
   .notice {
@@ -458,7 +456,7 @@
 <header class="masthead">
   <div class="wrap">
     <div class="masthead-top">
-      <div id="editionDate">Morning Edition</div>
+      <div id="editionDate">Daily Briefing</div>
       <div class="masthead-actions">
         <span id="statusText">Loading latest briefing…</span>
         <button type="button" class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">Dark</button>
@@ -466,7 +464,7 @@
     </div>
     <div class="brand-row">
       <h1>Daily World Briefing</h1>
-      <p>Bengaluru &middot; Karnataka &middot; India &middot; World &middot; Tech &middot; Science &middot; Business &middot; Metal &amp; Music</p>
+      <p>Bengaluru &middot; Karnataka &middot; India &middot; World &middot; Business &middot; Technology &middot; Music &middot; Sports</p>
     </div>
   </div>
 </header>
@@ -475,13 +473,13 @@
   <div class="wrap nav-inner">
     <div class="tabs" id="tabs"></div>
     <div class="search-wrap">
-      <input type="search" id="searchInput" placeholder="Search headlines, bands, sources…" aria-label="Search headlines">
+      <input type="search" id="searchInput" placeholder="Search headlines, cricket, bands…" aria-label="Search headlines">
     </div>
   </div>
 </nav>
 
 <main class="wrap" id="app" aria-live="polite">
-  <div class="notice">Fetching the latest morning briefing…</div>
+  <div class="notice">Fetching the latest briefing…</div>
 </main>
 
 <footer class="wrap foot">
@@ -492,13 +490,13 @@
 <button type="button" class="to-top" id="toTopBtn" aria-label="Go to top" title="Go to top">↑</button>
 
 <script>
-const DESKS = ['Edition', 'Bengaluru', 'India', 'World', 'Technology', 'Science', 'Business', 'Music', 'Saved'];
-const DESK_LABELS = { Edition: 'Morning Edition', Music: 'Metal & Music', Saved: 'Saved Stories' };
-const SAVE_KEY = 'dwb_saved_links_v2';
+const DESKS = ['Home', 'Bengaluru', 'India', 'World', 'Business', 'Technology', 'Music', 'Sports', 'Science', 'Saved'];
+const DESK_LABELS = { Home: 'Front Page', Music: 'Music · Power Metal', Saved: 'Saved Stories' };
+const SAVE_KEY = 'dwb_saved_links_v3';
 const THEME_KEY = 'dwb_theme_v1';
 
 let state = {
-  active: 'Edition',
+  active: 'Home',
   query: '',
   items: [],
   feedStats: null,
@@ -583,7 +581,7 @@ function badgesHtml(item) {
   }
   const tags = Array.isArray(item.tags) ? item.tags : [];
   tags.forEach(t => {
-    const cls = t === 'Power Metal' ? 'power' : (t.includes('Concert') ? 'tour' : '');
+    const cls = t === 'Power Metal' ? 'power' : (t === 'Cricket' ? 'cricket' : (t.includes('Concert') ? 'tour' : ''));
     parts.push(`<span class="pill ${cls}">${esc(t)}</span>`);
   });
   return parts.join('');
@@ -593,6 +591,7 @@ function kickerClass(cat) {
   if (cat === 'Bengaluru') return 'blr';
   if (cat === 'India') return 'india';
   if (cat === 'Music') return 'music';
+  if (cat === 'Sports') return 'sport';
   return '';
 }
 
@@ -629,9 +628,11 @@ function cardHtml(item, opts = {}) {
   const kc = kickerClass(item.category);
   const saved = isSaved(item.link);
   const showImg = opts.showImage !== false && item.image && safeUrl(item.image) !== '#';
-  const label = item.category === 'India' && item.subregion === 'Karnataka' ? 'Karnataka' : item.category;
+  const label = item.category === 'India' && item.subregion === 'Karnataka'
+    ? 'Karnataka'
+    : (item.category === 'Sports' ? item.subregion : (item.category === 'Music' ? 'Power Metal' : item.category));
   const ctaText = item.category === 'Music' && (item.tags || []).includes('New Release / Video')
-    ? 'Open release / video ↗' : 'Read ↗';
+    ? 'Open release ↗' : 'Read ↗';
   return `
     <article class="story">
       ${showImg ? `<img class="story-thumb" src="${esc(safeUrl(item.image))}" alt="" loading="lazy" onerror="this.remove()">` : ''}
@@ -652,16 +653,17 @@ function cardHtml(item, opts = {}) {
     </article>`;
 }
 
-function compactColHtml(cat, items) {
+function compactColHtml(cat, titleLabel, items, isMusic = false) {
   const top = items.slice(0, 5);
   return `
-    <div class="compact-col">
+    <div class="compact-col ${isMusic ? 'music-col' : ''}">
       <h3 class="col-title">
-        <span>${esc(cat)}</span>
+        <span>${esc(titleLabel)}</span>
         <button type="button" class="desk-link" data-jump="${esc(cat)}">More →</button>
       </h3>
-      ${top.length ? top.map(x => `
+      ${top.length ? top.map((x, idx) => `
         <div class="compact-item">
+          ${isMusic && idx === 0 && x.image && safeUrl(x.image) !== '#' ? `<img class="compact-thumb" src="${esc(safeUrl(x.image))}" alt="" loading="lazy" onerror="this.remove()">` : ''}
           <div class="meta-line">
             <span>${esc(x.source || '')}</span>
             <span>${esc(formatTime(x.published))}</span>
@@ -687,7 +689,27 @@ function renderIndiaGrouped(items, maxKA = 12, maxIN = 18) {
   return out || '<div class="notice">No India stories in this update.</div>';
 }
 
-function renderEdition(all) {
+function renderSportsGrouped(items, maxCric = 6, maxLocal = 3, maxWorld = 3) {
+  const cricket = items.filter(x => x.subregion === 'Cricket').slice(0, maxCric);
+  const local = items.filter(x => x.subregion === 'India').slice(0, maxLocal);
+  const world = items.filter(x => x.subregion === 'World').slice(0, maxWorld);
+  let out = '';
+  if (cricket.length) {
+    out += `<div class="subhead sport">Cricket</div>
+      <div class="grid-3">${cricket.map(x => cardHtml(x, { showImage: true })).join('')}</div>`;
+  }
+  if (local.length) {
+    out += `<div class="subhead sport" style="margin-top:20px;">Local &amp; India Sports</div>
+      <div class="grid-3">${local.map(x => cardHtml(x, { showImage: true })).join('')}</div>`;
+  }
+  if (world.length) {
+    out += `<div class="subhead sport" style="margin-top:20px;">World Sports</div>
+      <div class="grid-3">${world.map(x => cardHtml(x, { showImage: true })).join('')}</div>`;
+  }
+  return out || '<p style="color:var(--muted);margin:0;">No sports stories in the latest update.</p>';
+}
+
+function renderHome(all) {
   if (!all.length) {
     return `<div class="notice">No stories loaded yet. Open GitHub Actions and run <strong>Update briefing feed</strong> once to populate <code>data/news.json</code>.</div>`;
   }
@@ -695,10 +717,10 @@ function renderEdition(all) {
   const blr = all.filter(x => x.category === 'Bengaluru').slice(0, 6);
   const indiaAll = all.filter(x => x.category === 'India');
   const world = all.filter(x => x.category === 'World' && x.link !== lead.link).slice(0, 6);
-  const tech = all.filter(x => x.category === 'Technology');
-  const sci = all.filter(x => x.category === 'Science');
   const biz = all.filter(x => x.category === 'Business');
-  const music = all.filter(x => x.category === 'Music').slice(0, 6);
+  const tech = all.filter(x => x.category === 'Technology');
+  const music = all.filter(x => x.category === 'Music');
+  const sportsAll = all.filter(x => x.category === 'Sports');
   const leadHasImg = lead.image && safeUrl(lead.image) !== '#';
   const leadSaved = isSaved(lead.link);
 
@@ -747,23 +769,21 @@ function renderEdition(all) {
       <div class="grid-3">${world.map(x => cardHtml(x, { showImage: true })).join('')}</div>
     </section>
 
-    <section style="margin-top:34px;" aria-label="Technology, Science, and Business">
+    <section style="margin-top:34px;" aria-label="Business, Technology, and Music">
       <div class="grid-3">
-        ${compactColHtml('Technology', tech)}
-        ${compactColHtml('Science', sci)}
-        ${compactColHtml('Business', biz)}
+        ${compactColHtml('Business', 'Business', biz)}
+        ${compactColHtml('Technology', 'Technology', tech)}
+        ${compactColHtml('Music', 'Music · Power Metal', music, true)}
       </div>
     </section>
 
-    <section class="music-band" aria-label="Heavy Metal and Power Metal Music">
+    <section class="sports-band" aria-label="Sports Desk">
       <div class="desk-head">
-        <h2>Metal &amp; Music Desk</h2>
-        <button type="button" class="desk-link" data-jump="Music">Full Metal &amp; Music gallery →</button>
+        <h2>Sports Desk</h2>
+        <button type="button" class="desk-link" data-jump="Sports">Full Sports section →</button>
       </div>
-      <p class="music-note">Heavy metal &amp; power metal news, concerts, tours, and new releases. Release videos are linked directly to official publisher/artist pages to avoid copyright issues.</p>
-      ${music.length
-        ? `<div class="grid-3">${music.map(x => cardHtml(x, { showImage: true })).join('')}</div>`
-        : '<p style="color:#a8a29e;margin:0;">No music items in the latest update.</p>'}
+      <p class="sports-note">Cricket first, followed by local/India sports and world sports.</p>
+      ${renderSportsGrouped(sportsAll, 6, 3, 3)}
     </section>`;
 }
 
@@ -787,28 +807,36 @@ function render() {
       ${shown.length
         ? `<div class="grid-3">${shown.map(x => cardHtml(x)).join('')}</div>`
         : '<div class="notice">No saved stories yet. Click <strong>Save</strong> on any headline to keep it here in your browser.</div>'}`;
-  } else if (state.active === 'Edition' && !state.query.trim()) {
-    html = renderEdition(state.items);
+  } else if (state.active === 'Home' && !state.query.trim()) {
+    html = renderHome(state.items);
   } else if (state.active === 'India' && !state.query.trim()) {
     const indiaAll = state.items.filter(x => x.category === 'India');
     html = `
       <div class="desk-head"><h2 style="color:var(--india);">India Desk — Karnataka First, Then Rest of India</h2><span style="font-size:13px;color:var(--muted);">${indiaAll.length} stories</span></div>
       ${renderIndiaGrouped(indiaAll, 20, 30)}`;
+  } else if (state.active === 'Sports' && !state.query.trim()) {
+    const sportsAll = state.items.filter(x => x.category === 'Sports');
+    html = `
+      <section class="sports-band" style="margin-top:0;">
+        <div class="desk-head">
+          <h2>Sports Desk — Cricket, Local &amp; World</h2>
+          <span style="font-size:13px;color:var(--muted);">${sportsAll.length} stories</span>
+        </div>
+        ${renderSportsGrouped(sportsAll, 12, 9, 9)}
+      </section>`;
   } else if (state.active === 'Music' && !state.query.trim()) {
     const musicAll = state.items.filter(x => x.category === 'Music');
     html = `
-      <section class="music-band" style="margin-top:0;">
-        <div class="desk-head">
-          <h2>Heavy Metal &amp; Power Metal — News, Concerts &amp; Releases</h2>
-          <span style="font-size:13px;color:#d6d3d1;">${musicAll.length} stories</span>
-        </div>
-        <p class="music-note">Photos are loaded directly from publishers’ RSS feeds when supplied. To respect copyright, no videos are re-hosted or embedded here — release items link directly to the original publisher.</p>
-        ${musicAll.length
-          ? `<div class="grid-3">${musicAll.map(x => cardHtml(x, { showImage: true })).join('')}</div>`
-          : '<div class="notice">No music stories in the latest update.</div>'}
-      </section>`;
+      <div class="desk-head">
+        <h2 style="color:var(--music);">Music — Power Metal News, Concerts &amp; Releases</h2>
+        <span style="font-size:13px;color:var(--muted);">${musicAll.length} stories</span>
+      </div>
+      <p style="margin:0 0 16px;font-size:13px;color:var(--muted);">Showing Power Metal news, tours, photos, and release announcements. Videos link directly to the original publisher to avoid copyright issues.</p>
+      ${musicAll.length
+        ? `<div class="grid-3">${musicAll.map(x => cardHtml(x, { showImage: true })).join('')}</div>`
+        : '<div class="notice">No Power Metal stories in the latest update.</div>'}`;
   } else {
-    const base = state.active === 'Edition' ? state.items : state.items.filter(x => x.category === state.active);
+    const base = state.active === 'Home' ? state.items : state.items.filter(x => x.category === state.active);
     const shown = filterItems(base);
     const heading = state.query.trim()
       ? `Search: “${state.query.trim()}”`
@@ -848,7 +876,7 @@ async function load() {
   const todayStr = new Date().toLocaleDateString(undefined, {
     weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
   });
-  editionDateEl.textContent = `${todayStr} · Morning Edition`;
+  editionDateEl.textContent = todayStr;
   try {
     const resp = await fetch(`./data/news.json?t=${Date.now()}`, { cache: 'no-store' });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);

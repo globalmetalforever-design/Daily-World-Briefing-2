@@ -1,25 +1,21 @@
-DAILY WORLD BRIEFING — MORNING EDITION (GITHUB PAGES)
+DAILY WORLD BRIEFING (GITHUB PAGES)
 
-What changed in this edition
-- All BBC feeds have been removed.
-- Added Indian & regional sources: Times of India (Bengaluru, Mysuru, Hubballi, India, World, Tech, Science, Business), Republic World (India, World, Business), The Hindu (Bengaluru, Karnataka, National, Sci-Tech, Business), The New Indian Express (Bengaluru), The Indian Express, Citizen Matters Bengaluru, and Scroll.in.
+What is included in this edition
+- Clean masthead titled Daily World Briefing; main tab is "Front Page".
 - Dedicated regional hierarchy:
   * Standalone Bengaluru Desk on the front page and its own tab.
-  * India Desk displays Rest of Karnataka first, followed by Rest of India (Bengaluru stories are routed into the Bengaluru Desk so they don't duplicate).
-- Balanced global Technology & Science:
-  * Replaced US-dominated feeds with The Register (UK/Global), Euronews Next, Phys.org, ScienceDaily, The Hindu, The Indian Express, and Times of India.
-  * Round-robin source interleaving and gentle US-centric scoring adjustment give non-US and Indian stories equal prominence.
-- New Metal & Music Desk:
-  * Heavy metal & power metal news, concerts, tours, and new releases from Blabbermouth.net, MetalSucks, Angry Metal Guy, Loudwire, plus targeted Power Metal & Heavy Metal tour/release feeds.
-  * Extracts publisher photos from RSS media tags, enclosures, and embedded HTML <img> tags.
-  * To avoid copyright issues, no videos are re-hosted or embedded; release stories link directly to the original publisher.
-- Fixed "Go to Top" arrow button anchored at the bottom-right of the browser window on desktop and mobile.
-- Morning-ready GitHub Actions schedule: dedicated ~6:00 AM IST (00:30 UTC) run plus 4-hour updates.
+  * India Desk displays Rest of Karnataka first, followed by Rest of India.
+- 3-column front-page row: Business | Technology | Music.
+  * Music shows Power Metal news, concerts, tours, photos, and release announcements only.
+  * Videos link directly to the original publisher to avoid copyright issues.
+- Dedicated Sports Desk showcase band (where the Music band previously sat):
+  * Ordered Cricket first, followed by Local & India sports, then World sports.
+- All BBC feeds excluded; balanced global Technology & Science feeds avoid US dominance.
+- Indian sources include Times of India, Republic World, The Hindu, The New Indian Express, The Indian Express, Citizen Matters Bengaluru, and Scroll.in.
+- Fixed "Go to Top" arrow button anchored at the bottom-right of the browser window.
 
-One-time publishing steps (GitHub)
+Updating your existing GitHub repo
 1. Extract daily-world-briefing.zip.
-2. Upload the contents (index.html, scripts/, data/, .github/) to your repository's main branch, preserving folder structure (enable hidden items on Windows so .github is visible).
-3. Settings > Pages: Deploy from branch "main", folder "/(root)".
-4. Settings > Actions > General: Workflow permissions > "Read and write permissions".
-5. Actions > "Update briefing feed" > "Run workflow" to populate data/news.json.
-6. Open your GitHub Pages URL in any desktop or mobile browser.
+2. Upload and overwrite index.html and scripts/fetch_news.py in your repo's main branch.
+3. GitHub Actions ("Update briefing feed") will run automatically and populate data/news.json.
+4. Wait 1-2 minutes for GitHub Pages to redeploy, then hard-refresh with Ctrl+Shift+R.
