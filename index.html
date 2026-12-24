@@ -485,6 +485,7 @@
 <script>
 const DESKS = ['Home', 'Bengaluru', 'India', 'World', 'Business', 'Technology', 'Music', 'Sports', 'Science', 'Saved'];
 const DESK_LABELS = { Home: 'Front Page', Saved: 'Saved Stories' };
+const TOP_10_US_URL = 'https://www.billboard.com/charts/hot-100/';
 const SAVE_KEY = 'dwb_saved_links_v3';
 const THEME_KEY = 'dwb_theme_v1';
 
@@ -647,13 +648,15 @@ function cardHtml(item, opts = {}) {
 }
 
 function compactColHtml(cat, titleLabel, items, isMusic = false) {
-  const top = items.slice(0, 5);
+  const top = items.slice(0, 4);
+  const chartLink = cat === 'Music' ? `<div style="margin:0 0 10px;padding:7px 10px;border:1px solid var(--rule);background:var(--surface);font-size:12.5px;"><a class="read-link" href="${TOP_10_US_URL}" target="_blank" rel="noopener noreferrer">Top 10 Weekly US Songs (Billboard Hot 100) ↗</a></div>` : '';
   return `
     <div class="compact-col ${isMusic ? 'music-col' : ''}">
       <h3 class="col-title">
         <span>${esc(titleLabel)}</span>
         <button type="button" class="desk-link" data-jump="${esc(cat)}">More →</button>
       </h3>
+      ${chartLink}
       ${top.length ? top.map((x, idx) => `
         <div class="compact-item">
           ${isMusic && idx === 0 && x.image && safeUrl(x.image) !== '#' ? `<img class="compact-thumb" src="${esc(safeUrl(x.image))}" alt="" loading="lazy" onerror="this.remove()">` : ''}
@@ -707,9 +710,9 @@ function renderHome(all) {
     return `<div class="notice">No stories loaded yet. Open GitHub Actions and run <strong>Update briefing feed</strong> once to populate <code>data/news.json</code>.</div>`;
   }
   const lead = all.find(x => x.category === 'World' && x.image) || all.find(x => x.category === 'World') || all[0];
-  const blr = all.filter(x => x.category === 'Bengaluru').slice(0, 6);
+  const blr = all.filter(x => x.category === 'Bengaluru').slice(0, 2);
   const indiaAll = all.filter(x => x.category === 'India');
-  const world = all.filter(x => x.category === 'World' && x.link !== lead.link).slice(0, 6);
+  const world = all.filter(x => x.category === 'World' && x.link !== lead.link).slice(0, 9);
   const biz = all.filter(x => x.category === 'Business');
   const tech = all.filter(x => x.category === 'Technology');
   const music = all.filter(x => x.category === 'Music');
@@ -751,7 +754,7 @@ function renderHome(all) {
         <h2>India Desk</h2>
         <button type="button" class="desk-link" data-jump="India">Full India section →</button>
       </div>
-      ${renderIndiaGrouped(indiaAll, 3, 6)}
+      ${renderIndiaGrouped(indiaAll, 3, 5)}
     </section>
 
     <section aria-label="World News">
@@ -775,8 +778,8 @@ function renderHome(all) {
         <h2>Sports Desk</h2>
         <button type="button" class="desk-link" data-jump="Sports">Full Sports section →</button>
       </div>
-      
-      ${renderSportsGrouped(sportsAll, 6, 3, 3)}
+      <p class="sports-note">Balanced coverage: Cricket, Local &amp; India sports, and World sports.</p>
+      ${renderSportsGrouped(sportsAll, 2, 2, 2)}
     </section>`;
 }
 
@@ -815,7 +818,7 @@ function render() {
           <h2>Sports Desk — Cricket, Local &amp; World</h2>
           <span style="font-size:13px;color:var(--muted);">${sportsAll.length} stories</span>
         </div>
-        ${renderSportsGrouped(sportsAll, 12, 9, 9)}
+        ${renderSportsGrouped(sportsAll, 2, 2, 2)}
       </section>`;
   } else if (state.active === 'Music' && !state.query.trim()) {
     const musicAll = state.items.filter(x => x.category === 'Music');
@@ -823,6 +826,9 @@ function render() {
       <div class="desk-head">
         <h2>Music Briefing</h2>
         <span style="font-size:13px;color:var(--muted);">${musicAll.length} stories</span>
+      </div>
+      <div style="margin:0 0 16px;padding:10px 14px;border:1px solid var(--rule);background:var(--surface);font-size:13.5px;">
+        <a class="read-link" href="${TOP_10_US_URL}" target="_blank" rel="noopener noreferrer">Top 10 Weekly US Songs (Billboard Hot 100) ↗</a>
       </div>
       ${musicAll.length
         ? `<div class="grid-3">${musicAll.map(x => cardHtml(x, { showImage: true })).join('')}</div>`

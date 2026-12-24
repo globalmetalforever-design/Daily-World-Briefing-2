@@ -1,9 +1,17 @@
 #!/usr/bin/env python3
-"""Fetch, deduplicate, balance, and rank global, India, Bengaluru, Power Metal Music, and Sports RSS/Atom feeds.
+"""Fetch, deduplicate, balance, and rank a concise Daily World Briefing into data/news.json.
 
 Standard library only (Python 3.10+). No API keys required.
-BBC sources are excluded. Technology & Science apply regional diversity balancing.
-Sports orders Cricket first, then Local/India, then World. Music shows Power Metal only.
+BBC sources are excluded.
+
+Balance rules:
+- Core news: 50% India (10 stories) / 50% World (10 stories).
+  * Bengaluru is max 20% of the India side (2 stories).
+  * India Desk holds Rest of Karnataka first (up to 3) + Rest of India (5), favoring Indian politics.
+- US politics & Trump administration stories are excluded outside World, and capped in World (max 2).
+- Business, Technology, Science: compact 4 stories each.
+- Music: 5 stories total — trending pop, rap, & general music + 1-2 Power Metal items.
+- Sports: 6 stories total — 2 Cricket, 2 Local/India (non-Cricket), 2 World (non-Cricket).
 """
 from __future__ import annotations
 
@@ -24,13 +32,13 @@ OUT = ROOT / "data" / "news.json"
 
 # Tuple format: (category, source_name, feed_url, default_subregion)
 FEEDS: list[tuple[str, str, str, str]] = [
-    # --- Bengaluru (Dedicated Section) ---
+    # --- Bengaluru (max 20% of India = 2 stories) ---
     ("Bengaluru", "Times of India: Bengaluru", "https://timesofindia.indiatimes.com/rssfeeds/-2128833038.cms", "Bengaluru"),
     ("Bengaluru", "The Hindu: Bengaluru", "https://www.thehindu.com/news/cities/bangalore/feeder/default.rss", "Bengaluru"),
     ("Bengaluru", "The New Indian Express: Bengaluru", "https://www.newindianexpress.com/Cities/Bengaluru/rssfeed/?id=182&getXmlFeed=true", "Bengaluru"),
     ("Bengaluru", "Citizen Matters Bengaluru", "https://citizenmatters.in/feed", "Bengaluru"),
 
-    # --- India (Rest of Karnataka first, then Rest of India) ---
+    # --- India (Rest of Karnataka first, then Rest of India; Indian politics boosted) ---
     ("India", "The Hindu: Karnataka", "https://www.thehindu.com/news/national/karnataka/feeder/default.rss", "Karnataka"),
     ("India", "Times of India: Mysuru", "https://timesofindia.indiatimes.com/rssfeeds/3942693.cms", "Karnataka"),
     ("India", "Times of India: Hubballi", "https://timesofindia.indiatimes.com/rssfeeds/3942695.cms", "Karnataka"),
@@ -40,7 +48,7 @@ FEEDS: list[tuple[str, str, str, str]] = [
     ("India", "The Hindu: National", "https://www.thehindu.com/news/national/feeder/default.rss", "India"),
     ("India", "Scroll.in", "https://feeds.feedburner.com/ScrollinArticles.rss", "India"),
 
-    # --- World (no BBC) ---
+    # --- World (50% of core news; US/Trump strictly capped at 2) ---
     ("World", "The Guardian", "https://www.theguardian.com/world/rss", "World"),
     ("World", "Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml", "World"),
     ("World", "DW World", "https://rss.dw.com/rdf/rss-en-world", "World"),
@@ -49,33 +57,35 @@ FEEDS: list[tuple[str, str, str, str]] = [
     ("World", "Times of India: World", "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms", "World"),
     ("World", "Republic World", "https://news.google.com/rss/search?q=when:24h+site:republicworld.com/world-news&hl=en-IN&gl=IN&ceid=IN:en", "World"),
 
-    # --- Business (no BBC; Indian + global mix) ---
+    # --- Business (compact) ---
     ("Business", "Times of India: Business", "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms", "India"),
     ("Business", "The Hindu: Business", "https://www.thehindu.com/business/feeder/default.rss", "India"),
     ("Business", "The Indian Express: Business", "https://indianexpress.com/section/business/feed/", "India"),
     ("Business", "Republic World: Business", "https://news.google.com/rss/search?q=when:24h+site:republicworld.com/business&hl=en-IN&gl=IN&ceid=IN:en", "India"),
     ("Business", "The Guardian: Business", "https://www.theguardian.com/uk/business/rss", "Global"),
 
-    # --- Technology (balanced globally; non-US & Indian mix) ---
+    # --- Technology (compact, globally balanced) ---
     ("Technology", "The Register", "https://www.theregister.com/headlines.atom", "Global"),
     ("Technology", "The Hindu: Tech", "https://www.thehindu.com/sci-tech/technology/feeder/default.rss", "India"),
     ("Technology", "The Indian Express: Tech", "https://indianexpress.com/section/technology/feed/", "India"),
     ("Technology", "Times of India: Tech", "https://news.google.com/rss/search?q=when:24h+site:timesofindia.indiatimes.com/technology&hl=en-IN&gl=IN&ceid=IN:en", "India"),
     ("Technology", "Euronews Next", "https://www.euronews.com/rss?level=vertical&name=next", "Europe"),
 
-    # --- Science (balanced globally; no BBC) ---
+    # --- Science (compact, globally balanced) ---
     ("Science", "Phys.org", "https://phys.org/rss-feed/", "Global"),
     ("Science", "The Hindu: Science", "https://www.thehindu.com/sci-tech/science/feeder/default.rss", "India"),
     ("Science", "Times of India: Science", "https://timesofindia.indiatimes.com/rssfeeds/-2128672765.cms", "India"),
     ("Science", "The Indian Express: Science", "https://indianexpress.com/section/technology/science/feed/", "India"),
     ("Science", "ScienceDaily", "https://www.sciencedaily.com/rss/top/science.xml", "Global"),
 
-    # --- Music (Power Metal only; official links only) ---
+    # --- Music (trending Pop/Rap + 1-2 Power Metal items) ---
+    ("Music", "Billboard", "https://www.billboard.com/feed/", "Trending"),
+    ("Music", "NME Music", "https://www.nme.com/news/music/feed", "Trending"),
+    ("Music", "XXL Magazine", "https://www.xxlmag.com/feed/", "Trending"),
     ("Music", "Power Metal News", "https://news.google.com/rss/search?q=when:7d+%22power+metal%22+(album+OR+single+OR+release+OR+review+OR+tour+OR+concert)&hl=en&gl=IN&ceid=IN:en", "Power Metal"),
     ("Music", "Power Metal Bands", "https://news.google.com/rss/search?q=when:14d+(%22Blind+Guardian%22+OR+Helloween+OR+Sabaton+OR+Powerwolf+OR+DragonForce+OR+Stratovarius+OR+HammerFall+OR+Kamelot+OR+Avantasia+OR+%22Unleash+the+Archers%22+OR+%22Beast+in+Black%22)&hl=en&gl=IN&ceid=IN:en", "Power Metal"),
-    ("Music", "Power Metal Releases", "https://news.google.com/rss/search?q=when:14d+%22power+metal%22+(video+OR+premiere+OR+lyric+OR+%22new+album%22)&hl=en&gl=IN&ceid=IN:en", "Power Metal"),
 
-    # --- Sports (Cricket first, then Local/India, then World; no BBC) ---
+    # --- Sports (balanced: 2 Cricket, 2 Local/India other, 2 World other) ---
     ("Sports", "Times of India: Cricket", "https://timesofindia.indiatimes.com/rssfeeds/54829575.cms", "Cricket"),
     ("Sports", "The Indian Express: Cricket", "https://indianexpress.com/section/sports/cricket/feed/", "Cricket"),
     ("Sports", "ESPNcricinfo India", "https://www.espncricinfo.com/rss/content/story/feeds/6.xml", "Cricket"),
@@ -85,22 +95,29 @@ FEEDS: list[tuple[str, str, str, str]] = [
     ("Sports", "DW Sports", "https://news.google.com/rss/search?q=when:24h+site:dw.com/en/sports&hl=en&gl=IN&ceid=IN:en", "World"),
 ]
 
+# Tight, readable daily digest caps
+BENGALURU_LIMIT = 2      # Max 20% of the 10 India-side stories
+INDIA_KARNATAKA_MAX = 3  # Rest of Karnataka leads India Desk
+INDIA_REST_MAX = 5       # Rest of India (2 + 3 + 5 = 10 total India side)
+WORLD_LIMIT = 10         # 10 total World side = 50/50 India vs World
+WORLD_US_MAX = 2         # Strict cap on US/Trump stories inside World
+
 PER_CATEGORY_LIMIT = {
-    "Bengaluru": 18,
-    "India": 30,
-    "World": 24,
-    "Business": 20,
-    "Technology": 20,
-    "Science": 20,
-    "Music": 20,
-    "Sports": 30,
+    "Bengaluru": BENGALURU_LIMIT,
+    "India": INDIA_KARNATAKA_MAX + INDIA_REST_MAX,
+    "World": WORLD_LIMIT,
+    "Business": 4,
+    "Technology": 4,
+    "Science": 4,
+    "Music": 5,              # 3-4 Trending Pop/Rap + 1-2 Power Metal
+    "Sports": 6,             # 2 Cricket + 2 Local/India + 2 World
 }
 CATEGORY_ORDER = ["Bengaluru", "India", "World", "Business", "Technology", "Science", "Music", "Sports"]
 MAX_AGE_HOURS = 96
-MUSIC_MAX_AGE_HOURS = 336  # 14 days for Power Metal releases/tours
+MUSIC_MAX_AGE_HOURS = 336
 FETCH_TIMEOUT = 18
 MAX_FEED_BYTES = 3_500_000
-USER_AGENT = "DailyWorldBriefing/4.0 (+https://github.com; RSS reader)"
+USER_AGENT = "DailyWorldBriefing/5.0 (+https://github.com; RSS reader)"
 
 TRACKING_PARAMS = {
     "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content",
@@ -126,10 +143,20 @@ KARNATAKA_RE = re.compile(
     r"vidhana\s*soudha|cm\s*siddaramaiah|dk\s*shivakumar|kmf|nandini)\b",
     re.I,
 )
-US_FOCUS_RE = re.compile(
-    r"\b(u\.?s\.?\s|united\s+states|white\s+house|congress|senate|pentagon|"
-    r"american\s|california|texas|florida|new\s+york|washington\s+d\.?c\.?|"
-    r"\bfda\b|\bfcc\b|\bftc\b|\bsec\b|\bnasa\b|\btrump\b|\bbiden\b)\b",
+INDIA_POLITICS_RE = re.compile(
+    r"\b(parliament|lok\s*sabha|rajya\s*sabha|modi|amit\s*shah|rahul\s*gandhi|"
+    r"bjp|congress|nda|opposition|cabinet|supreme\s*court|election\s*commission|"
+    r"assembly|bill|policy|minister|governor|budget|rbi|nda|dm[k]|tmc|aap|jds)\b",
+    re.I,
+)
+US_POLITICS_RE = re.compile(
+    r"\b(trump|white\s*house|maga|u\.?s\.?\s*(?:senate|congress|house|admin|president|election|tariff|govt|government)|"
+    r"republicans?|democrats?|capitol\s*hill|pentagon|biden|kamala\s*harris|jd\s*vance|marco\s*rubio|"
+    r"executive\s*order|department\s*of\s*state|doge|elon\s*musk\s+trump)\b",
+    re.I,
+)
+US_GENERAL_RE = re.compile(
+    r"\b(u\.?s\.?\s|united\s+states|american\s|california|texas|florida|new\s+york|washington\s+d\.?c\.?|\bfda\b|\bfcc\b|\bftc\b|\bsec\b)\b",
     re.I,
 )
 POWER_METAL_RE = re.compile(
@@ -141,7 +168,7 @@ POWER_METAL_RE = re.compile(
     re.I,
 )
 CRICKET_RE = re.compile(
-    r"\b(cricket|ipl|wpl|t20|odi|test\s+match|ranji|bcci|icc|rcb|csk|ind\s+vs|"
+    r"\b(cricket|ipl|wpl|t20|odi|test\s+match|ranji|bcci|icc|rcb|csk|mi|kkr|ind\s+vs|"
     r"wicket|century|innings|batsman|batter|bowler|stumps|ashwin|kohli|rohit|bumrah)\b",
     re.I,
 )
@@ -159,7 +186,7 @@ class TextOnly(HTMLParser):
         self.parts.append(data)
 
 
-def clean_text(value: str, limit: int = 360) -> str:
+def clean_text(value: str, limit: int = 320) -> str:
     if not value:
         return ""
     unescaped = html.unescape(value)
@@ -279,7 +306,9 @@ def classify_region(category: str, default_subregion: str, title: str, desc: str
             return "Sports", "India"
         return "Sports", "World"
     if category == "Music":
-        return "Music", "Power Metal"
+        if default_subregion == "Power Metal" or POWER_METAL_RE.search(text):
+            return "Music", "Power Metal"
+        return "Music", "Trending"
     return category, default_subregion
 
 
@@ -292,7 +321,7 @@ def parse_feed(raw: bytes, category: str, source: str, default_subregion: str) -
         title = clean_text(child_text(node, "title"), limit=180)
         raw_desc = child_text(node, "description", "summary")
         raw_encoded = child_text(node, "encoded", "content")
-        desc = clean_text(raw_desc or raw_encoded, limit=340)
+        desc = clean_text(raw_desc or raw_encoded, limit=300)
         if desc and title and desc.lower().rstrip(".") == title.lower().rstrip("."):
             desc = ""
 
@@ -312,13 +341,19 @@ def parse_feed(raw: bytes, category: str, source: str, default_subregion: str) -
         if not title or not link:
             continue
 
+        blob = f"{title} {desc}"
+        is_us_politics = bool(US_POLITICS_RE.search(blob))
+        is_us_general = bool(US_GENERAL_RE.search(blob)) or is_us_politics
+
+        # All US politics/Trump items stay strictly inside World (dropped from every other desk)
+        if is_us_politics and category != "World":
+            continue
+
         final_cat, subregion = classify_region(category, default_subregion, title, desc)
         tags: list[str] = []
         if final_cat == "Music":
-            blob = f"{title} {desc}"
-            if not POWER_METAL_RE.search(blob):
+            if subregion == "Power Metal" and not POWER_METAL_RE.search(blob):
                 continue
-            tags.append("Power Metal")
             if CONCERT_RE.search(blob):
                 tags.append("Concert / Tour")
             if VIDEO_RELEASE_RE.search(blob):
@@ -341,7 +376,8 @@ def parse_feed(raw: bytes, category: str, source: str, default_subregion: str) -
             "published": pub_dt.isoformat(timespec="minutes") if pub_dt else "",
             "image": extract_image(node, [raw_desc, raw_encoded]),
             "tags": tags,
-            "us_centric": bool(US_FOCUS_RE.search(f"{title} {desc}")),
+            "is_us": is_us_general,
+            "is_india_politics": bool(INDIA_POLITICS_RE.search(blob)),
             "_dt": pub_dt,
             "_tokens": title_tokens(title),
         })
@@ -372,28 +408,20 @@ def rank_score(item: dict, now: datetime) -> float:
     summary_bonus = 10.0 if len(item["description"]) >= 50 else 0.0
     image_bonus = 8.0 if item["image"] else 0.0
 
-    # Reduce US prominence in Technology & Science so all regions get equal preference
-    us_penalty = 0.0
-    if item["category"] in ("Technology", "Science") and item.get("us_centric"):
-        us_penalty = 22.0
+    # Favor Indian politics inside India Desk
+    politics_bonus = 22.0 if (item["category"] == "India" and item.get("is_india_politics")) else 0.0
+
+    # De-prioritize US stories across World/Tech/Science/Business
+    us_penalty = 28.0 if item.get("is_us") and item["category"] in ("World", "Technology", "Science", "Business") else 0.0
 
     music_bonus = 0.0
     if item["category"] == "Music":
-        if "Concert / Tour" in item["tags"]:
-            music_bonus += 14.0
         if "New Release / Video" in item["tags"]:
-            music_bonus += 12.0
-        if item["image"]:
             music_bonus += 10.0
+        if item["image"]:
+            music_bonus += 8.0
 
-    sports_bonus = 0.0
-    if item["category"] == "Sports":
-        if item["subregion"] == "Cricket":
-            sports_bonus += 30.0
-        elif item["subregion"] == "India":
-            sports_bonus += 12.0
-
-    return recency + consensus_bonus + summary_bonus + image_bonus + music_bonus + sports_bonus - us_penalty
+    return recency + consensus_bonus + summary_bonus + image_bonus + politics_bonus + music_bonus - us_penalty
 
 
 def interleave_by_source(items: list[dict], limit: int) -> list[dict]:
@@ -505,16 +533,28 @@ def main() -> None:
         limit = PER_CATEGORY_LIMIT[cat]
 
         if cat == "India":
-            karnataka = [x for x in cat_items if x["subregion"] == "Karnataka"][:12]
-            rest_india = [x for x in cat_items if x["subregion"] != "Karnataka"][: limit - len(karnataka)]
+            karnataka = [x for x in cat_items if x["subregion"] == "Karnataka"][:INDIA_KARNATAKA_MAX]
+            rest_india = [x for x in cat_items if x["subregion"] != "Karnataka"][:INDIA_REST_MAX]
             selected = karnataka + rest_india
+        elif cat == "World":
+            # Cap US/Trump items to at most 2 inside World so non-US regions dominate
+            us_items = [x for x in cat_items if x.get("is_us")][:WORLD_US_MAX]
+            non_us = [x for x in cat_items if not x.get("is_us")][: limit - len(us_items)]
+            selected = (non_us + us_items)[:limit]
+        elif cat == "Music":
+            # Mix of trending Pop/Rap + 1-2 Power Metal stories
+            pm = [x for x in cat_items if x["subregion"] == "Power Metal"][:2]
+            trending = [x for x in cat_items if x["subregion"] != "Power Metal"][: limit - len(pm)]
+            selected = (trending + pm)[:limit]
         elif cat == "Sports":
-            cricket = [x for x in cat_items if x["subregion"] == "Cricket"][:12]
-            local_sp = [x for x in cat_items if x["subregion"] == "India"][:9]
-            world_sp = [x for x in cat_items if x["subregion"] == "World"][:9]
-            selected = (cricket + local_sp + world_sp)[:limit]
-        elif cat in ("Technology", "Science"):
-            selected = interleave_by_source(cat_items, limit)
+            # Equal 2-2-2 balance: Cricket, Local/India (non-Cricket), World (non-Cricket)
+            cricket = [x for x in cat_items if x["subregion"] == "Cricket"][:2]
+            local_other = [x for x in cat_items if x["subregion"] == "India"][:2]
+            world_other = [x for x in cat_items if x["subregion"] == "World"][:2]
+            selected = (cricket + local_other + world_other)[:limit]
+        elif cat in ("Technology", "Science", "Business"):
+            non_us = [x for x in cat_items if not x.get("is_us")]
+            selected = interleave_by_source(non_us or cat_items, limit)
         else:
             selected = cat_items[:limit]
 
