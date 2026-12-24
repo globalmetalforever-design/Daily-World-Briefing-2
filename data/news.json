@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:02:19+00:00",
+  "updated_at": "2026-12-24T06:34:36+00:00",
   "edition_date": "2026-12-24",
   "feed_stats": {
     "total": 46,
@@ -29,12 +29,12 @@
       "image": "https://th-i.thgim.com/public/incoming/u76hnd/article71851552.ece/alternates/LANDSCAPE_1200/FL%20VARSHA%20IMAGE.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.12
+      "score": 138.37
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: National",
+      "source": "The Hindu: Karnataka",
       "title": "Caste survey report creates churn in Karnataka Congress yet again",
       "description": "Siddaramaiah publicly urging the State government to accept the report of the Madhusudan R. Naik-headed Commission and take steps to implement it has stirred the pot",
       "link": "https://www.thehindu.com/news/national/karnataka/caste-survey-report-creates-churn-in-karnataka-congress-yet-again/article71849682.ece",
@@ -42,7 +42,7 @@
       "image": "https://th-i.thgim.com/public/incoming/h2k9w6/article71850106.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-21%20at%2012.56.08%202.JPEG",
       "tags": [],
       "also_covered_by": [],
-      "score": 124.73
+      "score": 123.98
     },
     {
       "category": "India",
@@ -55,7 +55,20 @@
       "image": "https://static.toiimg.com/photo/msid-136992057,imgsize-53236.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 124.15
+      "score": 123.4
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: National",
+      "title": "Bharat Taxi launch in Karnataka: No consultations held with State government, BMTC or BMRCL, says Centre",
+      "description": "Platform records ₹196.69 crore in cumulative driver earnings across the country; Union Minister for Cooperation Amit Shah said that the expansion of Bharat Taxi into Karnataka would depend on operational feasibility, statutory approvals, infrastructure readiness and the onboarding of members.",
+      "link": "https://www.thehindu.com/news/national/karnataka/bharat-taxi-launch-in-karnataka-no-consultations-held-with-state-government-bmtc-or-bmrcl-says-centre/article71849109.ece",
+      "published": "2026-12-24T06:17+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/c7cbdv/article71849361.ece/alternates/LANDSCAPE_1200/PTI06_27_2026_000313B.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.59
     },
     {
       "category": "India",
@@ -68,20 +81,7 @@
       "image": "https://static.toiimg.com/photo/msid-137001337,imgsize-816936.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 130.59
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Bengaluru",
-      "title": "A year of record results and stiff opposition to policy on government schools in Karnataka",
-      "description": "There was intense opposition to the State government’s move to bring sweeping changes in government schools — developing Karnataka Public Schools by merging nearby schools, and launching a school mentoring scheme.",
-      "link": "https://www.thehindu.com/news/national/karnataka/a-year-of-record-results-and-stiff-opposition-to-policy-on-government-schools-in-karnataka/article71849676.ece",
-      "published": "2026-12-23T16:14+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/huu5ip/article71850067.ece/alternates/LANDSCAPE_1200/19_mn%20SSLC%20Exam%20in%20Udupi.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 120.69
+      "score": 129.84
     },
     {
       "category": "India",
@@ -96,7 +96,7 @@
       "also_covered_by": [
         "Times of India: India"
       ],
-      "score": 157.66
+      "score": 156.9
     },
     {
       "category": "India",
@@ -111,7 +111,7 @@
       "also_covered_by": [
         "Republic World"
       ],
-      "score": 152.07
+      "score": 151.31
     },
     {
       "category": "India",
@@ -124,7 +124,7 @@
       "image": "https://th-i.thgim.com/public/incoming/wxzhrr/article71849864.ece/alternates/LANDSCAPE_1200/20261219448L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.61
+      "score": 138.86
     },
     {
       "category": "India",
@@ -137,7 +137,7 @@
       "image": "https://th-i.thgim.com/public/incoming/e80l14/article71850244.ece/alternates/LANDSCAPE_1200/BVR_5165.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.59
+      "score": 138.83
     },
     {
       "category": "India",
@@ -150,7 +150,7 @@
       "image": "https://static.toiimg.com/photo/msid-137003740,imgsize-83418.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.28
+      "score": 138.53
     },
     {
       "category": "World",
@@ -165,7 +165,7 @@
       "also_covered_by": [
         "Al Jazeera"
       ],
-      "score": 134.61
+      "score": 133.86
     },
     {
       "category": "World",
@@ -180,7 +180,20 @@
       "also_covered_by": [
         "Le Monde (English)"
       ],
-      "score": 130.36
+      "score": 129.61
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+      "description": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, the former climate…",
+      "link": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+      "published": "2026-12-24T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/ee58b598373919dbba11e8941d12aee749cd0ebf/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=b16a278030ad0e311b678d2e1985731e",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.21
     },
     {
       "category": "World",
@@ -193,7 +206,7 @@
       "image": "https://static.toiimg.com/photo/msid-137004120,imgsize-110030.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.42
+      "score": 116.66
     },
     {
       "category": "World",
@@ -206,7 +219,7 @@
       "image": "https://static.toiimg.com/photo/msid-137001690,imgsize-976237.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.34
+      "score": 116.59
     },
     {
       "category": "World",
@@ -219,7 +232,7 @@
       "image": "https://i.guim.co.uk/img/media/c68b930c8b040f3ef2c008e594040707d6a444c9/0_0_3096_2477/master/3096.jpg?width=140&quality=85&auto=format&fit=max&s=4a0bbd1a2f8f0106aed4c1447ab02de5",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.3
+      "score": 116.54
     },
     {
       "category": "World",
@@ -232,7 +245,7 @@
       "image": "https://i.guim.co.uk/img/media/1b41c6db015bbc1c59eaff0b7b9c51ccaa6f5683/739_0_13003_10400/master/13003.jpg?width=140&quality=85&auto=format&fit=max&s=89ce25385c3bcf8b9da559123c0d3379",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.47
+      "score": 115.71
     },
     {
       "category": "World",
@@ -245,20 +258,22 @@
       "image": "https://static.toiimg.com/photo/msid-136981166,imgsize-171460.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.03
+      "score": 115.28
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Three Utah fifth graders set up a hot chocolate stand for their teacher after her husband was diagnosed with brain cancer, expecting up to $700, and in just 2 hours they raised…",
-      "description": "Three students in fifth grade in Ogden, Utah, organised a hot chocolate fundraiser to support teacher Melissa Port's family. Port had told her class that her husband, Jeremie, had been diagnosed with grade three astrocytoma. Danny Peterson, Ari Gemar and Devyn Schow prepared the stand with help…",
-      "link": "https://timesofindia.indiatimes.com/world/us/three-utah-fifth-graders-set-up-a-hot-chocolate-stand-for-their-teacher-after-her-husband-was-diagnosed-with-brain-cancer-expecting-up-to-700-and-in-just-2-hours-they-raised-more-than-4500/articleshow/136979678.cms",
-      "published": "2026-12-24T04:36+00:00",
-      "image": "https://static.toiimg.com/photo/msid-136979985,imgsize-374116.cms",
+      "source": "Al Jazeera",
+      "title": "US and China extend trade truce by 6 months",
+      "description": "Washington and Beijing agree to extend pause in US-China trade war to July 10, 2027.",
+      "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "published": "2026-12-24T00:30+00:00",
+      "image": "https://i.guim.co.uk/img/media/a8a236d16770ae84d84e246472e0d2ecd41b00ab/245_0_2985_2389/master/2985.jpg?width=140&quality=85&auto=format&fit=max&s=569565439743f13de6867ea977f16ef5",
       "tags": [],
-      "also_covered_by": [],
-      "score": 116.0
+      "also_covered_by": [
+        "The Guardian"
+      ],
+      "score": 99.5
     },
     {
       "category": "World",
@@ -271,20 +286,7 @@
       "image": "https://static.toiimg.com/photo/msid-137003671,imgsize-128170.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.39
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Le Monde (English)",
-      "title": "Mark Carney: 2026, the year Canada's prime minister earned international recognition",
-      "description": "Catapulted onto the international stage by his speech in Davos, Switzerland, in January, the leader cast himself as a symbol of resistance to Donald Trump and his hegemonic ambitions. But in Canada, his honeymoon appears to be coming to an end.",
-      "link": "https://www.lemonde.fr/en/international/article/2026/12/24/mark-carney-2026-the-year-canada-s-prime-minister-earned-international-recognition_6811708_4.html",
-      "published": "2026-12-24T04:12+00:00",
-      "image": "https://img.lemde.fr/2026/12/23/163/0/5500/2750/644/322/60/0/f42e7b9_upload-1-4mkcjsll68tw-2026-09-17t121239z-585874887-rc2xknalk1g9-rtrmadp-3-eu-canada.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 87.45
+      "score": 88.63
     },
     {
       "category": "Business",
@@ -299,7 +301,20 @@
       "also_covered_by": [
         "The Hindu: Business"
       ],
-      "score": 130.26
+      "score": 129.5
+    },
+    {
+      "category": "Business",
+      "subregion": "Global",
+      "source": "The Guardian: Business",
+      "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
+      "description": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of living Workers in the UK are facing the biggest drop in real wages since Liz Truss was prime minister, economists have warned, as the cost of living crisis sparked by the Iran war intensifies. Four…",
+      "link": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
+      "published": "2026-12-24T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/d3d8d64d7eb06d025646776c89c30fa9fb5fdf20/22_0_2916_2333/master/2916.jpg?width=140&quality=85&auto=format&fit=max&s=b44875e3bf0ed460c7823d5f65d3da16",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.21
     },
     {
       "category": "Business",
@@ -312,20 +327,7 @@
       "image": "https://th-i.thgim.com/public/business/61a02d/article71849586.ece/alternates/LANDSCAPE_1200/23.12.2026%20Bharat%20Biotech%20CEO%20Sai%20D%20Prasad%20.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 112.89
-    },
-    {
-      "category": "Business",
-      "subregion": "Global",
-      "source": "The Guardian: Business",
-      "title": "Home Bargains pays out near £60m dividend to one of Britain’s richest families",
-      "description": "Majority of £58m went to billionaire founder Tom Morris, who set up first store in Liverpool in 1976 One of Britain’s richest families has received a near £60m dividend from Home Bargains, the Liverpool-based budget retailer which has thrived while rivals such as Poundland struggled. The vast…",
-      "link": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
-      "published": "2026-12-23T13:28+00:00",
-      "image": "https://i.guim.co.uk/img/media/dba08bc7fda0610bade1565cbd1135b27cbba1cf/359_0_4799_3840/master/4799.jpg?width=140&quality=85&auto=format&fit=max&s=bc9ea112fdfd09e9be4f743b1760c75c",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 94.81
+      "score": 112.14
     },
     {
       "category": "Business",
@@ -338,7 +340,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 86.91
+      "score": 86.16
     },
     {
       "category": "Technology",
@@ -351,7 +353,7 @@
       "image": "https://th-i.thgim.com/public/news/national/jlcwbm/article71850217.ece/alternates/LANDSCAPE_1200/iStock-1395154390.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.62
+      "score": 116.86
     },
     {
       "category": "Technology",
@@ -364,7 +366,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.25
+      "score": 108.49
     },
     {
       "category": "Technology",
@@ -377,7 +379,7 @@
       "image": "https://image.theregister.com/?imageId=5311670&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 101.83
+      "score": 101.08
     },
     {
       "category": "Technology",
@@ -390,7 +392,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 79.16
+      "score": 78.41
     },
     {
       "category": "Science",
@@ -403,7 +405,7 @@
       "image": "https://th-i.thgim.com/public/incoming/3yo2y/article71840590.ece/alternates/LANDSCAPE_1200/6607_17_10_2024_20_0_22_5_17_10_SUPERMOONLUCKNOW_E.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.77
+      "score": 114.02
     },
     {
       "category": "Science",
@@ -416,7 +418,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/adding-rock-to-farm-fi.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 108.61
+      "score": 107.86
     },
     {
       "category": "Science",
@@ -429,7 +431,7 @@
       "image": "https://static.toiimg.com/photo/msid-136954006,imgsize-158962.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 107.38
+      "score": 106.62
     },
     {
       "category": "Science",
@@ -442,7 +444,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 92.39
+      "score": 91.64
     },
     {
       "category": "Music",
@@ -455,7 +457,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/P1186FBC-e1797639971336.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 118.5
+      "score": 117.75
     },
     {
       "category": "Music",
@@ -468,7 +470,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2025/11/diddy-fox-theatre-2021-billboard-1800.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 118.1
+      "score": 117.35
     },
     {
       "category": "Music",
@@ -481,7 +483,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/Sign-up-to-Philo-TV-online-1.jpg?w=942&h=623&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.11
+      "score": 116.36
     },
     {
       "category": "Music",
@@ -494,7 +496,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 100.51
+      "score": 99.76
     },
     {
       "category": "Music",
@@ -509,7 +511,7 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 93.51
+      "score": 92.75
     },
     {
       "category": "Sports",
@@ -524,7 +526,7 @@
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 116.75
+      "score": 115.99
     },
     {
       "category": "Sports",
@@ -539,7 +541,7 @@
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 115.95
+      "score": 115.19
     },
     {
       "category": "Sports",
@@ -554,7 +556,7 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 117.55
+      "score": 116.8
     },
     {
       "category": "Sports",
@@ -569,7 +571,7 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 116.64
+      "score": 115.88
     },
     {
       "category": "Sports",
@@ -584,7 +586,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 96.98
+      "score": 96.22
     },
     {
       "category": "Sports",
@@ -599,7 +601,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 96.48
+      "score": 95.73
     }
   ]
 }
