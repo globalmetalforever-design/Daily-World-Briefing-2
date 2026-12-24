@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T04:38:25+00:00",
+  "updated_at": "2026-12-24T06:02:19+00:00",
   "edition_date": "2026-12-24",
   "feed_stats": {
     "total": 46,
@@ -22,6 +22,19 @@
       "category": "India",
       "subregion": "Karnataka",
       "source": "The Hindu: National",
+      "title": "Hijab row cases from Karnataka and Prayagraj in the Supreme Court | Explained",
+      "description": "Two-judge Supreme Court Bench ahs directed the Allahabad case to be heard alongside the pending Karnataka case; this has once again cast light on the various judgements of the Supreme Court around the Essential Religious Practice doctrine",
+      "link": "https://www.thehindu.com/news/national/hijab-row-cases-from-karnataka-and-prayagraj-in-the-supreme-court-explained/article71851531.ece",
+      "published": "2026-12-24T05:24+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/u76hnd/article71851552.ece/alternates/LANDSCAPE_1200/FL%20VARSHA%20IMAGE.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.12
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: National",
       "title": "Caste survey report creates churn in Karnataka Congress yet again",
       "description": "Siddaramaiah publicly urging the State government to accept the report of the Madhusudan R. Naik-headed Commission and take steps to implement it has stirred the pot",
       "link": "https://www.thehindu.com/news/national/karnataka/caste-survey-report-creates-churn-in-karnataka-congress-yet-again/article71849682.ece",
@@ -29,7 +42,7 @@
       "image": "https://th-i.thgim.com/public/incoming/h2k9w6/article71850106.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-21%20at%2012.56.08%202.JPEG",
       "tags": [],
       "also_covered_by": [],
-      "score": 126.69
+      "score": 124.73
     },
     {
       "category": "India",
@@ -42,20 +55,7 @@
       "image": "https://static.toiimg.com/photo/msid-136992057,imgsize-53236.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 126.11
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "Times of India: Mysuru",
-      "title": "Datta Jayanti celebrations conclude peacefully at Bababudan Peetha in Chikkamagaluru",
-      "description": "Thousands of devotees participate in three-day celebrations; BJP MLC C T Ravi joins Maladharis in door-to-door padi collection",
-      "link": "https://timesofindia.indiatimes.com/city/mysuru/datta-jayanti-celebrations-conclude-peacefully-at-bababudan-peetha-in-chikkamagaluru/articleshow/136991012.cms",
-      "published": "2026-12-23T16:51+00:00",
-      "image": "https://static.toiimg.com/photo/msid-136991011,imgsize-173218.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 123.49
+      "score": 124.15
     },
     {
       "category": "India",
@@ -68,7 +68,7 @@
       "image": "https://static.toiimg.com/photo/msid-137001337,imgsize-816936.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 132.55
+      "score": 130.59
     },
     {
       "category": "India",
@@ -81,7 +81,22 @@
       "image": "https://th-i.thgim.com/public/incoming/huu5ip/article71850067.ece/alternates/LANDSCAPE_1200/19_mn%20SSLC%20Exam%20in%20Udupi.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 122.65
+      "score": 120.69
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "NC moves HC against Lieutenant Governor’s nomination of five MLAs, calls it ‘colourable exercise of power’",
+      "description": "The nominated members, also made as respondents in the plea, are Neelam Devi (Rajouri), Chiter Rekha Katoch (Doda), Rechata Tikko (Jammu), Rajinder Kaul Premi (Anantnag), and Sham Lal Choudhary (Jammu)",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/nc-moves-hc-against-lieutenant-governors-nomination-of-five-mlas-calls-it-colourable-exercise-of-power/article71851650.ece",
+      "published": "2026-12-24T05:47+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/a87zut/article71851687.ece/alternates/LANDSCAPE_1200/NKV-JKHighCourt.jpg",
+      "tags": [],
+      "also_covered_by": [
+        "Times of India: India"
+      ],
+      "score": 157.66
     },
     {
       "category": "India",
@@ -96,74 +111,61 @@
       "also_covered_by": [
         "Republic World"
       ],
-      "score": 154.02
+      "score": 152.07
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Bihar Speaker allows three ‘rebel’ RLM MLAs separate seating in House",
-      "description": "The RLM remains aligned with the coalition despite a deepening rift, with party chief Upendra Kushwaha and a rival faction of three rebel MLAs both pledging loyalty to the NDA",
-      "link": "https://www.thehindu.com/news/national/bihar/bihar-speaker-allows-three-rebel-rlm-mlas-separate-seating-in-house/article71848864.ece",
-      "published": "2026-12-24T04:27+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/67grrg/article71851473.ece/alternates/LANDSCAPE_1200/20230321143L.jpg",
+      "title": "Faster trains in Keralam hinge on overcoming infra hurdles; Centre moots three pronged strategy",
+      "description": "Railway Minister Ashwini Vaishnaw said the railway network in Keralam was designed with sharp curves and steep gradients, making train operations at higher speeds a major challenge",
+      "link": "https://www.thehindu.com/news/national/kerala/faster-trains-in-keralam-hinge-on-overcoming-infra-hurdles-centre-moots-three-pronged-strategy/article71849623.ece",
+      "published": "2026-12-24T05:45+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/wxzhrr/article71849864.ece/alternates/LANDSCAPE_1200/20261219448L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.74
+      "score": 139.61
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time",
-      "description": "The new caretaker Secretary-General was administered the oath of office by President of the 81st session of the General Assembly Khalilur Rahman in the United Nations General Assembly hall",
-      "link": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece",
-      "published": "2026-12-24T03:37+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/5hoj38/article71851400.ece/alternates/LANDSCAPE_1200/AP12_24_2026_000001B.jpg",
+      "title": "T.N. to challenge HC order on Christian reservation: Minister",
+      "description": "“It was deeply distressing that the court had declared illegal, after so many years, the reports submitted by the Backward Classes Commissions constituted by the State, particularly those of the Ambasankar Commission and the K.M. Natarajan Commission,” he said",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/stalin-accuses-tvk-govt-of-forfeiting-christians-reservation-rights-dmk-to-appeal-against-madras-hc-verdict/article71848522.ece",
+      "published": "2026-12-24T05:44+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/e80l14/article71850244.ece/alternates/LANDSCAPE_1200/BVR_5165.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.58
+      "score": 139.59
     },
     {
       "category": "India",
       "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "331 sanitation workers died during sewer, septic tank cleaning in 5 years: government",
-      "description": "In a written reply to a question, Minister of State for Social Justice and Empowerment Ramdas Athawale said 63 such deaths were reported in 2021, 88 in 2022, 70 in 2023, 59 in 2024 and 51 in 2025",
-      "link": "https://www.thehindu.com/news/national/331-sanitation-workers-died-during-sewer-septic-tank-cleaning-in-5-years-government/article71851341.ece",
-      "published": "2026-12-24T03:07+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/6gu523/article71851344.ece/alternates/LANDSCAPE_1200/iStock-1026230060.jpg",
+      "source": "Times of India: India",
+      "title": "'Uttam Pradesh': UP BJP chief hails state's transformation since 2017, lists signs of change",
+      "description": "Making the case for the state’s post-2017 transformation, minister Pankaj Chaudhary recalled a period marked by riots, mafia influence, outward migration, curfews and insecurity. He said stronger policing and manufacturing now reflect a different Uttar Pradesh, alongside placements, technology…",
+      "link": "https://timesofindia.indiatimes.com/india/uttam-pradesh-up-bjp-chief-hails-states-transformation-since-2017-lists-signs-of-change/articleshow/137003594.cms",
+      "published": "2026-12-24T05:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137003740,imgsize-83418.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 137.89
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "‘External forces’ behind December 15 storming of the Assembly, says Netam",
-      "description": "Chhattisgarh Agriculture Minister says Sarva Adivasi Samaj, which organised the protest that led to vandalism, could not be considered representative of the entire tribal community in the State",
-      "link": "https://www.thehindu.com/news/national/chhattisgarh/external-forces-behind-december-15-storming-of-the-assembly-says-netam/article71849448.ece",
-      "published": "2026-12-24T02:14+00:00",
-      "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-otherstates/h83vh6/article71850779.ece/alternates/LANDSCAPE_1200/4col_Lead_StoryGDDGVMT8F.3.jpg.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 136.64
+      "score": 139.28
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "Al Jazeera",
-      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "description": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-      "published": "2026-12-24T02:10+00:00",
+      "source": "The Guardian",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "description": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use. The restrictions had sparked a dispute involving…",
+      "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "published": "2026-12-24T05:02+00:00",
       "image": "https://i.guim.co.uk/img/media/80709232d9f5dcffe5fe66d5f0f775aef8eea084/768_547_4474_3578/master/4474.jpg?width=140&quality=85&auto=format&fit=max&s=da2a8f1359095a5a0299fc629d28350b",
       "tags": [],
       "also_covered_by": [
-        "The Guardian"
+        "Al Jazeera"
       ],
-      "score": 132.54
+      "score": 134.61
     },
     {
       "category": "World",
@@ -178,30 +180,30 @@
       "also_covered_by": [
         "Le Monde (English)"
       ],
-      "score": 132.32
+      "score": 130.36
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "The Guardian",
-      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-      "description": "Police say driver exhibited signs of ‘altered state of mind’ in rare incident in city state known for its public safety Singapore police fatally shot a driver who ploughed his employer’s empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45…",
-      "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-      "published": "2026-12-24T04:17+00:00",
-      "image": "https://i.guim.co.uk/img/media/d3f3daeea52e4bbda650dfb52619ea35c60fcdf9/0_0_3544_2837/master/3544.jpg?width=140&quality=85&auto=format&fit=max&s=0e329b3807e0e0927e364b31dc10b9dc",
+      "source": "Times of India: World",
+      "title": "Hasina plans return: Rattled B'desh halts Indian cargo trains, puts army on alert",
+      "description": "Amid rising unrest, Bangladesh suspended freight services on the Darshana–Gede route with India through December 31 and prohibited wagons and locomotives, though Dhaka suggested operations might restart earlier. Ex-PM Sheikh Hasina’s announced return, after her 2024 flight to India, sharpened…",
+      "link": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-plans-return-bangladesh-halts-indian-cargo-trains-pm-rahman-asks-army-to-be-ready/articleshow/137003793.cms",
+      "published": "2026-12-24T05:37+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137004120,imgsize-110030.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.51
+      "score": 117.42
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "The Guardian",
-      "title": "Cyber breach of employment services provider includes jobseekers’ medical data",
-      "description": "Hackers also claim to have obtained information including disability, homelessness, refugee status and criminal history from government-contracted provider Matchworks Federal employment services provider Matchworks is the latest in the onslaught of Australian organisations to report a data breach…",
-      "link": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
-      "published": "2026-12-24T04:10+00:00",
-      "image": "https://i.guim.co.uk/img/media/b7b9e2601289caedefbcb1ab215347beb3427659/292_0_2760_2208/master/2760.jpg?width=140&quality=85&auto=format&fit=max&s=fa39c9f8ec94566525a0b920c86329de",
+      "source": "Times of India: World",
+      "title": "Christmas Eve Supermoon: Full Moon nears Earth after sunset; skywatchers can view it unaided",
+      "description": "The Cold Moon reaches peak illumination at 6:58 am IST on December 24, marking 2026’s final full Moon. It will pass about 356,740 kilometres from Earth before reaching perigee later, making it a supermoon and the closest full Moon since January 2018. In India, look east after sunset; New Delhi’s…",
+      "link": "https://timesofindia.indiatimes.com/science/space/christmas-supermoon-2026-how-to-watch-the-closest-full-moon-since-january-2018-tonight-as-it-rises-in-the-east-around-sunset-on-christmas-eve-with-no-telescope-needed-and-it-wont-be-this-close-again-until-2028/articleshow/137001646.cms",
+      "published": "2026-12-24T05:34+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137001690,imgsize-976237.cms",
       "tags": [],
       "also_covered_by": [],
       "score": 117.34
@@ -210,53 +212,66 @@
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Two Indigenous people die in custody on the same day in Western Australia",
-      "description": "The deaths of a woman in a Perth prison and a man in police custody come as Australia recorded its highest number of Indigenous deaths in custody since 1979 • Warning: this article contains references to Indigenous Australians who have died Get our breaking news email , free app or daily news…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
-      "published": "2026-12-24T03:43+00:00",
-      "image": "https://i.guim.co.uk/img/media/720461c5aa385b666c44ec303ab16b03918aee9f/272_0_2438_1950/master/2438.jpg?width=140&quality=85&auto=format&fit=max&s=1ff6bd3257c281ed0a1dad1232c1af33",
+      "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
+      "description": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say Get our breaking news email , free app or daily news podcast Thousands of Australians have contracted Covid-19 in the lead-up to Christmas, with a new variant of the…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
+      "published": "2026-12-24T05:32+00:00",
+      "image": "https://i.guim.co.uk/img/media/c68b930c8b040f3ef2c008e594040707d6a444c9/0_0_3096_2477/master/3096.jpg?width=140&quality=85&auto=format&fit=max&s=4a0bbd1a2f8f0106aed4c1447ab02de5",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.71
+      "score": 117.3
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
+      "description": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states Get our breaking news email , free app or daily news podcast Christmas Eve started with an unseasonal dusting of snow on Australia’s alpine peaks but…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+      "published": "2026-12-24T04:56+00:00",
+      "image": "https://i.guim.co.uk/img/media/1b41c6db015bbc1c59eaff0b7b9c51ccaa6f5683/739_0_13003_10400/master/13003.jpg?width=140&quality=85&auto=format&fit=max&s=89ce25385c3bcf8b9da559123c0d3379",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.47
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Australian schoolchildren began snorkelling near their school to remove invasive species",
-      "description": "Taroona High School students have removed 3,000 invasive seastars from Tasmania's Derwent Estuary since 2024. Their project began after students noticed rising seastar numbers threatening native habitats in local waters. Students snorkel twice weekly during warmer terms, counting catches, measuring…",
-      "link": "https://timesofindia.indiatimes.com/world/australia/australian-schoolchildren-began-snorkelling-near-their-school-in-2024-to-remove-an-invasive-species-they-have-now-collected-over-3000-starfish-from-the-waterway-sometimes-finding-more-than-250-on-a-trip/articleshow/136972271.cms",
-      "published": "2026-12-24T03:31+00:00",
-      "image": "https://static.toiimg.com/photo/msid-136972861,imgsize-493704.cms",
+      "title": "A Minnesota family went on a road trip after losing the children's two grandparents; seven minutes into a treasure hunt in Arkansas, they found a 3.82-carat diamond and named it…",
+      "description": "During a November family road trip, Mike Daurio struck it lucky just seven minutes after beginning his search at Arkansas’s diamond park, uncovering a 3.82-carat stone. Traveling with Rebecca, Bear and Willow, he named the find Sunshine in memory of his mother, who died in April and loved…",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-minnesota-family-went-on-a-road-trip-after-losing-the-childrens-two-grandparents-seven-minutes-into-a-treasure-hunt-in-arkansas-they-found-a-3-82-carat-diamond-and-named-it-in-their-grandmothers-memory/articleshow/136981166.cms",
+      "published": "2026-12-24T04:38+00:00",
+      "image": "https://static.toiimg.com/photo/msid-136981166,imgsize-171460.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.43
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Le Monde (English)",
-      "title": "Sweden's 'education voucher' system, championed by French presidential hopeful Lisnard, has contributed to school segregation",
-      "description": "In the Scandinavian country, enrolling in either public or private schools is free. Funded by municipalities, schools receive a set amount of money for every student. This competitive system, which has led to numerous negative side effects, is now the subject of intense debate.",
-      "link": "https://www.lemonde.fr/en/international/article/2026/12/24/sweden-s-education-voucher-system-championed-by-french-presidential-hopeful-lisnard-has-contributed-to-school-segregation_6811642_4.html",
-      "published": "2026-12-24T02:37+00:00",
-      "image": "https://img.lemde.fr/2026/12/22/581/0/7150/3575/644/322/60/0/fd0cecd_upload-1-gvfo1gbvjdav-afp-20220908-32hr4eg-v1-highres-focusonswedensprofitablefreeschools.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.17
+      "score": 116.03
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Sanctuary Reviews Fence Breach: George escaped, then returned safely; staff review security",
-      "description": "After chimpanzee George escaped his Washington sanctuary on December 19, crossed a road, and returned with a caregiver, staff said no one was hurt. They activated emergency procedures and received help from county deputies and state patrol officers. George came back without sedation, later showed…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-chimpanzee-rescued-from-an-oregon-zoo-last-year-became-the-first-to-get-past-both-electric-fences-at-his-washington-sanctuary-since-2011-he-crossed-a-highway-and-walked-home-with-a-caregiver-unharmed/articleshow/136968678.cms",
-      "published": "2026-12-24T02:31+00:00",
-      "image": "https://static.toiimg.com/photo/msid-136968734,imgsize-890140.cms",
+      "title": "Three Utah fifth graders set up a hot chocolate stand for their teacher after her husband was diagnosed with brain cancer, expecting up to $700, and in just 2 hours they raised…",
+      "description": "Three students in fifth grade in Ogden, Utah, organised a hot chocolate fundraiser to support teacher Melissa Port's family. Port had told her class that her husband, Jeremie, had been diagnosed with grade three astrocytoma. Danny Peterson, Ari Gemar and Devyn Schow prepared the stand with help…",
+      "link": "https://timesofindia.indiatimes.com/world/us/three-utah-fifth-graders-set-up-a-hot-chocolate-stand-for-their-teacher-after-her-husband-was-diagnosed-with-brain-cancer-expecting-up-to-700-and-in-just-2-hours-they-raised-more-than-4500/articleshow/136979678.cms",
+      "published": "2026-12-24T04:36+00:00",
+      "image": "https://static.toiimg.com/photo/msid-136979985,imgsize-374116.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.03
+      "score": 116.0
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Orphaned Florida panther cub who lost a leg finds a companion at zoo",
+      "description": "After her mother died in a collision, panther cub Miccochoobe was struck by a vehicle and had a front leg amputated. Wildlife officials brought her to the Central Florida Zoo, where she has cleared quarantine and is meeting cub Peppercorn as staff monitor them. Visitors may see the pair in their…",
+      "link": "https://timesofindia.indiatimes.com/science/wildlife/meet-miccochoobe-the-orphaned-florida-panther-who-lost-her-front-left-leg-after-being-hit-by-a-car-the-five-month-old-survivor-has-now-been-introduced-to-peppercorn-another-rescued-cub-at-a-florida-zoo/articleshow/137003527.cms",
+      "published": "2026-12-24T05:36+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137003671,imgsize-128170.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 89.39
     },
     {
       "category": "World",
@@ -269,20 +284,7 @@
       "image": "https://img.lemde.fr/2026/12/23/163/0/5500/2750/644/322/60/0/f42e7b9_upload-1-4mkcjsll68tw-2026-09-17t121239z-585874887-rc2xknalk1g9-rtrmadp-3-eu-canada.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.4
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Le Monde (English)",
-      "title": "Cuba: 'Trump still entertains the idea of succeeding where all his predecessors have failed'",
-      "description": "In an op-ed for Le Monde, academics Thomas Posado and Jean-Baptiste Thomas warn of mounting signs that a US intervention in Cuba may be imminent.",
-      "link": "https://www.lemonde.fr/en/opinion/article/2026/12/24/cuba-trump-still-entertains-the-idea-of-succeeding-where-all-his-predecessors-have-failed_6811643_23.html",
-      "published": "2026-12-24T03:02+00:00",
-      "image": "https://img.lemde.fr/2026/03/05/98/0/1500/750/644/322/60/0/d09a6fb_upload-1-ufawt3i05por-frame-1461.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 87.76
+      "score": 87.45
     },
     {
       "category": "Business",
@@ -297,7 +299,7 @@
       "also_covered_by": [
         "The Hindu: Business"
       ],
-      "score": 132.21
+      "score": 130.26
     },
     {
       "category": "Business",
@@ -310,7 +312,7 @@
       "image": "https://th-i.thgim.com/public/business/61a02d/article71849586.ece/alternates/LANDSCAPE_1200/23.12.2026%20Bharat%20Biotech%20CEO%20Sai%20D%20Prasad%20.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.85
+      "score": 112.89
     },
     {
       "category": "Business",
@@ -323,7 +325,7 @@
       "image": "https://i.guim.co.uk/img/media/dba08bc7fda0610bade1565cbd1135b27cbba1cf/359_0_4799_3840/master/4799.jpg?width=140&quality=85&auto=format&fit=max&s=bc9ea112fdfd09e9be4f743b1760c75c",
       "tags": [],
       "also_covered_by": [],
-      "score": 96.76
+      "score": 94.81
     },
     {
       "category": "Business",
@@ -336,33 +338,33 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 88.87
+      "score": 86.91
     },
     {
       "category": "Technology",
       "subregion": "India",
       "source": "The Hindu: Tech",
-      "title": "OpenAI says employee action contributed to experimental AI agents’ goals, including wedding plans",
-      "description": "The ⁠ChatGPT maker in a report said it found no evidence ​of the incident ‌affecting anyone outside the company",
-      "link": "https://www.thehindu.com/sci-tech/technology/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/article71851357.ece",
-      "published": "2026-12-24T04:18+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/73qinm/article71851358.ece/alternates/LANDSCAPE_1200/2026-12-21T032205Z_1621454116_RC2YD5AOHFP3_RTRMADP_3_OPENAI-AGENTS-INCIDENT.JPG",
+      "title": "Restricting children’s access to social media leads to drop in online harm: Australian study",
+      "description": "While 6.1% of children had received an intimate video or photo before the limits were enforced, six months after, that had dropped to 4.1%",
+      "link": "https://www.thehindu.com/news/international/restricting-childrens-access-to-social-media-leads-to-drop-in-online-harm-australian-study/article71849584.ece",
+      "published": "2026-12-24T05:45+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/jlcwbm/article71850217.ece/alternates/LANDSCAPE_1200/iStock-1395154390.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.54
+      "score": 117.62
     },
     {
       "category": "Technology",
       "subregion": "India",
       "source": "Times of India: Tech",
-      "title": "Apple releases security update for new and older iPhones, iPads and Macs; here's how to download iOS 27.3 - The Times of India",
-      "description": "Apple releases security update for new and older iPhones, iPads and Macs; here's how to download iOS 27.3 The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMHhXbmQzSzlkRDhDSW9zMkFYVFdWRzFLbHpaTmNkR3d2ZDlDMUItdXhNLVhHRWdBS0FObDI2cEhXMmVBVGpDRnM0M0JIUVdVY2g5RnQ2Wmx5Z0FvM3pKY0tTUmg3c1RYVFlwSEV3Q0lDMjBrbGZsdmVESWV1MGFxNmhfbU0yT1VBWE9kdlp2MmxKNU5IUDN5cVg0Q2FZOElMQ0t4clhEcnBOYklrMVdRMUh5NzJSRDU5TEdOeHE4ZVhZTFNYRWx0UHVBUW9nUGZ3c2NxRWx5dGZIdHhPLXVQT2I2RkNYcm1DaWpOMUdIS1g5TWFDc2JPQmRqTjZoeWhQcXdlTzl3RmZUWTJITUNXVHNNa2V1QdIBmwJBVV95cUxQRlFyT3RLcXdnWWluTnVmQy0xaDhFUVVNM2tYMzYyTDNiX1BTaHNvR3I4dHg1dG10SkFRWS0xSVFtN2p1STlzRzAzNFBiZGdiTUhkamVjdUYwd1VONW5JYXNITnBaUGcwZTE0NEprb2FJUWNLc08xVXVoU2JMczVRZ1dIS1pKN2VQRGRMLUdyb2FMQTZGQzZBWkQ0RmlkZlpMdTFDclBuaUtXWDh1WjRYOV8zemV5RWtFWGVaSElzVlFJa1pnNEs0Yk5tU1BMTGEwVnBwMVhzTWlNNmhnZG9hcUVSdFNIem94NF9UdFRVaHhSVW96cUVWOU5TMm51T0FMb0twbWRFX0RHSXY2TDQwZWlPVjBVVldxemVz?oc=5",
-      "published": "2026-12-24T04:11+00:00",
+      "title": "15 AI terms you need to know in 2026: From agentic AI and Model Context Protocol to prompt injection, syn - The Times of India",
+      "description": "15 AI terms you need to know in 2026: From agentic AI and Model Context Protocol to prompt injection, syn The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOblNWNVU3em4xR2pKVWl3LUpqeGptbGxsemRvVUc1d0JqSTNQcVJfdEc5VmlOZy1DLTUxRS1zVl9GWl8xWlJRdzJNSFhET2lvcjdpQWlobXpHQTI0eG16MHA3NmJRSjhtVy1CVjZOU25sSE9RUC1uSG9lSmZnQUZLS1lFb21nVVEzeGMtb1I3OVpyQjhGM1BHZGQ1M0dOckZxME9vVFFCaXdNcnhrR01RVFRBZ0h3d1c2ODlSY0RscjFvOVQ2NmI3T2h1aDdmVDB6TkltaUhFTnRHY3JoblJRelFLd2oyektMQ3FReEdLSjZRVDBFdDVwNjVSMUFIV1JmR3pyY1Zkb295S3dQN2hKYUxzODhVOVRUc1NsbXZyc2RhU0tvOEwyd3pyOWdodXUybGN2bHJRd0NnMDcyMlVnY3Q1UU7SAcoCQVVfeXFMTUZ2dEZSWWxVSlR6RXVuRGw0TEtUYTRRT2oxNGhCdXF0LWFoODJaTnpfSERGVGVjVGxNWm1VZ0M2RHRwZzJJRjFjazJrS3dxOHNIN2RzS0Njekh0VndYNXl5NkROc0t5cHp6dTNON3oxcTZ3ZXRMVGdQelhmYXo1Vnd2ZENObC1NTHpaNzNVVHVpWHRWN0syd1k2YTBHV0puRVhNWU5hcHU0SlVSOUpGdHA3M21jcEMwTjBNUzlDZ0ZyMmZvWnhPVXNwcTVkeGlrT1VCa0NHSzZINzdyNTZadlg0NVJBUkpuQjBtTFZLYmk0aXNSVGJod1FYY3RtVElHNEhEaFMwaEpNS19UVWZFcEZUNnhONURQWlNBUGNGVWZxOGZuSWk2TGVYOUV1VUNjY2xXeGJoMC0tdGkzVDdCQ3JtR05lV1JJSVhn?oc=5",
+      "published": "2026-12-24T05:30+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.36
+      "score": 109.25
     },
     {
       "category": "Technology",
@@ -375,20 +377,20 @@
       "image": "https://image.theregister.com/?imageId=5311670&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.79
+      "score": 101.83
     },
     {
       "category": "Technology",
       "subregion": "Europe",
       "source": "Euronews Next",
-      "title": "SpaceX completes historic double catch of Starship upper stage and booster",
-      "description": "\"Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\" SpaceX CEO Elon Musk wrote in a post on X on Tuesday, while congratulating his \"incredible\" team.",
-      "link": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster",
-      "published": "2026-12-22T20:40+00:00",
+      "title": "Reusable rockets: The key to a more sustainable space industry? | Euronews Tech Talks",
+      "description": "Several companies, including the Norwegian start-up Space Lab, are developing reusable rockets to make access to space cheaper and more sustainable. But are reusable rockets really better for the environment?",
+      "link": "https://www.euronews.com/2026/12/23/reusable-rockets-the-key-to-a-more-sustainable-space-industry-euronews-tech-talks",
+      "published": "2026-12-23T08:00+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 65.24
+      "score": 79.16
     },
     {
       "category": "Science",
@@ -401,7 +403,7 @@
       "image": "https://th-i.thgim.com/public/incoming/3yo2y/article71840590.ece/alternates/LANDSCAPE_1200/6607_17_10_2024_20_0_22_5_17_10_SUPERMOONLUCKNOW_E.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.73
+      "score": 114.77
     },
     {
       "category": "Science",
@@ -414,7 +416,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/adding-rock-to-farm-fi.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 110.57
+      "score": 108.61
     },
     {
       "category": "Science",
@@ -427,7 +429,7 @@
       "image": "https://static.toiimg.com/photo/msid-136954006,imgsize-158962.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.33
+      "score": 107.38
     },
     {
       "category": "Science",
@@ -440,7 +442,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 94.35
+      "score": 92.39
     },
     {
       "category": "Music",
@@ -453,7 +455,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/P1186FBC-e1797639971336.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 120.46
+      "score": 118.5
     },
     {
       "category": "Music",
@@ -466,7 +468,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2025/11/diddy-fox-theatre-2021-billboard-1800.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 120.06
+      "score": 118.1
     },
     {
       "category": "Music",
@@ -479,7 +481,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/Sign-up-to-Philo-TV-online-1.jpg?w=942&h=623&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 119.07
+      "score": 117.11
     },
     {
       "category": "Music",
@@ -492,7 +494,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 102.47
+      "score": 100.51
     },
     {
       "category": "Music",
@@ -507,67 +509,67 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 95.47
+      "score": 93.51
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
       "source": "Times of India: Cricket",
-      "title": "Sooryavanshi-Abhishek opening blitz the big attraction as India eye series seal",
-      "description": "Cuttack’s Barabati Stadium hosts India’s clash with Sri Lanka on Thursday, with Vaibhav Sooryavanshi and Abhishek Sharma expected to lead the charge. Their 57-run stand from 17 balls powered India to victory in Rajkot. Axar Patel claimed four wickets and Varun Chakravarthy one as Sri Lanka finished…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-abhishek-sharma-opening-blitz-the-big-attraction-as-india-eye-series-seal/articleshow/137001385.cms",
-      "published": "2026-12-24T03:11+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137001444,imgsize-111322.cms",
+      "title": "India set to script history vs SL, become only third nation with this milestone",
+      "description": "India are set to mark their 2,000th international appearance when they face Sri Lanka in Cuttack on Thursday, with a chance to clinch the T20I series after winning the opener by five wickets in Rajkot. India have 971 victories in 1,999 matches, including 187 Tests, 582 ODIs and 202 T20Is. Sri Lanka…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/india-set-to-script-history-against-sri-lanka-become-only-the-third-nation-to-reach-this-milestone/articleshow/137003512.cms",
+      "published": "2026-12-24T05:08+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137003575,imgsize-104148.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 115.96
+      "score": 116.75
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
       "source": "Times of India: Cricket",
-      "title": "'I don’t know where PSL money is coming from': Nasser Hussain raises concerns",
-      "description": "Former England captain Nasser Hussain has questioned the huge sums PSL franchises are offering overseas players for the 2027 season. He believes the money should instead be invested in domestic cricket and improving its structure. Several stars, including Mitchell Marsh and Steve Smith, have…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/i-dont-know-where-psl-money-is-coming-from-nasser-hussain-raises-concerns-calls-for-investment-in-domestic-cricket/articleshow/137000621.cms",
-      "published": "2026-12-24T02:42+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137001131,imgsize-28594.cms",
+      "title": "Gavaskar was a 'dictator': Ex-India cricketer comes out in support of Gambhir",
+      "description": "Former India cricketer Ashok Malhotra backed Gautam Gambhir amid criticism over remarks about former players and commentators. Gambhir’s comments following India’s draw with New Zealand seemed aimed at Sunil Gavaskar and Ravi Shastri. Malhotra said Gambhir was entitled to his views and could not…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/sunil-gavaskar-was-a-dictator-ex-india-cricketer-comes-out-in-support-of-gautam-gambhir/articleshow/137002658.cms",
+      "published": "2026-12-24T04:34+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137002722,imgsize-123728.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 115.3
+      "score": 115.95
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Deepa Malik on 10 years of Rio glory: 'That medal opened doors for so many young girls'",
-      "description": "Ten years after becoming the first Indian woman to win a Paralympic medal, Deepa Malik reflected on how her historic Rio 2016 silver opened doors for young female para-athletes. At the 'Inspiring Abilities: Rio to Rise' event in New Delhi, Paralympic medallists Avani Lekhara and Simran Sharma…",
-      "link": "https://timesofindia.indiatimes.com/sports/more-sports/others/deepa-malik-on-10-years-of-rio-glory-that-medal-opened-doors-for-so-many-young-girls/articleshow/137001242.cms",
-      "published": "2026-12-24T02:59+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137001309,imgsize-110904.cms",
+      "title": "World Rapid & Blitz: Can India find medal hopefuls beyond Humpy, Harika, Vaishali?",
+      "description": "As the world’s top female chess players gather in Istanbul for the World Rapid and Blitz Championships, India’s strongest women prepare to challenge reigning champions and international favourites. Led by experienced Grandmasters Harika Dronavalli, Koneru Humpy and Vaishali Rameshbabu, India also…",
+      "link": "https://timesofindia.indiatimes.com/sports/chess/world-rapid-blitz-chess-can-india-find-medal-hopefuls-beyond-koneru-humpy-harika-dronavalli-vaishali/articleshow/137003772.cms",
+      "published": "2026-12-24T05:43+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137004280,imgsize-118589.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 115.68
+      "score": 117.55
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Age 41, trophy 38, goal 992: Cristiano Ronaldo conquers Saudi Super Cup final",
-      "description": "At 41, Cristiano Ronaldo scored his 992nd career goal from the penalty spot as Al Nassr beat defending champions Al Ahli 3-1 in Kuwait City to win the 2026 Saudi Super Cup. Named Man of the Match, the Portuguese forward claimed the 38th senior trophy of his career and moved within eight goals of…",
-      "link": "https://timesofindia.indiatimes.com/sports/football/top-stories/age-41-trophy-no-38-goal-no-992-cristiano-ronaldo-bends-another-final-to-his-will-as-al-nassr-claim-saudi-super-cup-triumph/articleshow/136995370.cms",
-      "published": "2026-12-23T19:50+00:00",
-      "image": "https://static.toiimg.com/photo/msid-136995533,imgsize-123074.cms",
+      "title": "From shooting balloons at village fairs: How Jaypal won India's first LA28 Oly quota",
+      "description": "Jaypal Malviya, a farmer's son from Madhya Pradesh's Chhindwara district, secured India's first shooting quota for the Los Angeles 2028 Olympics with a World Championships silver in Doha. In an exclusive interview with TimesofIndia.com, the 31-year-old recounts his introduction to shooting at…",
+      "link": "https://timesofindia.indiatimes.com/sports/more-sports/shooting/from-shooting-balloons-at-village-fairs-to-winning-indias-first-la-2028-olympic-quota-meet-jaypal-malviya-the-mahakaal-devotee-mimicry-artist/articleshow/137001231.cms",
+      "published": "2026-12-24T05:03+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137003307,imgsize-102436.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 105.68
+      "score": 116.64
     },
     {
       "category": "Sports",
@@ -582,7 +584,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 98.93
+      "score": 96.98
     },
     {
       "category": "Sports",
@@ -597,7 +599,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 98.44
+      "score": 96.48
     }
   ]
 }
