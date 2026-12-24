@@ -1,12 +1,12 @@
 DAILY WORLD BRIEFING (GITHUB PAGES)
 
 Overview
+- Uniform 3-column layout throughout.
 - Concise daily briefing balanced 50% India (10 stories) / 50% World (10 stories):
-  * Bengaluru Desk: max 20% of the India side (2 stories).
-  * India Desk: Rest of Karnataka first (3 stories), then Rest of India (5 stories), prioritizing Indian politics.
+  * India Desk: Karnataka first (5 stories — max 2 from Bengaluru), then Rest of India (5 stories), prioritizing Indian politics.
   * World Briefing: 10 stories with US/Trump stories strictly capped at 2. US politics is excluded from all other desks.
 - 3-column row: Business (4), Technology (4), Music (5: trending pop, rap, & global music + 1-2 Power Metal stories, with a Top 10 Weekly US Songs link at the top).
-- Sports Desk: balanced 6 stories — 2 Cricket, 2 Local/India (other sports), 2 World (other sports).
+- Sports Desk: balanced 6 stories in a 3-column grid — 2 Cricket, 2 Local/India (other sports), 2 World (other sports).
 - Science: compact 4 stories in the Science tab.
 - Zero BBC sources. Fixed Go to Top arrow at bottom-right.
 

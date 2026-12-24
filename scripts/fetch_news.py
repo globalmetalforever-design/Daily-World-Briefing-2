@@ -33,10 +33,10 @@ OUT = ROOT / "data" / "news.json"
 # Tuple format: (category, source_name, feed_url, default_subregion)
 FEEDS: list[tuple[str, str, str, str]] = [
     # --- Bengaluru (max 20% of India = 2 stories) ---
-    ("Bengaluru", "Times of India: Bengaluru", "https://timesofindia.indiatimes.com/rssfeeds/-2128833038.cms", "Bengaluru"),
-    ("Bengaluru", "The Hindu: Bengaluru", "https://www.thehindu.com/news/cities/bangalore/feeder/default.rss", "Bengaluru"),
-    ("Bengaluru", "The New Indian Express: Bengaluru", "https://www.newindianexpress.com/Cities/Bengaluru/rssfeed/?id=182&getXmlFeed=true", "Bengaluru"),
-    ("Bengaluru", "Citizen Matters Bengaluru", "https://citizenmatters.in/feed", "Bengaluru"),
+    ("India", "Times of India: Bengaluru", "https://timesofindia.indiatimes.com/rssfeeds/-2128833038.cms", "Karnataka"),
+    ("India", "The Hindu: Bengaluru", "https://www.thehindu.com/news/cities/bangalore/feeder/default.rss", "Karnataka"),
+    ("India", "The New Indian Express: Bengaluru", "https://www.newindianexpress.com/Cities/Bengaluru/rssfeed/?id=182&getXmlFeed=true", "Karnataka"),
+    ("India", "Citizen Matters Bengaluru", "https://citizenmatters.in/feed", "Karnataka"),
 
     # --- India (Rest of Karnataka first, then Rest of India; Indian politics boosted) ---
     ("India", "The Hindu: Karnataka", "https://www.thehindu.com/news/national/karnataka/feeder/default.rss", "Karnataka"),
@@ -96,14 +96,13 @@ FEEDS: list[tuple[str, str, str, str]] = [
 ]
 
 # Tight, readable daily digest caps
-BENGALURU_LIMIT = 2      # Max 20% of the 10 India-side stories
-INDIA_KARNATAKA_MAX = 3  # Rest of Karnataka leads India Desk
-INDIA_REST_MAX = 5       # Rest of India (2 + 3 + 5 = 10 total India side)
+BENGALURU_LIMIT = 2      # Max 20% of the 10 India-side stories (inside Karnataka)
+INDIA_KARNATAKA_MAX = 5  # Karnataka total (up to 2 Bengaluru + 3 Rest of Karnataka)
+INDIA_REST_MAX = 5       # Rest of India (5 + 5 = 10 total India side)
 WORLD_LIMIT = 10         # 10 total World side = 50/50 India vs World
 WORLD_US_MAX = 2         # Strict cap on US/Trump stories inside World
 
 PER_CATEGORY_LIMIT = {
-    "Bengaluru": BENGALURU_LIMIT,
     "India": INDIA_KARNATAKA_MAX + INDIA_REST_MAX,
     "World": WORLD_LIMIT,
     "Business": 4,
@@ -112,7 +111,7 @@ PER_CATEGORY_LIMIT = {
     "Music": 5,              # 3-4 Trending Pop/Rap + 1-2 Power Metal
     "Sports": 6,             # 2 Cricket + 2 Local/India + 2 World
 }
-CATEGORY_ORDER = ["Bengaluru", "India", "World", "Business", "Technology", "Science", "Music", "Sports"]
+CATEGORY_ORDER = ["India", "World", "Business", "Technology", "Science", "Music", "Sports"]
 MAX_AGE_HOURS = 96
 MUSIC_MAX_AGE_HOURS = 336
 FETCH_TIMEOUT = 18
@@ -292,13 +291,9 @@ def is_similar_story(tokens_a: set[str], tokens_b: set[str]) -> bool:
 def classify_region(category: str, default_subregion: str, title: str, desc: str) -> tuple[str, str]:
     text = f"{title} {desc}"
     if category == "India":
-        if BENGALURU_RE.search(text):
-            return "Bengaluru", "Bengaluru"
-        if default_subregion == "Karnataka" or KARNATAKA_RE.search(text):
+        if default_subregion == "Karnataka" or BENGALURU_RE.search(text) or KARNATAKA_RE.search(text):
             return "India", "Karnataka"
         return "India", "India"
-    if category == "Bengaluru":
-        return "Bengaluru", "Bengaluru"
     if category == "Sports":
         if default_subregion == "Cricket" or CRICKET_RE.search(text):
             return "Sports", "Cricket"
@@ -378,6 +373,7 @@ def parse_feed(raw: bytes, category: str, source: str, default_subregion: str) -
             "tags": tags,
             "is_us": is_us_general,
             "is_india_politics": bool(INDIA_POLITICS_RE.search(blob)),
+            "is_bengaluru": bool(BENGALURU_RE.search(blob) or "bengaluru" in source.lower()),
             "_dt": pub_dt,
             "_tokens": title_tokens(title),
         })
@@ -533,7 +529,10 @@ def main() -> None:
         limit = PER_CATEGORY_LIMIT[cat]
 
         if cat == "India":
-            karnataka = [x for x in cat_items if x["subregion"] == "Karnataka"][:INDIA_KARNATAKA_MAX]
+            ka_all = [x for x in cat_items if x["subregion"] == "Karnataka"]
+            ka_blr = [x for x in ka_all if x.get("is_bengaluru")][:BENGALURU_LIMIT]
+            ka_other = [x for x in ka_all if not x.get("is_bengaluru")][: INDIA_KARNATAKA_MAX - len(ka_blr)]
+            karnataka = ka_other + ka_blr  # Karnataka first (capped at 2 Bengaluru inside it)
             rest_india = [x for x in cat_items if x["subregion"] != "Karnataka"][:INDIA_REST_MAX]
             selected = karnataka + rest_india
         elif cat == "World":

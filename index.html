@@ -14,8 +14,6 @@
     --rule: #d6d0c4;
     --rule-strong: #1c1917;
     --accent: #1d4ed8;
-    --blr: #0f766e;
-    --blr-bg: #f0fdfa;
     --india: #b45309;
     --india-bg: #fff8ed;
     --sport: #15803d;
@@ -31,8 +29,6 @@
     --rule: #2e2d33;
     --rule-strong: #e7e3da;
     --accent: #60a5fa;
-    --blr: #2dd4bf;
-    --blr-bg: #122120;
     --india: #f59e0b;
     --india-bg: #231c12;
     --sport: #4ade80;
@@ -139,7 +135,6 @@
   }
   .tabs button:hover { color: var(--ink); background: var(--badge-bg); }
   .tabs button.active { background: var(--ink); color: var(--paper); }
-  .tabs button[data-cat="Bengaluru"].active { background: var(--blr); color: #fff; }
   .tabs button[data-cat="India"].active { background: var(--india); color: #fff; }
   .tabs button[data-cat="Sports"].active { background: var(--sport); color: #fff; }
   .search-wrap { flex: 0 1 230px; min-width: 170px; }
@@ -171,7 +166,6 @@
     text-transform: uppercase;
     color: var(--accent);
   }
-  .kicker.blr { color: var(--blr); }
   .kicker.india { color: var(--india); }
   .kicker.sport { color: var(--sport); }
   .pill {
@@ -272,7 +266,6 @@
     color: var(--accent);
     text-decoration: none;
   }
-  .read-link.blr { color: var(--blr); }
   .read-link.india { color: var(--india); }
   .read-link.sport { color: var(--sport); }
   .read-link:hover { text-decoration: underline; }
@@ -310,7 +303,7 @@
   .sports-note { margin: 0 0 10px; font-size: 12.5px; color: var(--muted); }
 
   /* Grids & Cards */
-  .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
   .story {
     background: var(--surface);
@@ -439,7 +432,7 @@
 
   @media (max-width: 820px) {
     .hero { grid-template-columns: 1fr; padding: 16px; }
-    .grid-3, .grid-2 { grid-template-columns: 1fr; }
+    .grid-3, .grid-3 { grid-template-columns: 1fr; }
     .masthead-top { flex-direction: column; align-items: flex-start; }
     .to-top { right: 14px; bottom: 14px; width: 42px; height: 42px; }
   }
@@ -457,7 +450,7 @@
     </div>
     <div class="brand-row">
       <h1>Daily World Briefing</h1>
-      <p>Bengaluru &middot; Karnataka &middot; India &middot; World &middot; Business &middot; Technology &middot; Music &middot; Sports</p>
+      <p>Karnataka &middot; India &middot; World &middot; Business &middot; Technology &middot; Music &middot; Sports</p>
     </div>
   </div>
 </header>
@@ -483,7 +476,7 @@
 <button type="button" class="to-top" id="toTopBtn" aria-label="Go to top" title="Go to top">↑</button>
 
 <script>
-const DESKS = ['Home', 'Bengaluru', 'India', 'World', 'Business', 'Technology', 'Music', 'Sports', 'Science', 'Saved'];
+const DESKS = ['Home', 'India', 'World', 'Business', 'Technology', 'Music', 'Sports', 'Science', 'Saved'];
 const DESK_LABELS = { Home: 'Front Page', Saved: 'Saved Stories' };
 const TOP_10_US_URL = 'https://www.billboard.com/charts/hot-100/';
 const SAVE_KEY = 'dwb_saved_links_v3';
@@ -583,7 +576,6 @@ function badgesHtml(item) {
 }
 
 function kickerClass(cat) {
-  if (cat === 'Bengaluru') return 'blr';
   if (cat === 'India') return 'india';
   if (cat === 'Sports') return 'sport';
   return '';
@@ -675,7 +667,7 @@ function renderIndiaGrouped(items, maxKA = 12, maxIN = 18) {
   const rest = items.filter(x => x.subregion !== 'Karnataka').slice(0, maxIN);
   let out = '';
   if (karnataka.length) {
-    out += `<div class="subhead">Rest of Karnataka</div>
+    out += `<div class="subhead">Karnataka</div>
       <div class="grid-3">${karnataka.map(x => cardHtml(x, { showImage: false })).join('')}</div>`;
   }
   if (rest.length) {
@@ -685,24 +677,14 @@ function renderIndiaGrouped(items, maxKA = 12, maxIN = 18) {
   return out || '<div class="notice">No India stories in this update.</div>';
 }
 
-function renderSportsGrouped(items, maxCric = 6, maxLocal = 3, maxWorld = 3) {
+function renderSportsGrouped(items, maxCric = 2, maxLocal = 2, maxWorld = 2) {
   const cricket = items.filter(x => x.subregion === 'Cricket').slice(0, maxCric);
   const local = items.filter(x => x.subregion === 'India').slice(0, maxLocal);
   const world = items.filter(x => x.subregion === 'World').slice(0, maxWorld);
-  let out = '';
-  if (cricket.length) {
-    out += `<div class="subhead sport">Cricket</div>
-      <div class="grid-3">${cricket.map(x => cardHtml(x, { showImage: true })).join('')}</div>`;
-  }
-  if (local.length) {
-    out += `<div class="subhead sport" style="margin-top:20px;">Local &amp; India Sports</div>
-      <div class="grid-3">${local.map(x => cardHtml(x, { showImage: true })).join('')}</div>`;
-  }
-  if (world.length) {
-    out += `<div class="subhead sport" style="margin-top:20px;">World Sports</div>
-      <div class="grid-3">${world.map(x => cardHtml(x, { showImage: true })).join('')}</div>`;
-  }
-  return out || '<p style="color:var(--muted);margin:0;">No sports stories in the latest update.</p>';
+  const combined = [...cricket, ...local, ...world];
+  return combined.length
+    ? `<div class="grid-3">${combined.map(x => cardHtml(x, { showImage: true })).join('')}</div>`
+    : '<p style="color:var(--muted);margin:0;">No sports stories in the latest update.</p>';
 }
 
 function renderHome(all) {
@@ -710,7 +692,6 @@ function renderHome(all) {
     return `<div class="notice">No stories loaded yet. Open GitHub Actions and run <strong>Update briefing feed</strong> once to populate <code>data/news.json</code>.</div>`;
   }
   const lead = all.find(x => x.category === 'World' && x.image) || all.find(x => x.category === 'World') || all[0];
-  const blr = all.filter(x => x.category === 'Bengaluru').slice(0, 2);
   const indiaAll = all.filter(x => x.category === 'India');
   const world = all.filter(x => x.category === 'World' && x.link !== lead.link).slice(0, 9);
   const biz = all.filter(x => x.category === 'Business');
@@ -739,22 +720,12 @@ function renderHome(all) {
       ${leadHasImg ? `<img class="hero-img" src="${esc(safeUrl(lead.image))}" alt="" onerror="this.closest('.hero').classList.add('no-img');this.remove()">` : ''}
     </section>
 
-    <section class="blr-band" aria-label="Bengaluru News">
-      <div class="desk-head">
-        <h2>Bengaluru Desk</h2>
-        <button type="button" class="desk-link" data-jump="Bengaluru">Full Bengaluru section →</button>
-      </div>
-      ${blr.length
-        ? `<div class="grid-3">${blr.map(x => cardHtml(x, { showImage: true })).join('')}</div>`
-        : '<p style="color:var(--muted);margin:0;">No Bengaluru stories in the latest update.</p>'}
-    </section>
-
     <section class="india-band" aria-label="India News">
       <div class="desk-head">
         <h2>India Desk</h2>
         <button type="button" class="desk-link" data-jump="India">Full India section →</button>
       </div>
-      ${renderIndiaGrouped(indiaAll, 3, 5)}
+      ${renderIndiaGrouped(indiaAll, 5, 5)}
     </section>
 
     <section aria-label="World News">
@@ -838,7 +809,7 @@ function render() {
     const shown = filterItems(base);
     const heading = state.query.trim()
       ? `Search: “${state.query.trim()}”`
-      : (state.active === 'Bengaluru' ? 'Bengaluru Desk' : `${state.active} Briefing`);
+      : `${state.active} Briefing`;
     html = `
       <div class="desk-head">
         <h2>${esc(heading)}</h2>
