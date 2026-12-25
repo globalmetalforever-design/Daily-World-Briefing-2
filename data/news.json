@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:58:45+00:00",
+  "updated_at": "2026-12-25T06:45:54+00:00",
   "edition_date": "2026-12-25",
   "feed_stats": {
     "total": 46,
@@ -22,6 +22,19 @@
       "category": "India",
       "subregion": "Karnataka",
       "source": "The Hindu: National",
+      "title": "Anganwadi workers warn of shutdown in Karnataka if demands are not met",
+      "description": "Union Budget should announce revised wages, say leaders",
+      "link": "https://www.thehindu.com/news/national/karnataka/anganwadi-workers-warn-of-shutdown-in-karnataka-if-demands-are-not-met/article71852638.ece",
+      "published": "2026-12-25T06:19+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/s9d0tn/article71855746.ece/alternates/LANDSCAPE_1200/Years-of-servicG4HGVQ3PB.3.jpg.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.39
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: National",
       "title": "Civic body to extend footpath encroachment drive to all 12 zones in Hubballi-Dharwad",
       "description": "BJP, Congress spar over funding for water projects in Hubballi-Dharwad",
       "link": "https://www.thehindu.com/news/national/karnataka/civic-body-to-extend-footpath-encroachment-drive-to-all-12-zones-in-hubballi-dharwad/article71852771.ece",
@@ -29,7 +42,7 @@
       "image": "https://th-i.thgim.com/public/incoming/8ybvig/article71855718.ece/alternates/LANDSCAPE_1200/IMG_IMG_24hbhubballinGT9_2_1_VS9Q9TDB.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.88
+      "score": 138.78
     },
     {
       "category": "India",
@@ -44,20 +57,7 @@
       "also_covered_by": [
         "The Hindu: Karnataka"
       ],
-      "score": 130.35
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Karnataka Chief Minister D.K. Shivakumar dares H.D. Kumaraswamy to announce the Assembly seat he will contest from in 2028",
-      "description": "D.K. Shivakumar also expressed hope that the Congress would return to power in 2028, winning 141 seats.",
-      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-dk-shivakumar-dares-hd-kumaraswamy-to-announce-the-assembly-seat-he-will-contest-from-in-2028/article71853848.ece",
-      "published": "2026-12-24T15:57+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/lphjhn/article71853985.ece/alternates/LANDSCAPE_1200/WhatsApp_Image_2019-10-26_at_3.52.50_PM.jpeg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 120.37
+      "score": 129.25
     },
     {
       "category": "India",
@@ -70,7 +70,7 @@
       "image": "https://th-i.thgim.com/public/incoming/xdl3pn/article71854120.ece/alternates/LANDSCAPE_1200/Avenue_Road50.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 124.67
+      "score": 123.57
     },
     {
       "category": "India",
@@ -83,7 +83,7 @@
       "image": "https://static.toiimg.com/photo/msid-134714625,imgsize-12478195.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 119.94
+      "score": 118.84
     },
     {
       "category": "India",
@@ -98,59 +98,88 @@
       "also_covered_by": [
         "Times of India: India"
       ],
-      "score": 156.11
+      "score": 155.01
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "Times of India: India",
+      "title": "CBI brings back key Mahadev app betting accused Anil Agrawal from Dubai",
+      "description": "Who Is Anil Agrawal? CBI Brings Wanted Fugitive, Key Mahadev Betting App Accused Back From Dubai Republic World",
+      "link": "https://timesofindia.indiatimes.com/india/cbi-brings-back-key-mahadev-app-betting-accused-anil-agrawal-from-dubai/articleshow/137034102.cms",
+      "published": "2026-12-25T06:18+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137034146,imgsize-128904.cms",
+      "tags": [],
+      "also_covered_by": [
+        "Republic World",
+        "The Hindu: National"
+      ],
+      "score": 153.37
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Proud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual",
-      "description": "Priyanka says this is \"regressive behaviour\" which is against the nation and society",
-      "link": "https://www.thehindu.com/news/national/proud-to-be-considered-impure-by-bjp-rss-says-rahul-on-purification-ritual/article71853900.ece",
-      "published": "2026-12-25T05:21+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/dr0gen/article71854297.ece/alternates/LANDSCAPE_1200/TH23-Shiv-SahayGD4GVM9D5.3.jpg.jpg",
+      "title": "Former BJP MLA, 11 other Hindu activists acquitted in 2006 Muzaffarnagar vandalism case",
+      "description": "Magistrate Devendra Singh Faujdar acquitted all the accused, observing that the prosecution had failed to prove its case",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/former-bjp-mla-11-other-hindu-activists-acquitted-in-2006-muzaffarnagar-vandalism-case/article71855763.ece",
+      "published": "2026-12-25T06:34+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/5kvxq3/article71855771.ece/alternates/LANDSCAPE_1200/iStock-2009359107.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.13
+      "score": 139.74
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "President Murmu, PM Modi pay floral tributes to Vajpayee on 102nd birth anniversary",
-      "description": "The government observes his birth anniversary as Good Governance Day",
-      "link": "https://www.thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece",
-      "published": "2026-12-25T05:01+00:00",
-      "image": "https://th-i.thgim.com/public/business/Economy/froj0x/article71855643.ece/alternates/LANDSCAPE_1200/PMModi.jpg",
+      "title": "Another encounter in West Bengal, Kaliganj accident accused shot dead",
+      "description": "This is the seventh incident of an accused being shot dead in a police encounter since the Bharatiya Janata Party (BJP) government came to power in West Bengal",
+      "link": "https://www.thehindu.com/news/national/west-bengal/bengal-school-van-crash-accused-truck-driver-killed-in-police-encounter/article71855611.ece",
+      "published": "2026-12-25T06:32+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/oxv78w/article71855612.ece/alternates/LANDSCAPE_1200/PTI12_23_2026_000270A.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.67
+      "score": 139.69
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
-      "description": "Some verdicts settle disputes; others set judicial precedents whose weight only time can test. Ten consequential rulings from 2026 show how the docket is reshaping Indian law and governance...",
-      "link": "https://www.thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece",
-      "published": "2026-12-25T04:53+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/6rysb7/article68645196.ece/alternates/LANDSCAPE_1200/thvli%20hammer%20law%20Lok%20Adalat%20legal%20-%20Reuters.jpg",
+      "title": "Sashastra Seema Bal played major role in ending Maoism, tackling terrorism in Kashmir: Shah",
+      "description": "Madhya Pradesh Chief Minister Mohan Yadav and SSB Director General Sanjay Singhal were among the other dignitaries present on the occasion",
+      "link": "https://www.thehindu.com/news/national/madhya-pradesh/63rd-raising-day-ceremony-amit-shah-sashastra-seema-bal/article71855752.ece",
+      "published": "2026-12-25T06:25+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/3l06ak/article71855762.ece/alternates/LANDSCAPE_1200/AmitShah.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.49
+      "score": 139.52
     },
     {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Pollution may force Parliament’s winter sessions out of Delhi: Congress MP Ajay Maken",
-      "description": "He says Delhi recorded only 63 days of good or satisfactory air quality this year; other MPs seek ₹30,221 crore for drought-hit Maharashtra and sign language telecast of parliamentary debates",
-      "link": "https://www.thehindu.com/news/national/pollution-may-force-parliaments-winter-sessions-out-of-delhi-congress-mp-ajay-maken/article71853539.ece",
-      "published": "2026-12-25T04:47+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/drlwhs/article71853974.ece/alternates/LANDSCAPE_1200/20261224129L.jpg",
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Virginia judges reject man's plea to destroy nine frozen embryos created during IVF treatment",
+      "description": "A Virginia appeals court has upheld a couple's 2016 IVF agreement requiring them to donate unused embryos if they divorced. The husband wanted their nine remaining frozen embryos destroyed, arguing that he alone had provided genetic material. Judges ruled that he could not change a decision both…",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-virginia-couple-signed-an-18-page-ivf-agreement-in-2016-to-donate-unused-embryos-if-they-ever-divorced-the-husband-later-wanted-the-nine-left-destroyed-but-judges-have-held-him-to-the-deal/articleshow/137004654.cms",
+      "published": "2026-12-25T06:28+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137005400,imgsize-84814.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.33
+      "score": 117.58
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "description": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer…",
+      "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "published": "2026-12-25T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=f120e9a232279d5ac2b4dad707be4960",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.95
     },
     {
       "category": "World",
@@ -163,7 +192,7 @@
       "image": "https://static.toiimg.com/photo/msid-137002088,imgsize-1109694.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.28
+      "score": 116.18
     },
     {
       "category": "World",
@@ -176,7 +205,7 @@
       "image": "https://i.guim.co.uk/img/media/de6401ede9c4b837424b52caea231b1503235cb4/337_0_3373_2699/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=1b17102ec8c401e3ee625dd79b96ea0f",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.19
+      "score": 116.09
     },
     {
       "category": "World",
@@ -189,7 +218,7 @@
       "image": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.65
+      "score": 115.55
     },
     {
       "category": "World",
@@ -202,7 +231,7 @@
       "image": "https://i.guim.co.uk/img/media/600ef04883976b4763d23a1f777e5b1197f81c6a/532_134_2152_1722/master/2152.jpg?width=140&quality=85&auto=format&fit=max&s=c0f5dd22efc3a3316f66e2b0af4e46e0",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.65
+      "score": 115.55
     },
     {
       "category": "World",
@@ -215,7 +244,7 @@
       "image": "https://i.guim.co.uk/img/media/090cebebefef1147fd5907222f7fe5f96d9c2e12/544_0_5412_4333/master/5412.jpg?width=140&quality=85&auto=format&fit=max&s=26508de76343156c2a7ecb96559a7229",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.65
+      "score": 115.55
     },
     {
       "category": "World",
@@ -228,59 +257,33 @@
       "image": "https://static.toiimg.com/photo/msid-137032790,imgsize-120686.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.44
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Le Monde (English)",
-      "title": "Healthcare workers and patients fleeing fighting in DRC's South Kivu",
-      "description": "The fighting, together with repeated attacks on health facilities, is also significantly reducing humanitarian access to affected people, said the medical charity Doctors Without Borders (MSF) on Thursday.",
-      "link": "https://www.lemonde.fr/en/international/article/2026/12/25/patients-fleeing-fighting-in-drc-s-south-kivu_6812501_4.html",
-      "published": "2026-12-25T04:34+00:00",
-      "image": "https://img.lemde.fr/2026/12/02/337/0/5500/2750/644/322/60/0/eecd0ee_ftp-1-7inmjhlk9o51-2026-12-02t154319z-1425578384-rc2ozoa13gjn-rtrmadp-3-congo-security.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.02
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Le Monde (English)",
-      "title": "Being a correspondent in Jerusalem: 'A journalist shouldn't feel this way'",
-      "description": "How can one set emotion aside when writing day after day about a country where nothing is neutral? Luc Bronner, Le Monde's correspondent in Israel and Palestine since the summer of 2025, reflects on his experience as Israel turns the page on Benjamin Netanyahu.",
-      "link": "https://www.lemonde.fr/en/m-le-mag/article/2026/12/25/being-a-correspondent-in-jerusalem-a-journalist-shouldn-t-feel-this-way_6812500_117.html",
-      "published": "2026-12-25T04:30+00:00",
-      "image": "https://img.lemde.fr/2026/12/18/110/0/1500/750/644/322/60/0/9e3316a_ftp-1-pehlbn45o8dp-456482-3563176.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.93
+      "score": 115.34
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Coffee and Tea Study: Moderate intake linked to lower dementia risk; findings do not prove prevention",
-      "description": "A study tracking 131,821 American health professionals for decades found that people drinking two to three cups of caffeinated coffee daily had fewer dementia cases than those consuming little coffee. Tea drinkers reporting one to two cups showed a similar association, but decaffeinated coffee did…",
-      "link": "https://timesofindia.indiatimes.com/science/discovery/harvard-researchers-followed-131821-people-for-up-to-43-years-and-found-those-who-drank-2-to-3-cups-of-coffee-a-day-developed-dementia-at-less-than-half-the-rate-of-people-who-rarely-drank-it/articleshow/137019561.cms",
-      "published": "2026-12-25T04:32+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137020700,imgsize-55343.cms",
+      "title": "An Indian-origin woman moved to New York in 1973, worked in banking and raised three daughters; Purnima Desai started a cultural school at her Queens home in 1988, and it has now…",
+      "description": "In 1988, Purnima Desai began Shikshayatan in her Queens basement, offering cultural classes for children. After moving to New York in 1973 and raising three daughters, she returned to her passion for cultural work. The classes introduced Indian-American children to music, dance and heritage. Over…",
+      "link": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-moved-to-new-york-in-1973-worked-in-banking-and-raised-three-daughters-purnima-desai-started-a-cultural-school-at-her-queens-home-in-1988-and-it-has-now-completed-38-years/articleshow/136994682.cms",
+      "published": "2026-12-25T06:28+00:00",
+      "image": "https://static.toiimg.com/photo/msid-136995059,imgsize-141814.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 87.98
+      "score": 89.6
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Washington court upholds man's sole ownership of inherited Texas land after 40-year marriage ends",
-      "description": "A Washington appeals court ruled inherited Texas land remained Stephen Blalock’s separate property after divorce. Stephen added Diane to the deeds during Covid-19, fearing he might die and hoping the land would pass to their sons. The court found no evidence he intended community ownership…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-washington-man-added-his-wife-to-deeds-for-the-surface-rights-of-inherited-texas-land-in-2020-because-he-feared-dying-of-covid-when-their-40-year-marriage-ended-judges-upheld-his-separate-ownership/articleshow/137000475.cms",
-      "published": "2026-12-25T04:30+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137000484,imgsize-922149.cms",
+      "title": "Yuan Slides: Trump signals tighter AI chip curbs; Beijing warns of countermeasures",
+      "description": "China’s yuan weakened against the US dollar Friday as chip restrictions revived trade concerns. Wider US-China yield differences and slower export growth expectations added pressure. The central bank set its midpoint at a nearly four-and-a-half-year high before trading. Trump’s limits on Chinese…",
+      "link": "https://timesofindia.indiatimes.com/world/china/chinas-yuan-slides-amid-growing-concerns-over-us-chip-restrictions/articleshow/137033917.cms",
+      "published": "2026-12-25T06:21+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137034155,imgsize-73379.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 87.94
+      "score": 89.42
     },
     {
       "category": "Business",
@@ -295,7 +298,7 @@
       "also_covered_by": [
         "The Hindu: Business"
       ],
-      "score": 132.06
+      "score": 130.96
     },
     {
       "category": "Business",
@@ -308,7 +311,7 @@
       "image": "https://th-i.thgim.com/public/incoming/lxxys/article71854272.ece/alternates/LANDSCAPE_1200/Garment_DSC_3598.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.14
+      "score": 114.04
     },
     {
       "category": "Business",
@@ -321,7 +324,7 @@
       "image": "https://i.guim.co.uk/img/media/dbce455c87fbc444578cbefb2d67e560f5ca7fbb/0_1080_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=41bdf2aad39862ee169a6d1c5b4ec189",
       "tags": [],
       "also_covered_by": [],
-      "score": 96.23
+      "score": 95.13
     },
     {
       "category": "Business",
@@ -334,7 +337,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 85.66
+      "score": 84.56
     },
     {
       "category": "Technology",
@@ -347,20 +350,20 @@
       "image": "https://th-i.thgim.com/public/incoming/xkwle/article71851773.ece/alternates/LANDSCAPE_1200/2026-09-18T042528Z_2141127689_RC2FLNANBG4N_RTRMADP_3_APPLE-CHINA.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.27
+      "score": 114.17
     },
     {
       "category": "Technology",
       "subregion": "India",
       "source": "Times of India: Tech",
-      "title": "If an AI agent transfers money, shares personal data or makes decisions without permission, who is legall - The Times of India",
-      "description": "If an AI agent transfers money, shares personal data or makes decisions without permission, who is legall The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOYzBldG5WOGF4YWJmVnlYYnF1dDV1UFZFbktJeGtXOUhyRWd2cWlsZmNabUpTbUdzUGxjTC14dld5a21WRHBpT2Z5YnhDVEpZSzVoYlREbElNYzh1T0E3aVhWRXZjN2ZSaXRNVHZTWW5Bdjg4ek43QjZyZ25EVXJoQUpvcHdTaEJMUW9WbjN6VGk5TTFBMG50STlScDhDRTdUUGxZcXhJcWw4UHNSSGRlajNsOXRQcFNHeFA4ZEhLdlZFN3JZVkEtTk5uRmlQMmZVTjR2M05memFsakhCMXFxR3VvS1hUVU1CZnJqS0pRd3I5aUdONGhHRV9ZSFh2T2tnYVJYTFp5bEs0OFY3MXJWTDVMTXZrUTZBZWtXVVRkWktNVk1uMzUyVnlzYkVMX1JDWWlQcEtVYWVWN3pfQ2dxWmx4TlJSZHNrVDNEdVd5WWVDNzlUOHNHcDRKQ3B3LVg2U0hNbGdneHpPZVhQNFNhMUNKS1d1elpPUGFFbTIyYlp0NUdfczRTaDFfUzlwQUJjMGlzcVJpNXBqVXdmamxFc0JENEN6RFlnYXQwTWJlV2xlSHpLWUNSNnB30gG_A0FVX3lxTE8xaU9ZdXNFVS1WdHlDd0N6NzV5QTZ1XzdnX3ptZVJOTHFsWFlmZWZlYkxqTzdOTzdOZTQ0X1p6bkpTV1F0LWFWNUdoc1lLa3IyU0lEcGlwR2hZNzNlRjBFRHFpM2RTNUFlVWNHajEwUS1nNW1UNUI2V0tzLVM2ejBMTXJYNkd4MDlhNGNsTGVTREphVzdBRVRRaTJrU0xzUlo0M3hHOW5xWlJ0ekhwRDBTeWNhWWpFZ0Q3ei00RDJMdHE2S29FeVFzS19EOTVrV0wxVlVjQmpGb3JfRVNoaU1BNml4R0M1aFlBR1FVLWtkSTRadUdtOFIxLUJ1MjhRX1BLUnZpVF9YM2V1OWpRS2NrT2ZJd29sNEVfNVhDdHpHMGptQ2V2N1UwNHhCY0dOV2taMXNPbTduTkR1aU1oME1UaGxwQktLTjNiN3hzcG9ZS0FMdlFyWXF0SXhnejVzY2FscmR2eHRDUmRHUklvaTdZbjR2alB0Tl9NdXhGZllWXy1tUDRyUVJNZEhMZkU0WmpsZmROTG0zZXdPc1hnLVAwdDllRXpiZXRxTkppVW1DS3YtUWtKQWNNU1IycGZPTQ?oc=5",
-      "published": "2026-12-25T05:30+00:00",
+      "title": "One Microsoft outage stopped emails, another hit flights; CEO Satya Nadella on fixing the systems the wor - The Times of India",
+      "description": "One Microsoft outage stopped emails, another hit flights; CEO Satya Nadella on fixing the systems the wor The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOamdwUFUtVnF1My0yclkydk9QbVlYQ1dNVTdtSFM1OEx4SF8wT1lWMy1JcmhLZFNSRzVWR0JudWxBNjZ6VWN2X3FkcGJadlZ4ZXl6OEZycmhfMlVkRVQ1Y3NXZDdIR2hXcEFVaEJNOGNRS3paT01tYUFmTzgxb1J4bmhmdEdSc3dlSTFXcjFPUkY5R1ZIWXJpbHc5UVgwZkl1clEyVWtwbmstZ2hLOUV0N2QzaHlmWTBKcnE1c2NXZWZldWVBeFk5LWRyV1dkRXZIT3pKMXRTdlFpWmhGZ3NUVHlucHdEZ1FCMjhDOUhHbW1DbTZmbDQ1TEJJc2xrUjlfbDROdlU3UWNnaXBTQ29PY2J3UHZIQ1c3RE5zOGJIYWJidUx6Y01yRmZ0YXAxbVFSdE9KeWpTd212Xy1SZ09nQXh0NmpGbXowMFlFWlBGX1JydzVpYXVQclNzOVJWV2lUTTJvRVZn0gHrAkFVX3lxTE1jZTJhazJlLVVWTnQzTUk0TFVjQWFreV9HQjZRLVF1UnlUVDU4bnRZRmRNUkc3eFNid0pfb2tacTVuQnlsS1VhajBjU3Z3VkUxT3Z4SUl5OUxDV3RGRWdic0VOazZ5UldWbzdpekp1N0tyd1BoTGFnNXRuX3JTS0ppR2dDMHNPbVBIY2V5cXVJZkJyRG1KYmFzSjdrcFBmeFF5RTBEMmd1cGs3MkQtY0xydDhZZ1B4UnZjb2c1WU9vZTJrTlBsMWdJcUw1eUlaTkgxdDFtQ3RybEF0TnV5VWpzQk8tVGFDdWM4TVRUSDZwd0hUalJOMWkwSTJBR01HWEk5cm15NmxDTGg2cDl2S0szOVlFNXhHWFdaM2t3OGowZ2ZReXFwaTNhb2p5MXVhemd2TGpQRnVUeWQ4NUZWcEJXYTdnNmxHeDF2Y0NGTVdxdUQ3bU5YS1AzUzlOcTV5RlZKcW94bEduZ0tEQQ?oc=5",
+      "published": "2026-12-25T06:16+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.33
+      "score": 109.3
     },
     {
       "category": "Technology",
@@ -373,7 +376,7 @@
       "image": "https://image.theregister.com/?imageId=5284570&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.72
+      "score": 102.62
     },
     {
       "category": "Technology",
@@ -386,7 +389,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 62.32
+      "score": 61.22
     },
     {
       "category": "Science",
@@ -399,7 +402,7 @@
       "image": "https://static.toiimg.com/photo/msid-137012543,imgsize-1243420.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.46
+      "score": 114.36
     },
     {
       "category": "Science",
@@ -412,7 +415,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/jwst-spots-the-bazaar.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 104.5
+      "score": 103.4
     },
     {
       "category": "Science",
@@ -425,7 +428,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 92.78
+      "score": 91.68
     },
     {
       "category": "Science",
@@ -438,7 +441,7 @@
       "image": "https://th-i.thgim.com/public/sci-tech/science/ithc1q/article71852324.ece/alternates/LANDSCAPE_1200/julia-taubitz-akOQ2o4TDYE-unsplash.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 90.17
+      "score": 89.07
     },
     {
       "category": "Music",
@@ -453,7 +456,7 @@
         "New Release / Video"
       ],
       "also_covered_by": [],
-      "score": 127.98
+      "score": 126.88
     },
     {
       "category": "Music",
@@ -468,7 +471,7 @@
         "New Release / Video"
       ],
       "also_covered_by": [],
-      "score": 121.4
+      "score": 120.3
     },
     {
       "category": "Music",
@@ -481,7 +484,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/08/dolly-parton-1974-billboard-1800.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.97
+      "score": 116.87
     },
     {
       "category": "Music",
@@ -494,7 +497,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 87.63
+      "score": 86.53
     },
     {
       "category": "Music",
@@ -507,7 +510,22 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 85.35
+      "score": 84.25
+    },
+    {
+      "category": "Sports",
+      "subregion": "Cricket",
+      "source": "Times of India: Cricket",
+      "title": "'Sometimes you tend to take it on your ego': Irfan on Ishan Kishan's fighting 82",
+      "description": "Former India all-rounder Irfan Pathan has praised Ishan Kishan for his fighting knock of 82 against Sri Lanka, saying the innings would give the wicketkeeper-batter immense satisfaction. Kishan played a crucial role in India's 30-run victory in the second T20I at the Barabati Stadium in Cuttack on…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/sometimes-you-tend-to-take-it-on-your-ego-irfan-pathan-on-ishan-kishans-fighting-82-vs-sri-lanka/articleshow/137033536.cms",
+      "published": "2026-12-25T05:45+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137033559,imgsize-37418.cms",
+      "tags": [
+        "Cricket"
+      ],
+      "also_covered_by": [],
+      "score": 116.6
     },
     {
       "category": "Sports",
@@ -522,22 +540,7 @@
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 116.4
-    },
-    {
-      "category": "Sports",
-      "subregion": "Cricket",
-      "source": "Times of India: Cricket",
-      "title": "Afridi to get Rs 78 crore like Mitchell Marsh? PSL team owner responds",
-      "description": "Lahore Qalandars are ready to pay captain Shaheen Shah Afridi USD 8.4 million (approximately INR 78 crore), but the franchise is restricted by the Pakistan Super League's (PSL) current financial rules, co-owner Sameen Rana has said.",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/shaheen-afridi-to-get-rs-78-crore-like-mitchell-marsh-psl-team-owner-responds/articleshow/137032287.cms",
-      "published": "2026-12-25T04:29+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137032520,imgsize-41703.cms",
-      "tags": [
-        "Cricket"
-      ],
-      "also_covered_by": [],
-      "score": 115.92
+      "score": 115.3
     },
     {
       "category": "Sports",
@@ -552,7 +555,7 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 110.33
+      "score": 109.23
     },
     {
       "category": "Sports",
@@ -567,7 +570,22 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 98.73
+      "score": 97.63
+    },
+    {
+      "category": "Sports",
+      "subregion": "World",
+      "source": "Al Jazeera Sports",
+      "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand - Al Jazeera",
+      "description": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVWwzRmFjMnlEdmwtQTg1YkNIcmpOR3pkc2pqUkQtQ2U5TEJtM3Q4WGlEQzR1MVBBai0yTlBMRzRLNC1Sbl9aY2RYV2dicGFDT2s0RUZsTENlSkZ2TDB4OTE5WVdBQlozRzV3UnV1bk5MNDlUcjFTLWRIcDYxb21pRlZpTlhwS1FYWENnVDltZEVSNDFudG1QX0hkVXFGN1kxVElMZUtZZ0VFaFRrNThfeFduOFotY3lS0gG-AUFVX3lxTE8tSHFsYjROTk51ZTFoNjlUc3RoSnR2NzVXaVdJcVdkMEhoUHViVl80aU9KOVdpSW9oRzRGeVVFWkU3TVBXX3NTcGhGMGpsNWhmS0FNUWJVc2RPV2NNaGkzbDdyRFlWZnFtSjl5M0N1UkdrcnhSbjB6RVpodld3ai1EQnU2TDBmYzhxOGFzbEQxTURjWFZnMXpwaUhzd0FwZWlhQ291eUc2SlNCRVQ3M3Z1dFdqX2JnVUtNZFJxZnc?oc=5",
+      "published": "2026-12-25T06:37+00:00",
+      "image": "",
+      "tags": [
+        "World Sport"
+      ],
+      "also_covered_by": [],
+      "score": 109.8
     },
     {
       "category": "Sports",
@@ -582,22 +600,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 92.36
-    },
-    {
-      "category": "Sports",
-      "subregion": "World",
-      "source": "Al Jazeera Sports",
-      "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026 - Al Jazeera",
-      "description": "Man City, Arsenal footballers top list of most matches and minutes in 2026 Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeG1IRTRZSFdlTUtSZXBkVFZCanUxU180VGdYVjRDRGFRd3F6SHNidW8tcFcyb3FGYVNpMjA4bzdPTHU2NXZnZkh4aElhTHFnYUZXQzVXQXR4NVpGMWFJTkIzdHphNkR1TWVjSUp5ZzJaa2Q1NnBjaEVZMHg0ZEhsbm5lelB6blBNQ0pKTnpMOEtOWEYwNFdSWE8ycl81TFJWZnB2MS1mV04zbHpsNGZHZG9fbVNPak1u0gG-AUFVX3lxTE10bVlOSklDVHBIRmtrMW9iYm44X2lhRnJkdmNtemZXWmtyUnVGZGZOcXdQSlZsZ2EyZkpFUi1PcjFmdHdLTThXNGRKWkhGYm14MHBnUzZkcDFLc1lPbjJmSWNhYkg2ZElraTBtdHduaWVhVjFZaWdkdWo1ZE5MUnNSVGk2VDVLd1NobndyNXFIY095WDlobm0zNkc2NHhfVmlZZnYtN3Mwa0x6MmpQbGYyME1FdDZfM0o1RFlKQ1E?oc=5",
-      "published": "2026-12-24T14:51+00:00",
-      "image": "",
-      "tags": [
-        "World Sport"
-      ],
-      "also_covered_by": [],
-      "score": 88.83
+      "score": 91.26
     }
   ]
 }
