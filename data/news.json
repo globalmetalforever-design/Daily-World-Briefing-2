@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:18:32+00:00",
+  "updated_at": "2026-12-25T05:58:45+00:00",
   "edition_date": "2026-12-25",
   "feed_stats": {
     "total": 46,
@@ -22,21 +22,34 @@
       "category": "India",
       "subregion": "Karnataka",
       "source": "The Hindu: National",
-      "title": "Karnataka in 2026: A year in focus",
-      "description": "Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka and Bengaluru.",
-      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-in-2026-a-year-in-focus/article71853133.ece",
-      "published": "2026-12-24T19:15+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/oxb64q/article71854388.ece/alternates/LANDSCAPE_1200/IMG_4612.jpeg",
+      "title": "Civic body to extend footpath encroachment drive to all 12 zones in Hubballi-Dharwad",
+      "description": "BJP, Congress spar over funding for water projects in Hubballi-Dharwad",
+      "link": "https://www.thehindu.com/news/national/karnataka/civic-body-to-extend-footpath-encroachment-drive-to-all-12-zones-in-hubballi-dharwad/article71852771.ece",
+      "published": "2026-12-25T05:53+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/8ybvig/article71855718.ece/alternates/LANDSCAPE_1200/IMG_IMG_24hbhubballinGT9_2_1_VS9Q9TDB.jpg",
       "tags": [],
-      "also_covered_by": [
-        "The Hindu: Karnataka"
-      ],
-      "score": 133.13
+      "also_covered_by": [],
+      "score": 139.88
     },
     {
       "category": "India",
       "subregion": "Karnataka",
       "source": "The Hindu: National",
+      "title": "Karnataka in 2026: A year in focus",
+      "description": "Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka and Bengaluru.",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-in-2026-a-year-in-focus/article71853133.ece",
+      "published": "2026-12-25T01:56+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/oxb64q/article71854388.ece/alternates/LANDSCAPE_1200/IMG_4612.jpeg",
+      "tags": [],
+      "also_covered_by": [
+        "The Hindu: Karnataka"
+      ],
+      "score": 130.35
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: Karnataka",
       "title": "Karnataka Chief Minister D.K. Shivakumar dares H.D. Kumaraswamy to announce the Assembly seat he will contest from in 2028",
       "description": "D.K. Shivakumar also expressed hope that the Congress would return to power in 2028, winning 141 seats.",
       "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-dk-shivakumar-dares-hd-kumaraswamy-to-announce-the-assembly-seat-he-will-contest-from-in-2028/article71853848.ece",
@@ -44,20 +57,7 @@
       "image": "https://th-i.thgim.com/public/incoming/lphjhn/article71853985.ece/alternates/LANDSCAPE_1200/WhatsApp_Image_2019-10-26_at_3.52.50_PM.jpeg",
       "tags": [],
       "also_covered_by": [],
-      "score": 132.51
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Mallikarjun Kharge to inaugurate mass wedding event today",
-      "description": "90 couples have already registered for the ceremony to mark the 90th birth anniversary of the former Chief Minister late N. Dharam Singh",
-      "link": "https://www.thehindu.com/news/national/karnataka/mallikarjun-kharge-to-inaugurate-mass-wedding-event-today/article71852684.ece",
-      "published": "2026-12-24T15:32+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/7skp0q/article71853870.ece/alternates/LANDSCAPE_1200/10258_24_12_2026_17_23_58_1_AJAY_DHARAM_SINGH_1.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 131.93
+      "score": 120.37
     },
     {
       "category": "India",
@@ -70,7 +70,7 @@
       "image": "https://th-i.thgim.com/public/incoming/xdl3pn/article71854120.ece/alternates/LANDSCAPE_1200/Avenue_Road50.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.81
+      "score": 124.67
     },
     {
       "category": "India",
@@ -83,236 +83,232 @@
       "image": "https://static.toiimg.com/photo/msid-134714625,imgsize-12478195.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 132.08
+      "score": 119.94
     },
     {
       "category": "India",
       "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "BJP MP Baijayant Panda introduces Bills on AI deepfakes, children’s online safety",
-      "description": "The Protection of Personality Likeness from AI Misuse Bill seeks to prohibit the creation, publication or distribution of AI-generated imitations of an individual’s likeness without prior consent",
-      "link": "https://www.thehindu.com/news/national/bjp-mp-baijayant-panda-introduces-bills-on-ai-deepfakes-childrens-online-safety/article71853234.ece",
-      "published": "2026-12-24T17:33+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/ooukf1/article71854299.ece/alternates/LANDSCAPE_1200/PTI06_03_2025_000037A.jpg",
+      "source": "Republic World",
+      "title": "'Took Indian Democracy To New Heights': PM Modi Pays Tribute To Atal Bihari Vajpayee On 102nd Birth Anniversary - Republic World",
+      "description": "'Took Indian Democracy To New Heights': PM Modi Pays Tribute To Atal Bihari Vajpayee On 102nd Birth Anniversary Republic World",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMFQ4UVlrcmg3MjZWUXhxdkNHbG1DX0JNc2JJNUlrODVoUEZEdGtNMDRzSml3SmtYOGRHaGJON0YyS2cxUWFzd1AxekpyUlFNVlNGX2VDN0lraWczRy05VXp1UmtiX283OTd6cURUOXYzVG5KaFJLZkNIMDNKRERoaDBEd1BTTjIzeE1teDdxaURDVy0wbWN5cDcyMkRGd0ppV0c2eHpmWHZrVmRIVWpORkVVdm1ySGJzOWJ2NmN4UWFwdGZwSGpjYVdUbklEVFAyTndEWGJCUi1VQ1k2UUVrT1lUTTJ2MV91aC1POEJIRVNQQ2ZM0gH6AUFVX3lxTFBFTlFfVThvbUZPNGNuZTZPRXlhZ0pmRkpqUmF6TXpDRW81YzUwX1VxbkU0RHJCMVB2dElVc2xNZlR6RmpGOV9wUEFyLXF0Tm1SZXA1MlZJVXFKWjd6MDg0Z2pHbVpXdEVtOTlkQmg3Y2FyTGVWSlNJaEZOODBwWG5kMUJKN0VUUTM4WHN0R2lKdFcyWGY4anNVSzJKS3AwQWFiaGEwS0U4NHdZeXU4Yzh1WE5yUktHLVp6OHAwa2I1cExSaVpFeGpQRmcxNzZqSHdnM3laV2FxbDVFS01PcFJEd3FhWHJENFdOWXpRZDZQQmFpZGN1S2VJb0E?oc=5",
+      "published": "2026-12-25T04:37+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137031327,imgsize-68960.cms",
       "tags": [],
       "also_covered_by": [
-        "Republic World"
+        "Times of India: India"
       ],
-      "score": 152.75
+      "score": 156.11
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "India, Nepal committed to taking ties to new heights: Modi",
-      "description": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
-      "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
-      "published": "2026-12-24T20:45+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/nfohmj/article71854439.ece/alternates/LANDSCAPE_1200/India_Nepal_7_939.jpg",
+      "title": "Proud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual",
+      "description": "Priyanka says this is \"regressive behaviour\" which is against the nation and society",
+      "link": "https://www.thehindu.com/news/national/proud-to-be-considered-impure-by-bjp-rss-says-rahul-on-purification-ritual/article71853900.ece",
+      "published": "2026-12-25T05:21+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/dr0gen/article71854297.ece/alternates/LANDSCAPE_1200/TH23-Shiv-SahayGD4GVM9D5.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.23
+      "score": 139.13
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "YSRCP must accept poll defeat with grace in Rajam, says municipal chairperson",
-      "description": "Unable to accept the defeat in local body polls, the YSRCP leaders are resorting to mudslinging on NDA leaders",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-must-accept-poll-defeat-with-grace-in-rajam-says-municipal-chairperson/article71852477.ece",
-      "published": "2026-12-24T18:57+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/pd6wru/article71853350.ece/alternates/LANDSCAPE_1200/9774_24_12_2026_16_7_50_1_SCREENSHOT_20261224_160708.JPG",
+      "title": "President Murmu, PM Modi pay floral tributes to Vajpayee on 102nd birth anniversary",
+      "description": "The government observes his birth anniversary as Good Governance Day",
+      "link": "https://www.thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece",
+      "published": "2026-12-25T05:01+00:00",
+      "image": "https://th-i.thgim.com/public/business/Economy/froj0x/article71855643.ece/alternates/LANDSCAPE_1200/PMModi.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.7
+      "score": 138.67
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "BJP MP Purandeswari seeks crop-specific restoration assistance from Centre for cyclone-hit ryots in Andhra Pradesh",
-      "description": "Purandeswari appeals to the Centre to consider changes in the existing norms for the SRDF and NDRF aid for input subsidy for the damaged horticultural crops",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-mp-purandeswari-seeks-crop-specific-restoration-assistance-from-centre-for-cyclone-hit-ryots-in-andhra-pradesh/article71852887.ece",
-      "published": "2026-12-24T18:54+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/anknoq/article71853528.ece/alternates/LANDSCAPE_1200/TH17-A-LakshmanGERFNTE9V.3.jpg.jpg",
+      "title": "From electoral integrity to children’s internet access: Supreme Court’s defining judgments in 2026",
+      "description": "Some verdicts settle disputes; others set judicial precedents whose weight only time can test. Ten consequential rulings from 2026 show how the docket is reshaping Indian law and governance...",
+      "link": "https://www.thehindu.com/news/national/from-electoral-integrity-to-childrens-internet-access-supreme-courts-defining-judgments-in-2026/article71847849.ece",
+      "published": "2026-12-25T04:53+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/6rysb7/article68645196.ece/alternates/LANDSCAPE_1200/thvli%20hammer%20law%20Lok%20Adalat%20legal%20-%20Reuters.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.64
+      "score": 138.49
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "PM Modi hails Cabinet's approval of railway projects in Odisha, highways expansion in Andhra Pradesh, Telangana",
-      "description": "He also lauded the approval of the six-laning of a highway between Hyderabad and Vijayawada, and said it will facilitate faster and more convenient travel between the two cities",
-      "link": "https://www.thehindu.com/news/national/pm-modi-hails-cabinets-approval-of-railway-projects-in-odisha-highways-expansion-in-andhra-pradesh-telangana/article71854359.ece",
-      "published": "2026-12-24T18:41+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/dozq23/article71854370.ece/alternates/LANDSCAPE_1200/20261224023L.jpg",
+      "title": "Pollution may force Parliament’s winter sessions out of Delhi: Congress MP Ajay Maken",
+      "description": "He says Delhi recorded only 63 days of good or satisfactory air quality this year; other MPs seek ₹30,221 crore for drought-hit Maharashtra and sign language telecast of parliamentary debates",
+      "link": "https://www.thehindu.com/news/national/pollution-may-force-parliaments-winter-sessions-out-of-delhi-congress-mp-ajay-maken/article71853539.ece",
+      "published": "2026-12-25T04:47+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/drlwhs/article71853974.ece/alternates/LANDSCAPE_1200/20261224129L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.33
+      "score": 138.33
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "Al Jazeera",
-      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-      "description": "Meta says it will appeal after court finds smart glasses enable covert filming.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-      "published": "2026-12-24T17:00+00:00",
-      "image": "https://img.lemde.fr/2026/12/23/342/0/3632/1816/644/322/60/0/3f10ed5_ftp-1-zflzgp4medzf-2026-12-23t134935z-1899753326-rc2cpnax1aek-rtrmadp-3-netherlands-meta-smart-glasses.JPG",
+      "source": "Times of India: World",
+      "title": "Pet Safety Guidance: MassWildlife urges leashes and supervision; secure food and haze coyotes safely",
+      "description": "With coyote mating season nearing in Massachusetts, officials urge residents to leash dogs and supervise pets outdoors. From late January to early March, coyotes grow more active and protective of territory; larger dogs may be seen as rivals. Keep cats indoors or enclosed, secure food and rubbish…",
+      "link": "https://timesofindia.indiatimes.com/world/us/coyote-mating-season-starts-in-late-january-and-wildlife-officials-in-massachusetts-warn-that-dog-owners-should-keep-pets-leashed-and-close-because-coyotes-see-medium-and-large-dogs-as-rivals/articleshow/137002068.cms",
+      "published": "2026-12-25T05:27+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137002088,imgsize-1109694.cms",
       "tags": [],
-      "also_covered_by": [
-        "Le Monde (English)"
-      ],
-      "score": 129.98
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Al Jazeera",
-      "title": "Three killed, several injured in Damascus taxi explosion",
-      "description": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-      "published": "2026-12-24T19:28+00:00",
-      "image": "",
-      "tags": [],
-      "also_covered_by": [
-        "Euronews"
-      ],
-      "score": 125.43
+      "also_covered_by": [],
+      "score": 117.28
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
-      "description": "Man declared dead at scene of collision in Hayes Lane, Bromley An 18-year-old man has died after being hit by a police car in south London, with the police watchdog launching an investigation into the collision. The Metropolitan police said that at around 6pm on 23 December, two marked police…",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
-      "published": "2026-12-24T20:47+00:00",
-      "image": "https://i.guim.co.uk/img/media/3e47c0983d66f5e5a1cb6196ad0e2de0480efded/583_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=e1107c0a5d2bfa9465d5a2f36b6f6a46",
+      "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+      "description": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
+      "published": "2026-12-25T05:24+00:00",
+      "image": "https://i.guim.co.uk/img/media/de6401ede9c4b837424b52caea231b1503235cb4/337_0_3373_2699/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=1b17102ec8c401e3ee625dd79b96ea0f",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.27
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "A white deer roamed the suburbs of Milwaukee had become a familiar sight to residents",
-      "description": "After a car struck Penelope in Franklin, Wisconsin, on December 18, 2026, she was euthanised. For three years, she had appeared across Milwaukee County suburbs, remembered by residents who gathered at Whitnall Park for a vigil and burial on December 21. Officials and volunteers helped. Kathleen…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-white-deer-roamed-the-suburbs-of-milwaukee-for-about-three-years-and-became-a-familiar-sight-to-residents-when-she-was-struck-by-a-car-the-community-gathered-to-bury-her-and-began-planning-a-memorial/articleshow/136983222.cms",
-      "published": "2026-12-24T20:20+00:00",
-      "image": "https://static.toiimg.com/photo/msid-136983798,imgsize-4131099.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.63
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "A Welsh father of two was diagnosed with stage 3 cancer in December 2025; less than a year later, he set off across the Atlantic alone, sailed 2,800 nautical miles in 20 days and…",
-      "description": "After a 2025 Hodgkin lymphoma diagnosis and six weeks of chemotherapy, Luke Rossiter decided not to keep postponing his dream of crossing the Atlantic solo. He set off from Tenerife for Antigua on November 22, 2026, facing a 2,800-nautical-mile journey. A lightning storm and the strain of isolation…",
-      "link": "https://timesofindia.indiatimes.com/world/uk/a-welsh-father-of-two-was-diagnosed-with-stage-3-cancer-in-december-2025-less-than-a-year-later-he-set-off-across-the-atlantic-alone-sailed-2800-nautical-miles-in-20-days-and-is-now-home-for-christmas/articleshow/136980716.cms",
-      "published": "2026-12-24T19:20+00:00",
-      "image": "https://static.toiimg.com/photo/msid-136981068,imgsize-150882.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.23
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Quote of the day by Rabindranath Tagore: \"Let life be beautiful like summer flowers and death like…\"",
-      "description": "Rabindranath Tagore’s verse from Stray Birds compares life to summer flowers and death to autumn leaves. Published in 1916, the line encourages people to live fully and accept life’s endings as natural. It interprets the imagery as a reminder to value joy, relationships, change and the cycles of…",
-      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/quote-of-the-day-by-rabindranath-tagore-let-life-be-beautiful-like-summer-flowers-and-death-like/articleshow/137024392.cms",
-      "published": "2026-12-24T19:00+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137024687,imgsize-70310.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 114.77
+      "score": 117.19
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
-      "description": "Nineteen-year-old held on suspicion of murder after Archie Cruxton found with stab wounds following car crash A 19-year-old man has been arrested on suspicion of murder after a 17-year-old boy was found with stab wounds following a car crash in south-east London. The Metropolitan police said the…",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london",
-      "published": "2026-12-24T18:55+00:00",
-      "image": "https://i.guim.co.uk/img/media/05bdb36b95db08fdd3881ae59d140c4e45da4e97/0_513_1079_861/master/1079.jpg?width=140&quality=85&auto=format&fit=max&s=d23252e70ea2d06b219a73340ae4e95a",
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "description": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever…",
+      "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "published": "2026-12-25T05:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.66
+      "score": 116.65
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Several UK festive swims cancelled over new water safety guidelines",
-      "description": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised events Several festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year. Swims in Carmarthenshire, Cornwall and Cumbria have all referenced…",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-      "published": "2026-12-24T18:29+00:00",
-      "image": "https://i.guim.co.uk/img/media/2f85c038ce6027caf02c456d83e3df2ede3d2aed/501_0_4483_3587/master/4483.jpg?width=140&quality=85&auto=format&fit=max&s=6d0a2c301c245bf8280a16626dd1dc03",
+      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "description": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service…",
+      "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "published": "2026-12-25T05:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/600ef04883976b4763d23a1f777e5b1197f81c6a/532_134_2152_1722/master/2152.jpg?width=140&quality=85&auto=format&fit=max&s=c0f5dd22efc3a3316f66e2b0af4e46e0",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.06
+      "score": 116.65
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+      "description": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire villages, as anger at the government mounts…",
+      "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+      "published": "2026-12-25T05:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/090cebebefef1147fd5907222f7fe5f96d9c2e12/544_0_5412_4333/master/5412.jpg?width=140&quality=85&auto=format&fit=max&s=26508de76343156c2a7ecb96559a7229",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.65
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Florida hunter spots what looks like a fallen tree, finds his biggest-ever 17-foot python",
-      "description": "A Florida python hunter once mistook a giant Burmese python for a fallen tree blocking a road in the Everglades. The 17-foot-3-inch snake weighed nearly 200 pounds and became the biggest one Michael Kirkland had caught. The biologist now oversees a team of 50 python hunters and is set to discuss…",
-      "link": "https://timesofindia.indiatimes.com/world/us/an-everglades-python-hunter-thought-he-had-spotted-a-fallen-tree-lying-across-a-levee-road-but-it-was-a-17-foot-3-inch-burmese-python-weighing-nearly-200-pounds-the-biggest-he-has-ever-caught/articleshow/136975792.cms",
-      "published": "2026-12-24T20:30+00:00",
-      "image": "https://static.toiimg.com/photo/msid-136976063,imgsize-91022.cms",
+      "title": "Border Tensions Ahead: Soni warns Hasina’s return could draw crowds; raising India-Bangladesh border risks",
+      "description": "Former diplomat Vidya Bhushan Soni warned Sheikh Hasina’s planned return to Bangladesh could heighten tensions along the India-Bangladesh border. He said a road journey might mobilise supporters and challenge the administration. Soni outlined responses including arrest, entry denial, or custody…",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/very-difficult-48-to-72-hours-ex-diplomat-flags-border-tensions-as-sheikh-hasina-plans-dhaka-return/articleshow/137032414.cms",
+      "published": "2026-12-25T04:51+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137032790,imgsize-120686.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 88.87
+      "score": 116.44
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Le Monde (English)",
+      "title": "Healthcare workers and patients fleeing fighting in DRC's South Kivu",
+      "description": "The fighting, together with repeated attacks on health facilities, is also significantly reducing humanitarian access to affected people, said the medical charity Doctors Without Borders (MSF) on Thursday.",
+      "link": "https://www.lemonde.fr/en/international/article/2026/12/25/patients-fleeing-fighting-in-drc-s-south-kivu_6812501_4.html",
+      "published": "2026-12-25T04:34+00:00",
+      "image": "https://img.lemde.fr/2026/12/02/337/0/5500/2750/644/322/60/0/eecd0ee_ftp-1-7inmjhlk9o51-2026-12-02t154319z-1425578384-rc2ozoa13gjn-rtrmadp-3-congo-security.JPG",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.02
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Le Monde (English)",
+      "title": "Being a correspondent in Jerusalem: 'A journalist shouldn't feel this way'",
+      "description": "How can one set emotion aside when writing day after day about a country where nothing is neutral? Luc Bronner, Le Monde's correspondent in Israel and Palestine since the summer of 2025, reflects on his experience as Israel turns the page on Benjamin Netanyahu.",
+      "link": "https://www.lemonde.fr/en/m-le-mag/article/2026/12/25/being-a-correspondent-in-jerusalem-a-journalist-shouldn-t-feel-this-way_6812500_117.html",
+      "published": "2026-12-25T04:30+00:00",
+      "image": "https://img.lemde.fr/2026/12/18/110/0/1500/750/644/322/60/0/9e3316a_ftp-1-pehlbn45o8dp-456482-3563176.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.93
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Quote of the day by Kamala Harris: \"As a child of divorce, I knew how hard it could be when your parents start to…\"",
-      "description": "Kamala Harris recalls the difficulty children may feel when divorced parents begin dating new partners. Her own childhood experience later informed her understanding of children entering a blended family as a stepparent. Parents should introduce partners gradually, preserve familiar routines…",
-      "link": "https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-kamala-harris-as-a-child-of-divorce-i-knew-how-hard-it-could-be-when-your-parents-start-to/articleshow/137024950.cms",
-      "published": "2026-12-24T19:45+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137025355,imgsize-72925.cms",
+      "title": "Coffee and Tea Study: Moderate intake linked to lower dementia risk; findings do not prove prevention",
+      "description": "A study tracking 131,821 American health professionals for decades found that people drinking two to three cups of caffeinated coffee daily had fewer dementia cases than those consuming little coffee. Tea drinkers reporting one to two cups showed a similar association, but decaffeinated coffee did…",
+      "link": "https://timesofindia.indiatimes.com/science/discovery/harvard-researchers-followed-131821-people-for-up-to-43-years-and-found-those-who-drank-2-to-3-cups-of-coffee-a-day-developed-dementia-at-less-than-half-the-rate-of-people-who-rarely-drank-it/articleshow/137019561.cms",
+      "published": "2026-12-25T04:32+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137020700,imgsize-55343.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 87.82
+      "score": 87.98
     },
     {
-      "category": "Business",
-      "subregion": "India",
-      "source": "The Hindu: Business",
-      "title": "Dr. Reddy’s CEO Erez Israeli resigns, effective March 31, 2027",
-      "description": "Until the appointment of a successor, co-Chairman and managing director G.V. Prasad will oversee the company’s leadership during the transition period",
-      "link": "https://www.thehindu.com/business/Industry/dr-reddys-ceo-erez-israeli-resigns-effective-march-31-2027/article71854372.ece",
-      "published": "2026-12-24T19:13+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/vymiwn/article71854420.ece/alternates/LANDSCAPE_1200/Dr-Reddys-net-GBLG9NB8K.6.jpg.jpg",
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Washington court upholds man's sole ownership of inherited Texas land after 40-year marriage ends",
+      "description": "A Washington appeals court ruled inherited Texas land remained Stephen Blalock’s separate property after divorce. Stephen added Diane to the deeds during Covid-19, fearing he might die and hoping the land would pass to their sons. The court found no evidence he intended community ownership…",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-washington-man-added-his-wife-to-deeds-for-the-surface-rights-of-inherited-texas-land-in-2020-because-he-feared-dying-of-covid-when-their-40-year-marriage-ended-judges-upheld-his-separate-ownership/articleshow/137000475.cms",
+      "published": "2026-12-25T04:30+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137000484,imgsize-922149.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.09
+      "score": 87.94
     },
     {
       "category": "Business",
       "subregion": "India",
       "source": "Times of India: Business",
-      "title": "In a first, private sector executive to helm BSNL",
-      "description": "Tarun Chhabra, who has headed Nokia’s business in India, will take over for a triennium as chairman and managing director in the state-owned telco.",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/in-a-first-private-sector-executive-to-helm-bsnl/articleshow/137000596.cms",
-      "published": "2026-12-24T01:56+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137000610,imgsize-19396.cms",
+      "title": "Lok Sabha clears GST bills, officials to lose powers to arrest",
+      "description": "The Lok Sabha passed three GST bills to lower compliance costs and ease business burdens. They remove officers’ arrest powers, raise prosecution threshold to Rs 5 crore and waive notices below Rs 10,000. The Centre had already discouraged arrests, while asking states to consider similar directions…",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/lok-sabha-clears-gst-bills-officials-to-lose-powers-to-arrest/articleshow/137031558.cms",
+      "published": "2026-12-25T03:10+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137031577,imgsize-150620.cms",
       "tags": [],
       "also_covered_by": [
         "The Hindu: Business"
       ],
-      "score": 108.88
+      "score": 132.06
+    },
+    {
+      "category": "Business",
+      "subregion": "India",
+      "source": "The Hindu: Business",
+      "title": "Indian textile sector rounds off 2026 on a cautious note",
+      "description": "Indian textile and apparel exports in 2025-2026 were to the tune of $34 billion and the current fiscal is expected to end at almost $40 billion, Siddhartha Rajagopal, executive director of the Cotton Textiles Export Promotion Council said",
+      "link": "https://www.thehindu.com/business/indian-textile-sector-rounds-off-2026-on-a-cautious-note/article71853978.ece",
+      "published": "2026-12-25T03:56+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/lxxys/article71854272.ece/alternates/LANDSCAPE_1200/Garment_DSC_3598.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.14
     },
     {
       "category": "Business",
@@ -325,7 +321,7 @@
       "image": "https://i.guim.co.uk/img/media/dbce455c87fbc444578cbefb2d67e560f5ca7fbb/0_1080_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=41bdf2aad39862ee169a6d1c5b4ec189",
       "tags": [],
       "also_covered_by": [],
-      "score": 108.37
+      "score": 96.23
     },
     {
       "category": "Business",
@@ -338,7 +334,33 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 97.8
+      "score": 85.66
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "The Hindu: Tech",
+      "title": "How major smartphone brands weathered 2026 amid memory chip crunch",
+      "description": "While the broader smartphone market faced headwinds from rising memory prices and component costs, the foldable segment remained a relative bright spot in India",
+      "link": "https://www.thehindu.com/sci-tech/technology/how-major-smartphone-brands-weathered-2026-amid-memory-chip-crunch/article71851791.ece",
+      "published": "2026-12-25T04:01+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/xkwle/article71851773.ece/alternates/LANDSCAPE_1200/2026-09-18T042528Z_2141127689_RC2FLNANBG4N_RTRMADP_3_APPLE-CHINA.JPG",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.27
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "Times of India: Tech",
+      "title": "If an AI agent transfers money, shares personal data or makes decisions without permission, who is legall - The Times of India",
+      "description": "If an AI agent transfers money, shares personal data or makes decisions without permission, who is legall The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOYzBldG5WOGF4YWJmVnlYYnF1dDV1UFZFbktJeGtXOUhyRWd2cWlsZmNabUpTbUdzUGxjTC14dld5a21WRHBpT2Z5YnhDVEpZSzVoYlREbElNYzh1T0E3aVhWRXZjN2ZSaXRNVHZTWW5Bdjg4ek43QjZyZ25EVXJoQUpvcHdTaEJMUW9WbjN6VGk5TTFBMG50STlScDhDRTdUUGxZcXhJcWw4UHNSSGRlajNsOXRQcFNHeFA4ZEhLdlZFN3JZVkEtTk5uRmlQMmZVTjR2M05memFsakhCMXFxR3VvS1hUVU1CZnJqS0pRd3I5aUdONGhHRV9ZSFh2T2tnYVJYTFp5bEs0OFY3MXJWTDVMTXZrUTZBZWtXVVRkWktNVk1uMzUyVnlzYkVMX1JDWWlQcEtVYWVWN3pfQ2dxWmx4TlJSZHNrVDNEdVd5WWVDNzlUOHNHcDRKQ3B3LVg2U0hNbGdneHpPZVhQNFNhMUNKS1d1elpPUGFFbTIyYlp0NUdfczRTaDFfUzlwQUJjMGlzcVJpNXBqVXdmamxFc0JENEN6RFlnYXQwTWJlV2xlSHpLWUNSNnB30gG_A0FVX3lxTE8xaU9ZdXNFVS1WdHlDd0N6NzV5QTZ1XzdnX3ptZVJOTHFsWFlmZWZlYkxqTzdOTzdOZTQ0X1p6bkpTV1F0LWFWNUdoc1lLa3IyU0lEcGlwR2hZNzNlRjBFRHFpM2RTNUFlVWNHajEwUS1nNW1UNUI2V0tzLVM2ejBMTXJYNkd4MDlhNGNsTGVTREphVzdBRVRRaTJrU0xzUlo0M3hHOW5xWlJ0ekhwRDBTeWNhWWpFZ0Q3ei00RDJMdHE2S29FeVFzS19EOTVrV0wxVlVjQmpGb3JfRVNoaU1BNml4R0M1aFlBR1FVLWtkSTRadUdtOFIxLUJ1MjhRX1BLUnZpVF9YM2V1OWpRS2NrT2ZJd29sNEVfNVhDdHpHMGptQ2V2N1UwNHhCY0dOV2taMXNPbTduTkR1aU1oME1UaGxwQktLTjNiN3hzcG9ZS0FMdlFyWXF0SXhnejVzY2FscmR2eHRDUmRHUklvaTdZbjR2alB0Tl9NdXhGZllWXy1tUDRyUVJNZEhMZkU0WmpsZmROTG0zZXdPc1hnLVAwdDllRXpiZXRxTkppVW1DS3YtUWtKQWNNU1IycGZPTQ?oc=5",
+      "published": "2026-12-25T05:30+00:00",
+      "image": "",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 109.33
     },
     {
       "category": "Technology",
@@ -351,33 +373,7 @@
       "image": "https://image.theregister.com/?imageId=5284570&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.86
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "The Hindu: Tech",
-      "title": "Technology Development Board approves second cohort of 23 firms",
-      "description": "TDB has disbursed ₹3,406 crore to 45 companies, 34 of which are start-ups and four are listed entities",
-      "link": "https://www.thehindu.com/sci-tech/technology/technology-development-board-approves-second-cohort-of-23-firms/article71853388.ece",
-      "published": "2026-12-24T17:05+00:00",
-      "image": "https://th-i.thgim.com/public/news/national/yf6zxj/article71854259.ece/alternates/LANDSCAPE_1200/iStock-650229522.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 112.09
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "Times of India: Tech",
-      "title": "A television that looks like furniture unfolds into a 137-inch 4K screen in 45 seconds and hides its spea - The Times of India",
-      "description": "A television that looks like furniture unfolds into a 137-inch 4K screen in 45 seconds and hides its spea The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxPLWxWcWZDNHlYVmlrLWpGZG1Oc1hUSkk2bFcwSHFTTWtSQms2YXU5R1o4emR3MXE0akxnWEkxdDNtSnc1Uk1MTnZBM1VlMEItV2lpZFVUdG9jZzlVZXJlT3BJX1pIWjY2UjVROFJQdVU0Y2JyVllrLXZMT2JJc1d1Qjd3UHhmV1VJQjJvQURiU2Y1c0NzcnFNdVN4WDRjR1NfNmRDeVMzcWtwY0hEWkVqRURZVnluV1lqUlROVG92TEpHUFlRaUctS0J3WEgtNHB4Y05nbVJzV21PdDJxRzctQWxPRGJpSm9GN0NMWjUyYmh3ZU5nZzQ3NU1DMUFzRVFkOTlWUFlKS3laMlpaelpPTXUyNWhtUVNVcVlObVA0TmZsdm02VGhqblIzd0JzODJMWGM4Yk42N25nQXhzeTNoX2J5eURScmdkVEJBVVRjcHJVay1ZVlczeGRpWjg5WnpsOG5yT2UwaENoU3hVcjhXb0t5WjlKeXVlRmJ4eHJfMmVkd1RmVWFSQTVicUo2X3d6OU9pdEdMaDJIMjZ6YkHSAaMDQVVfeXFMTWNWMGlsOGswdXgtY3lXZF9yMElnUFJxSmZYUWxXYzA0aTVGazBEQjgyMC1Db1ZUMlRLSk9zLXlHeUoybmRqczE1RElGR24yOGVqcUtGY04zak1fUlRYM2E3dXlHb084bzhTOExsMXg5R01JNVlWdjkwZ2VSR1JVYWJiaGFGWm91ZXNNWDRFcV94VkUwRjRhTGtqTV9jTFNqbGtid2paSGpaSE9Ec0tMMERhODdyeVpLaUpuNmRudFUzTEltblNLSTFkaWo2R3ljN19KbDBaaWRVenZEeFVyeWZhbkRINFV5Z1RpRnJxR1psLVdrNktJd0tGSk5jYW5Cc0QwOHA0VmRnUGkwdWJYYmt1RGJxbzhnX2pFVG1LX3hTaXRON2Y3VVFOQktLQ1habTh2Mm1hWk55NjFUTklnNGpvSlVsY2ZkTjVNX3NZby04dXZ4OUZvWGNkSG95TGs2QUNyU3pPa3BtMG5ZZkJFeVB3WnFMczVQSklaVEgyLUE1dUFzNFZtR18yMTQ2SEtMaldNWmlXRU8wZVNOZ3kzclBiZ0k?oc=5",
-      "published": "2026-12-24T18:17+00:00",
-      "image": "",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 105.76
+      "score": 103.72
     },
     {
       "category": "Technology",
@@ -390,20 +386,20 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 74.46
+      "score": 62.32
     },
     {
       "category": "Science",
       "subregion": "India",
       "source": "Times of India: Science",
-      "title": "4,000-year-old handprint found beneath ancient Egyptian clay soul house",
-      "description": "While preparing an exhibition at Cambridge’s Fitzwilliam Museum, researchers discovered a handprint beneath an ancient Egyptian soul house. The clay model, dating to 2055-1650 BCE, was placed in tombs to hold offerings. The mark may have belonged to its potter, who moved the piece to dry. Its…",
-      "link": "https://timesofindia.indiatimes.com/science/archaeology/a-4000-year-old-handprint-found-under-an-ancient-egyptian-clay-soul-house-at-cambridges-fitzwilliam-museum-may-preserve-the-moment-it-was-moved-out-of-the-workshop-to-dry/articleshow/137006032.cms",
-      "published": "2026-12-24T21:00+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137006179,imgsize-1731742.cms",
+      "title": "Pigeons can warn their flock of predators simply by looking at them",
+      "description": "Researchers from the Max Planck Institute and the University of Konstanz investigated whether pigeons spot predators by watching where flockmates look. Using reflective markers and 32 cameras, they tracked birds as they foraged through 24 simulated hawk attacks. Around one-third of detections…",
+      "link": "https://timesofindia.indiatimes.com/science/wildlife/scientists-tracking-pigeons-discovered-that-one-bird-can-alert-others-to-a-predator-simply-by-looking-at-it-a-motion-capture-experiment-reveals-how-the-warning-spreads-through-a-flock/articleshow/137012377.cms",
+      "published": "2026-12-25T04:10+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137012543,imgsize-1243420.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.57
+      "score": 115.46
     },
     {
       "category": "Science",
@@ -416,7 +412,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/jwst-spots-the-bazaar.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.64
+      "score": 104.5
     },
     {
       "category": "Science",
@@ -429,20 +425,35 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 104.92
+      "score": 92.78
     },
     {
       "category": "Science",
       "subregion": "India",
       "source": "The Hindu: Science",
-      "title": "Christmas eve ‘supermoon’ 2026: Best IST times to watch",
-      "description": "A ‘supermoon’ occurs when a full moon coincides with the satellite’s closest point to Earth in its 27-day orbit around the planet",
-      "link": "https://www.thehindu.com/sci-tech/science/supermoon-december-24-2026-time-in-ist/article71840485.ece",
-      "published": "2026-12-24T03:43+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/3yo2y/article71840590.ece/alternates/LANDSCAPE_1200/6607_17_10_2024_20_0_22_5_17_10_SUPERMOONLUCKNOW_E.JPG",
+      "title": "The sign language, heard at last in India",
+      "description": "Although the third edition of the ISL Dictionary has 10,000 words, including many medical and technical terms, there remain many words for which there are no definitive signs",
+      "link": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
+      "published": "2026-12-24T10:06+00:00",
+      "image": "https://th-i.thgim.com/public/sci-tech/science/ithc1q/article71852324.ece/alternates/LANDSCAPE_1200/julia-taubitz-akOQ2o4TDYE-unsplash.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 93.39
+      "score": 90.17
+    },
+    {
+      "category": "Music",
+      "subregion": "Trending",
+      "source": "Billboard",
+      "title": "How to Watch HBO Max’s New ‘Harry Potter’ Series for Free Online",
+      "description": "HBO Max doesn't offer a free trial, but we found a loophole that lets you watch the new series for free during its premiere on Christmas Day.",
+      "link": "https://www.billboard.com/culture/product-recommendations/how-to-watch-harry-potter-tv-series-for-free-online-stream-1236413107",
+      "published": "2026-12-25T00:15+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/11/Get-DirecTV-free-trial-2.png?w=512&h=512&crop=1",
+      "tags": [
+        "New Release / Video"
+      ],
+      "also_covered_by": [],
+      "score": 127.98
     },
     {
       "category": "Music",
@@ -457,33 +468,20 @@
         "New Release / Video"
       ],
       "also_covered_by": [],
-      "score": 133.54
+      "score": 121.4
     },
     {
       "category": "Music",
       "subregion": "Trending",
       "source": "Billboard",
-      "title": "Noah Kahan’s ‘Live From the Great Divide’ Makes Chart-Topping Debut",
-      "description": "The set arrives in the top 10 across seven charts.",
-      "link": "https://www.billboard.com/music/chart-beat/noah-kahan-live-from-the-great-divide-no-1-billboard-chart-1236413441",
-      "published": "2026-12-24T20:02+00:00",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/09/cover-noah-kahan-billboard-2026-bb10-emman-montalvan-1-1800.jpg?crop=0px%2C84px%2C1800px%2C1117px&resize=237%2C147",
+      "title": "Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84",
+      "description": "He played on recordings by Elvis Presley and produced albums for Joan Baez, Jimmy Buffett, Dan Fogelberg and many others.",
+      "link": "https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512",
+      "published": "2026-12-25T00:14+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/08/dolly-parton-1974-billboard-1800.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 124.22
-    },
-    {
-      "category": "Music",
-      "subregion": "Trending",
-      "source": "Billboard",
-      "title": "2 Chainz Teases Two New Albums for 2027: ‘They’re Done’",
-      "description": "After releasing his 10th studio album with Statik Selektah earlier this month, 2 Chainz eyes more wins in 2027.",
-      "link": "https://www.billboard.com/music/rb-hip-hop/2-chainz-new-music-2027-1236413344",
-      "published": "2026-12-24T18:21+00:00",
-      "image": "https://i.imgur.com/2HpFicp.png",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 121.86
+      "score": 117.97
     },
     {
       "category": "Music",
@@ -496,50 +494,65 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 99.77
+      "score": 87.63
     },
     {
       "category": "Music",
       "subregion": "Power Metal",
-      "source": "Power Metal News",
-      "title": "Stratovarius at Arsenal Fest 2027: Visions turns 30 - KarloBag.eu",
-      "description": "Stratovarius at Arsenal Fest 2027: Visions turns 30 KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWZtbWpMNk9IdG5iV1JhQzlLZnkxRWF4dVlDSTZ5bVhxeV9vTFZlWEp4QlhYWFppNEZwY0U1S3ZfUzBxYmhtLTdxbXg5M0QtRjdJd1NCSGo4a0RvaTRfdno0WV91Y053c1l4Sm5LR0lHQXd6d0liYU1iTFJTeUdkMmRtN2FPa05WNEVRSzJfQmthTl9xamhVNUlkcU5yMjA2bGR2V1RNSFhoeFhkZTlDSnE2LU5SbDg?oc=5",
-      "published": "2026-12-24T12:18+00:00",
+      "source": "Power Metal Bands",
+      "title": "Live Review: DragonForce, Rhapsody On Fire and Ensiferum - NewsBreak: Local News & Alerts",
+      "description": "Live Review: DragonForce, Rhapsody On Fire and Ensiferum NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOEo4NGVxcy1FZlhPN2VxcnVUaUMwaExaNFNRdURjanM3czJCM0ZfZFUxX1JIa3pNR2NIaHlZZUhXT19SSy1QbHBPcGZZWE1hYkVXNzBmM250X0ZOdUVlUUIyaElELTZZVnZ2NVpmSmw0NFFpdmhzODhlVU56N3RmSEhZVkVBcGMzVE0tYzBmOE5oWlVRc1VqcktqN3k4SmdLN0tPMFBRY2hVby1uT242LS01U0Y?oc=5",
+      "published": "2026-12-24T12:22+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 97.4
-    },
-    {
-      "category": "Sports",
-      "subregion": "Cricket",
-      "source": "ESPNcricinfo India",
-      "title": "Kishan's 82 leads India to yet another series win",
-      "description": "Sri Lanka never recovered from falling to 27 for 4, as India completed seven years without a T20I series loss at home",
-      "link": "https://www.cricinfo.com/ci/content/story/1568258.html?ex_cid=OTC-RSS",
-      "published": "2026-12-24T17:56+00:00",
-      "image": "http://p.imgci.com/db/PICTURES/CMS/427100/427165.jpg",
-      "tags": [
-        "Cricket"
-      ],
-      "also_covered_by": [],
-      "score": 113.28
+      "score": 85.35
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
       "source": "Times of India: Cricket",
-      "title": "India script history with record eighth straight T20I win over SL, seal series 2-0",
-      "description": "India sealed the second T20I in Cuttack with a 30-run victory over Sri Lanka, clinching the series 2-0. The win extended India’s T20I streak against Sri Lanka to eight matches, surpassing its previous record of seven. Arshdeep Singh struck twice early, and a run-out reduced Sri Lanka to 27/4…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/india-script-history-as-ishan-kishans-82-powers-record-eighth-straight-t20i-win-over-sri-lanka-seal-series-2-0/articleshow/137023841.cms",
-      "published": "2026-12-24T17:37+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137023951,imgsize-594652.cms",
+      "title": "Ishan and Tilak achieve major milestone, join Rohit and Kohli in elite T20I club",
+      "description": "Tilak Varma and Ishan Kishan both brought up 100 T20I sixes in India’s second match against Sri Lanka in Cuttack, where India sealed a 30-run win and an unbeatable 2-0 series lead. Kishan’s 82 off 54 steadied India after an early collapse, while Tilak made 30. Their three sixes apiece helped India…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ishan-kishan-and-tilak-varma-achieve-major-milestone-join-rohit-sharma-and-virat-kohli-in-elite-t20i-club/articleshow/137032646.cms",
+      "published": "2026-12-25T04:50+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137032696,imgsize-173044.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 112.84
+      "score": 116.4
+    },
+    {
+      "category": "Sports",
+      "subregion": "Cricket",
+      "source": "Times of India: Cricket",
+      "title": "Afridi to get Rs 78 crore like Mitchell Marsh? PSL team owner responds",
+      "description": "Lahore Qalandars are ready to pay captain Shaheen Shah Afridi USD 8.4 million (approximately INR 78 crore), but the franchise is restricted by the Pakistan Super League's (PSL) current financial rules, co-owner Sameen Rana has said.",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/shaheen-afridi-to-get-rs-78-crore-like-mitchell-marsh-psl-team-owner-responds/articleshow/137032287.cms",
+      "published": "2026-12-25T04:29+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137032520,imgsize-41703.cms",
+      "tags": [
+        "Cricket"
+      ],
+      "also_covered_by": [],
+      "score": 115.92
+    },
+    {
+      "category": "Sports",
+      "subregion": "India",
+      "source": "Times of India: Sports",
+      "title": "Beyond the race track: What goes into building a motorsport team in India",
+      "description": "Building a motorsport ecosystem in India involves much beyond the action on the race track. From managing engineers, mechanics and pit crews to encouraging young racers and creating awareness, team owners have several responsibilities. Drawing on insights from Kichcha's Kings Bengaluru co-owner…",
+      "link": "https://timesofindia.indiatimes.com/sports/racing/top-stories/beyond-the-race-track-what-goes-into-building-a-motorsport-team-in-india/articleshow/137010677.cms",
+      "published": "2026-12-25T00:30+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137011038,imgsize-1814012.cms",
+      "tags": [
+        "Local / India"
+      ],
+      "also_covered_by": [],
+      "score": 110.33
     },
     {
       "category": "Sports",
@@ -554,22 +567,7 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 110.87
-    },
-    {
-      "category": "Sports",
-      "subregion": "India",
-      "source": "Times of India: Sports",
-      "title": "Watch: 12-yo prodigy Vyom holds World No. 2 Hikaru, calls mother immediately",
-      "description": "Twelve-year-old Haryana chess prodigy Vyom Malhotra impressed after holding World No. 2 Hikaru Nakamura to a draw, immediately calling his mother to share the achievement. Vyom also secured his second IM norm at the Czech Open 2026, crossing 2400 Elo despite laptop troubles. With strong…",
-      "link": "https://timesofindia.indiatimes.com/sports/chess/watch-12-year-old-chess-prodigy-vyom-malhotra-holds-world-no-2-hikaru-nakamura-to-a-draw-calls-mother-immediately/articleshow/137004716.cms",
-      "published": "2026-12-24T06:33+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137005719,imgsize-77144.cms",
-      "tags": [
-        "Local / India"
-      ],
-      "also_covered_by": [],
-      "score": 97.34
+      "score": 98.73
     },
     {
       "category": "Sports",
@@ -584,7 +582,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 104.5
+      "score": 92.36
     },
     {
       "category": "Sports",
@@ -599,7 +597,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 100.97
+      "score": 88.83
     }
   ]
 }
