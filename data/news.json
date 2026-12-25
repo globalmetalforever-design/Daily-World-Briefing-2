@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:45:54+00:00",
+  "updated_at": "2026-12-25T15:44:03+00:00",
   "edition_date": "2026-12-25",
   "feed_stats": {
     "total": 46,
@@ -21,25 +21,25 @@
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: National",
-      "title": "Anganwadi workers warn of shutdown in Karnataka if demands are not met",
-      "description": "Union Budget should announce revised wages, say leaders",
-      "link": "https://www.thehindu.com/news/national/karnataka/anganwadi-workers-warn-of-shutdown-in-karnataka-if-demands-are-not-met/article71852638.ece",
-      "published": "2026-12-25T06:19+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/s9d0tn/article71855746.ece/alternates/LANDSCAPE_1200/Years-of-servicG4HGVQ3PB.3.jpg.jpg",
+      "source": "The Hindu: Karnataka",
+      "title": "Anganwadi workers’ demands will be examined in next Budget, says Karnataka Chief Minister D.K. Shivakumar",
+      "description": "He appeals to workers not to become instruments of political interests and end their protest; warns that continued absence from duty for 10 to 15 days could invite legal action.",
+      "link": "https://www.thehindu.com/news/national/karnataka/anganwadi-workers-demands-will-be-examined-in-next-budget-says-karnataka-chief-minister-dk-shivakumar/article71856860.ece",
+      "published": "2026-12-25T15:16+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/ussi1e/article71857017.ece/alternates/LANDSCAPE_1200/ALL_2676.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.39
+      "score": 139.37
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: National",
-      "title": "Civic body to extend footpath encroachment drive to all 12 zones in Hubballi-Dharwad",
-      "description": "BJP, Congress spar over funding for water projects in Hubballi-Dharwad",
-      "link": "https://www.thehindu.com/news/national/karnataka/civic-body-to-extend-footpath-encroachment-drive-to-all-12-zones-in-hubballi-dharwad/article71852771.ece",
-      "published": "2026-12-25T05:53+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/8ybvig/article71855718.ece/alternates/LANDSCAPE_1200/IMG_IMG_24hbhubballinGT9_2_1_VS9Q9TDB.jpg",
+      "source": "The Hindu: Karnataka",
+      "title": "Karnataka drafts ‘Ruthu Taare’ policy to put midlife women’s health on public radar",
+      "description": "Policy proposes annual health checks for women aged 35 and above, health cards, specialist clinics and measures to curb avoidable hysterectomies",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-drafts-ruthu-taare-policy-to-put-midlife-womens-health-on-public-radar/article71856505.ece",
+      "published": "2026-12-25T14:51+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/2p5i26/article71856875.ece/alternates/LANDSCAPE_1200/IMG_iStock-1464895602_2_1_49FVU252.jpg",
       "tags": [],
       "also_covered_by": [],
       "score": 138.78
@@ -47,243 +47,248 @@
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: National",
-      "title": "Karnataka in 2026: A year in focus",
-      "description": "Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka and Bengaluru.",
-      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-in-2026-a-year-in-focus/article71853133.ece",
-      "published": "2026-12-25T01:56+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/oxb64q/article71854388.ece/alternates/LANDSCAPE_1200/IMG_4612.jpeg",
-      "tags": [],
-      "also_covered_by": [
-        "The Hindu: Karnataka"
-      ],
-      "score": 129.25
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Bengaluru",
-      "title": "Home Minister directs police to frame SOP for operation of condiment shops",
-      "description": "Priyank Kharge issues directions after representatives of Karnataka State Labour Council raise concerns over the problems faced by owners of nearly 68,000 condiment shops and other small businesses, including bakeries, in Bengaluru",
-      "link": "https://www.thehindu.com/news/cities/bangalore/home-minister-directs-police-to-frame-sop-for-operation-of-condiment-shops/article71853919.ece",
-      "published": "2026-12-24T19:01+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/xdl3pn/article71854120.ece/alternates/LANDSCAPE_1200/Avenue_Road50.JPG",
+      "source": "The Hindu: Karnataka",
+      "title": "State to roll out comprehensive rain-fed agriculture policy",
+      "description": "Policy to cover 64 lakh hectares; ‘Negila Yogi’ scheme for small farmers from April 2027, says Agriculture Minister",
+      "link": "https://www.thehindu.com/news/national/karnataka/state-to-roll-out-comprehensive-rain-fed-agriculture-policy/article71856296.ece",
+      "published": "2026-12-25T14:50+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/j4kzy7/article71856895.ece/alternates/LANDSCAPE_1200/2303_25_12_2026_17_18_37_1_AGRIMINISTER.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 123.57
+      "score": 138.74
     },
     {
       "category": "India",
       "subregion": "Karnataka",
       "source": "Times of India: Bengaluru",
-      "title": "Firms quick to complain about traffic, slow to back public transport: Bengaluru development minister",
-      "description": "Only 10 of 40 companies show interest in BMTC’s dedicated bus plans",
-      "link": "https://timesofindia.indiatimes.com/city/bengaluru/firms-quick-to-complain-about-traffic-slow-to-back-public-transport-bengaluru-development-minister/articleshow/137020720.cms",
-      "published": "2026-12-24T15:39+00:00",
-      "image": "https://static.toiimg.com/photo/msid-134714625,imgsize-12478195.cms",
+      "title": "Nimhans adds 215 reviewed mental health apps from Google Play, Apple App Store to free repository, only apps scoring above 3 of 5 on MARS included, filters by concern, therapy, OS",
+      "description": "Nimhans has added 215 newly reviewed apps to its public mental health app repository, built by the ICMR-Centre for Advanced Research in Digital Interventions for Mental Healthcare. Apps from Google Play and Apple App Store were assessed on the MARS scale, and only those scoring above 3 of 5 made…",
+      "link": "https://timesofindia.indiatimes.com/city/bengaluru/nimhans-adds-215-reviewed-mental-health-apps-from-google-play-apple-app-store-to-free-repository-only-apps-scoring-above-3-of-5-on-mars-included-filters-by-concern-therapy-os/articleshow/137039354.cms",
+      "published": "2026-12-25T11:33+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137039502,imgsize-134873.cms",
+      "tags": [],
+      "also_covered_by": [
+        "The Hindu: Karnataka"
+      ],
+      "score": 130.15
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: Karnataka",
+      "title": "Officials from various districts in Karnataka camping in Bengaluru unauthorisedly for transfers or deputations",
+      "description": "The officials are travelling to the Vidhana Soudha and Vikasa Soudha seeking favours without informing their headquarters or availing leaves, thus affecting governance; CM warns of disciplinary action against them",
+      "link": "https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece",
+      "published": "2026-12-25T14:59+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/iom8vw/article71856970.ece/alternates/LANDSCAPE_1200/Vidhana_Soudha_03.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 118.84
+      "score": 116.96
     },
     {
       "category": "India",
       "subregion": "India",
-      "source": "Republic World",
-      "title": "'Took Indian Democracy To New Heights': PM Modi Pays Tribute To Atal Bihari Vajpayee On 102nd Birth Anniversary - Republic World",
-      "description": "'Took Indian Democracy To New Heights': PM Modi Pays Tribute To Atal Bihari Vajpayee On 102nd Birth Anniversary Republic World",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMFQ4UVlrcmg3MjZWUXhxdkNHbG1DX0JNc2JJNUlrODVoUEZEdGtNMDRzSml3SmtYOGRHaGJON0YyS2cxUWFzd1AxekpyUlFNVlNGX2VDN0lraWczRy05VXp1UmtiX283OTd6cURUOXYzVG5KaFJLZkNIMDNKRERoaDBEd1BTTjIzeE1teDdxaURDVy0wbWN5cDcyMkRGd0ppV0c2eHpmWHZrVmRIVWpORkVVdm1ySGJzOWJ2NmN4UWFwdGZwSGpjYVdUbklEVFAyTndEWGJCUi1VQ1k2UUVrT1lUTTJ2MV91aC1POEJIRVNQQ2ZM0gH6AUFVX3lxTFBFTlFfVThvbUZPNGNuZTZPRXlhZ0pmRkpqUmF6TXpDRW81YzUwX1VxbkU0RHJCMVB2dElVc2xNZlR6RmpGOV9wUEFyLXF0Tm1SZXA1MlZJVXFKWjd6MDg0Z2pHbVpXdEVtOTlkQmg3Y2FyTGVWSlNJaEZOODBwWG5kMUJKN0VUUTM4WHN0R2lKdFcyWGY4anNVSzJKS3AwQWFiaGEwS0U4NHdZeXU4Yzh1WE5yUktHLVp6OHAwa2I1cExSaVpFeGpQRmcxNzZqSHdnM3laV2FxbDVFS01PcFJEd3FhWHJENFdOWXpRZDZQQmFpZGN1S2VJb0E?oc=5",
-      "published": "2026-12-25T04:37+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137031327,imgsize-68960.cms",
+      "source": "The Hindu: National",
+      "title": "Lok Sabha sees record 154 private members’ Bills introduced in a day",
+      "description": "The number surpassed the previous record of 145 Bills, introduced in December 2021 during the previous Lok Sabha",
+      "link": "https://www.thehindu.com/news/national/lok-sabha-sees-record-154-private-members-bills-introduced-in-a-day/article71856469.ece",
+      "published": "2026-12-25T14:05+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/22qczi/article71856766.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000144B.jpg",
       "tags": [],
       "also_covered_by": [
-        "Times of India: India"
+        "Republic World"
       ],
-      "score": 155.01
+      "score": 155.7
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "Times of India: India",
-      "title": "CBI brings back key Mahadev app betting accused Anil Agrawal from Dubai",
-      "description": "Who Is Anil Agrawal? CBI Brings Wanted Fugitive, Key Mahadev Betting App Accused Back From Dubai Republic World",
-      "link": "https://timesofindia.indiatimes.com/india/cbi-brings-back-key-mahadev-app-betting-accused-anil-agrawal-from-dubai/articleshow/137034102.cms",
-      "published": "2026-12-25T06:18+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137034146,imgsize-128904.cms",
+      "title": "PM Modi to chair chief secretaries' conference on December 26-27",
+      "description": "PM Modi To Chair 6th National Conference Of Chief Secretaries On December 26-27 In Delhi Republic World",
+      "link": "https://timesofindia.indiatimes.com/india/pm-modi-to-chair-chief-secretaries-conference-on-december-26-27/articleshow/137035927.cms",
+      "published": "2026-12-25T08:54+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137036220,imgsize-75150.cms",
       "tags": [],
       "also_covered_by": [
-        "Republic World",
-        "The Hindu: National"
+        "Republic World"
       ],
-      "score": 153.37
+      "score": 148.45
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Former BJP MLA, 11 other Hindu activists acquitted in 2006 Muzaffarnagar vandalism case",
-      "description": "Magistrate Devendra Singh Faujdar acquitted all the accused, observing that the prosecution had failed to prove its case",
-      "link": "https://www.thehindu.com/news/national/uttar-pradesh/former-bjp-mla-11-other-hindu-activists-acquitted-in-2006-muzaffarnagar-vandalism-case/article71855763.ece",
-      "published": "2026-12-25T06:34+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/5kvxq3/article71855771.ece/alternates/LANDSCAPE_1200/iStock-2009359107.jpg",
+      "title": "Govt. to organise special health camps in villages on fourth Saturday every month in Andhra Pradesh",
+      "description": "The programme will be organised up to November 2027, with the first scheduled to be conducted on December 26 focusing on pregnancy and childbirth care; Chief Minister Chandrababu Naidu to launch the initiative at B. Kondur in Kadapa district and distribute NTR Baby Kits to mothers",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/govt-to-organise-special-health-camps-in-villages-on-fourth-saturday-every-month-in-andhra-pradesh/article71856769.ece",
+      "published": "2026-12-25T15:09+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/vs1vf9/article71857015.ece/alternates/LANDSCAPE_1200/A.P.-sees-76.96G07GSCR93.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.74
+      "score": 139.2
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Another encounter in West Bengal, Kaliganj accident accused shot dead",
-      "description": "This is the seventh incident of an accused being shot dead in a police encounter since the Bharatiya Janata Party (BJP) government came to power in West Bengal",
-      "link": "https://www.thehindu.com/news/national/west-bengal/bengal-school-van-crash-accused-truck-driver-killed-in-police-encounter/article71855611.ece",
-      "published": "2026-12-25T06:32+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/oxv78w/article71855612.ece/alternates/LANDSCAPE_1200/PTI12_23_2026_000270A.jpg",
+      "title": "BJP Govt taking India to new heights of progress: PM Modi",
+      "description": "Interacting with BJP workers who took part in the party's 25-day grassroots-outreach campaign across the country, Mr. Modi said the saffron party works in the interest of 140 crore Indians",
+      "link": "https://www.thehindu.com/news/national/pm-modi-bjp-seva-doot-abhiyan-december-25-2026/article71856980.ece",
+      "published": "2026-12-25T15:08+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/xc1exa/article71856996.ece/alternates/LANDSCAPE_1200/PTI12_25_2026_000334B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.69
+      "score": 139.17
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Sashastra Seema Bal played major role in ending Maoism, tackling terrorism in Kashmir: Shah",
-      "description": "Madhya Pradesh Chief Minister Mohan Yadav and SSB Director General Sanjay Singhal were among the other dignitaries present on the occasion",
-      "link": "https://www.thehindu.com/news/national/madhya-pradesh/63rd-raising-day-ceremony-amit-shah-sashastra-seema-bal/article71855752.ece",
-      "published": "2026-12-25T06:25+00:00",
-      "image": "https://th-i.thgim.com/public/news/national/3l06ak/article71855762.ece/alternates/LANDSCAPE_1200/AmitShah.jpg",
+      "title": "Near-space sector offers immense opportunities, says Andhra Pradesh Chief Minister Chandrababu Naidu",
+      "description": "The Chief Minister launches two projects of Red Balloon Aerospace, ALTIS and VISTA; calls upon youth to upgrade their skills to keep pace with emerging technologies and contribute to making Andhra Pradesh a hub of knowledge and innovation",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/near-space-sector-offers-immense-opportunities-says-andhra-pradesh-chief-minister-chandrababu-naidu/article71856363.ece",
+      "published": "2026-12-25T14:52+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/mrhbsc/article71856743.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-25%20at%204.01.10%20PM.jpeg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.52
+      "score": 138.79
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Virginia judges reject man's plea to destroy nine frozen embryos created during IVF treatment",
-      "description": "A Virginia appeals court has upheld a couple's 2016 IVF agreement requiring them to donate unused embryos if they divorced. The husband wanted their nine remaining frozen embryos destroyed, arguing that he alone had provided genetic material. Judges ruled that he could not change a decision both…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-virginia-couple-signed-an-18-page-ivf-agreement-in-2016-to-donate-unused-embryos-if-they-ever-divorced-the-husband-later-wanted-the-nine-left-destroyed-but-judges-have-held-him-to-the-deal/articleshow/137004654.cms",
-      "published": "2026-12-25T06:28+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137005400,imgsize-84814.cms",
+      "source": "Al Jazeera",
+      "title": "Finland says it likely shot down an armed Russian cruise missile",
+      "description": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+      "published": "2026-12-25T15:10+00:00",
+      "image": "https://img.lemde.fr/2026/12/25/428/0/5120/2560/644/322/60/0/aa2f9f2_ftp-1-j6g3hj3rmtmv-2026-12-25t111242z-72508161-rc2yepaxgpd0-rtrmadp-3-ukraine-crisis-finland-russia.JPG",
       "tags": [],
-      "also_covered_by": [],
-      "score": 117.58
+      "also_covered_by": [
+        "Le Monde (English)"
+      ],
+      "score": 135.21
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "The Guardian",
-      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
-      "description": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters. The tech-enabled, camera-fitted spectacles that can record and analyse what the wearer…",
-      "link": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-      "published": "2026-12-25T06:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/6596f8c998d1d771cee69b8fd1c6892ed7e9873a/330_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=f120e9a232279d5ac2b4dad707be4960",
+      "source": "Al Jazeera",
+      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+      "description": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+      "published": "2026-12-25T14:29+00:00",
+      "image": "",
       "tags": [],
-      "also_covered_by": [],
-      "score": 116.95
+      "also_covered_by": [
+        "Euronews"
+      ],
+      "score": 126.26
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Pet Safety Guidance: MassWildlife urges leashes and supervision; secure food and haze coyotes safely",
-      "description": "With coyote mating season nearing in Massachusetts, officials urge residents to leash dogs and supervise pets outdoors. From late January to early March, coyotes grow more active and protective of territory; larger dogs may be seen as rivals. Keep cats indoors or enclosed, secure food and rubbish…",
-      "link": "https://timesofindia.indiatimes.com/world/us/coyote-mating-season-starts-in-late-january-and-wildlife-officials-in-massachusetts-warn-that-dog-owners-should-keep-pets-leashed-and-close-because-coyotes-see-medium-and-large-dogs-as-rivals/articleshow/137002068.cms",
-      "published": "2026-12-25T05:27+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137002088,imgsize-1109694.cms",
+      "source": "Euronews",
+      "title": "Pope Leo XIV leads Christmas Eve Mass in Vatican City, urges global peace",
+      "description": "Pope Leo XIV leads Christmas Eve Mass at St Peter's Basilica, urging hope, solidarity and compassion, and calling for Christmas peace worldwide.",
+      "link": "https://www.euronews.com/video/2026/12/25/pope-leo-xiv-leads-christmas-eve-mass-in-vatican-city-urges-global-peace",
+      "published": "2026-12-25T11:59+00:00",
+      "image": "",
       "tags": [],
-      "also_covered_by": [],
-      "score": 116.18
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
-      "description": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While millions of Australians gather around the table with their families for Christmas lunch, others are…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
-      "published": "2026-12-25T05:24+00:00",
-      "image": "https://i.guim.co.uk/img/media/de6401ede9c4b837424b52caea231b1503235cb4/337_0_3373_2699/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=1b17102ec8c401e3ee625dd79b96ea0f",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.09
+      "also_covered_by": [
+        "Al Jazeera"
+      ],
+      "score": 122.77
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-      "description": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever…",
-      "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-      "published": "2026-12-25T05:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863",
+      "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+      "description": "Charles says AI has potential for ‘tremendous good and also great harm’ in first seasonal broadcast recorded at Highgrove House The king has said artificial intelligence has the potential for “tremendous good and also for great harm” in his Christmas address, as Queen Camilla missed the traditional…",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "published": "2026-12-25T15:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=18f9a748d04d3842642e8b34f16c8004",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.55
+      "score": 117.22
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-      "description": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service…",
-      "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-      "published": "2026-12-25T05:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/600ef04883976b4763d23a1f777e5b1197f81c6a/532_134_2152_1722/master/2152.jpg?width=140&quality=85&auto=format&fit=max&s=c0f5dd22efc3a3316f66e2b0af4e46e0",
+      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+      "description": "Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’ Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message. Leo…",
+      "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "published": "2026-12-25T14:57+00:00",
+      "image": "https://i.guim.co.uk/img/media/88cb9226c11a92b9df759fe2717a21e09d5c4adf/1448_423_1764_1411/master/1764.jpg?width=140&quality=85&auto=format&fit=max&s=5b76ca142e7b577ced88ccce2b602c11",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.55
+      "score": 116.92
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Le Monde (English)",
+      "title": "Powerful winter storm sweeps US, causes holiday travel chaos",
+      "description": "On Christmas Eve, more than 7,400 flights were delayed nationwide and 749 were canceled, according to the FlightAware tracker. Some airports and roadways in the Midwest saw delays and weather-related incidents.",
+      "link": "https://www.lemonde.fr/en/international/article/2026/12/25/powerful-winter-storm-sweeps-us-causes-holiday-travel-chaos_6812764_4.html",
+      "published": "2026-12-25T14:39+00:00",
+      "image": "https://img.lemde.fr/2026/12/25/469/0/5620/2810/644/322/60/0/1fa4c7b_upload-1-xg6bluxzc3zp-1fa4c7b-ftp-1-07igiak6l2fz-afp-e3db3qy.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.5
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
-      "description": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire villages, as anger at the government mounts…",
-      "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
-      "published": "2026-12-25T05:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/090cebebefef1147fd5907222f7fe5f96d9c2e12/544_0_5412_4333/master/5412.jpg?width=140&quality=85&auto=format&fit=max&s=26508de76343156c2a7ecb96559a7229",
+      "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+      "description": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is spreading…",
+      "link": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+      "published": "2026-12-25T14:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/fe5d6ddc24e1db48fb4fdcc677b6fed82bbcd27b/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=3fe1aa9b9f3e052e9a125570651c436d",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.55
+      "score": 115.59
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Border Tensions Ahead: Soni warns Hasina’s return could draw crowds; raising India-Bangladesh border risks",
-      "description": "Former diplomat Vidya Bhushan Soni warned Sheikh Hasina’s planned return to Bangladesh could heighten tensions along the India-Bangladesh border. He said a road journey might mobilise supporters and challenge the administration. Soni outlined responses including arrest, entry denial, or custody…",
-      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/very-difficult-48-to-72-hours-ex-diplomat-flags-border-tensions-as-sheikh-hasina-plans-dhaka-return/articleshow/137032414.cms",
-      "published": "2026-12-25T04:51+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137032790,imgsize-120686.cms",
+      "source": "The Guardian",
+      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "description": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a reputation globally of taking on big tech in 2026, after the introduction of the under 16s social…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+      "published": "2026-12-25T14:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/ec5ab098a009cfc494078bde569d8390feed7a99/332_0_4343_3475/master/4343.jpg?width=140&quality=85&auto=format&fit=max&s=7324d6d75334d9f19055ac362d2a3403",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.34
+      "score": 115.59
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "Times of India: World",
-      "title": "An Indian-origin woman moved to New York in 1973, worked in banking and raised three daughters; Purnima Desai started a cultural school at her Queens home in 1988, and it has now…",
-      "description": "In 1988, Purnima Desai began Shikshayatan in her Queens basement, offering cultural classes for children. After moving to New York in 1973 and raising three daughters, she returned to her passion for cultural work. The classes introduced Indian-American children to music, dance and heritage. Over…",
-      "link": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-woman-moved-to-new-york-in-1973-worked-in-banking-and-raised-three-daughters-purnima-desai-started-a-cultural-school-at-her-queens-home-in-1988-and-it-has-now-completed-38-years/articleshow/136994682.cms",
-      "published": "2026-12-25T06:28+00:00",
-      "image": "https://static.toiimg.com/photo/msid-136995059,imgsize-141814.cms",
+      "source": "The Guardian",
+      "title": "Potent US storm knocks out power for hundreds of thousands",
+      "description": "Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern US More than 230,000 homes and businesses were without power in the American north-east on Christmas morning, and more than 880 flights are delayed and 304 cancelled across the country…",
+      "link": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+      "published": "2026-12-25T15:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/09ef1bf29588139a33bf9e724ecf7d83607ed436/251_0_7562_6048/master/7562.jpg?width=140&quality=85&auto=format&fit=max&s=d5111aad73b14dc18c4eba05222ed215",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.6
+      "score": 88.99
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Yuan Slides: Trump signals tighter AI chip curbs; Beijing warns of countermeasures",
-      "description": "China’s yuan weakened against the US dollar Friday as chip restrictions revived trade concerns. Wider US-China yield differences and slower export growth expectations added pressure. The central bank set its midpoint at a nearly four-and-a-half-year high before trading. Trump’s limits on Chinese…",
-      "link": "https://timesofindia.indiatimes.com/world/china/chinas-yuan-slides-amid-growing-concerns-over-us-chip-restrictions/articleshow/137033917.cms",
-      "published": "2026-12-25T06:21+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137034155,imgsize-73379.cms",
+      "source": "Le Monde (English)",
+      "title": "SpaceX admits to restricting Starlink, hindering Kyiv's offensive and defensive capabilities",
+      "description": "Elon Musk, the company's CEO, stands by the decision, accusing Ukraine of violating Starlink's terms of service. US lawmakers are now calling for an investigation.",
+      "link": "https://www.lemonde.fr/en/international/article/2026/12/25/spacex-admits-to-restricting-starlink-hindering-kyiv-s-offensive-and-defensive-capabilities_6812797_4.html",
+      "published": "2026-12-25T14:55+00:00",
+      "image": "https://img.lemde.fr/2026/12/25/485/0/5821/2910/644/322/60/0/3095de0_upload-1-exriicyknywd-afp-20261020-d3v477b-v1-highres-ukrainerussiaconflictwar.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.42
+      "score": 88.87
     },
     {
       "category": "Business",
@@ -298,46 +303,59 @@
       "also_covered_by": [
         "The Hindu: Business"
       ],
-      "score": 130.96
+      "score": 118.41
     },
     {
       "category": "Business",
       "subregion": "India",
       "source": "The Hindu: Business",
-      "title": "Indian textile sector rounds off 2026 on a cautious note",
-      "description": "Indian textile and apparel exports in 2025-2026 were to the tune of $34 billion and the current fiscal is expected to end at almost $40 billion, Siddhartha Rajagopal, executive director of the Cotton Textiles Export Promotion Council said",
-      "link": "https://www.thehindu.com/business/indian-textile-sector-rounds-off-2026-on-a-cautious-note/article71853978.ece",
-      "published": "2026-12-25T03:56+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/lxxys/article71854272.ece/alternates/LANDSCAPE_1200/Garment_DSC_3598.jpg",
+      "title": "Kokuyo targets 2-3x revenue by 2030, bets big on GCC boom, acquisitions",
+      "description": "India currently has around 2,100 GCCs, comprising approximately 3,300 units and employing 2.3-2.4 million people. Their workforce is expected to expand to 3-3.5 million by 2030, creating significant demand for workplace solutions.",
+      "link": "https://www.thehindu.com/business/Industry/kokuyo-targets-2-3x-revenue-by-2030-bets-big-on-gcc-boom-acquisitions/article71856841.ece",
+      "published": "2026-12-25T14:51+00:00",
+      "image": "https://th-i.thgim.com/public/business/x5thud/article71856924.ece/alternates/LANDSCAPE_1200/Kokuyo%20India.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.04
+      "score": 116.78
     },
     {
       "category": "Business",
       "subregion": "Global",
       "source": "The Guardian: Business",
-      "title": "Make it easier for women to have babies, says Bridget Phillipson",
-      "description": "Minister for women and equalities says declining fertility rate is ‘bad for society’ and will make planning public services harder in long run Ministers must invest in better-paid parental leave, childcare and maternal safety to prevent a demographic “catastrophe waiting to happen”, campaigners…",
-      "link": "https://www.theguardian.com/money/2026/dec/24/bridget-phillipson-women-more-babies-better-conditions-for-parents-parental-leave-birthrates",
-      "published": "2026-12-24T14:25+00:00",
-      "image": "https://i.guim.co.uk/img/media/dbce455c87fbc444578cbefb2d67e560f5ca7fbb/0_1080_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=41bdf2aad39862ee169a6d1c5b4ec189",
+      "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+      "description": "Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinion The “tale of two halves” in the British property market is forecast to carry on into 2027, with prices in northern England and Scotland expected to keep rising – but warnings of a “silent…",
+      "link": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+      "published": "2026-12-25T13:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/33d8cdd1aa2b4213dedeb9ba598e348934beedb1/469_0_3291_2634/master/3291.jpg?width=140&quality=85&auto=format&fit=max&s=8cab556f940b4753dce8d400b8961a32",
       "tags": [],
       "also_covered_by": [],
-      "score": 95.13
+      "score": 114.19
     },
     {
       "category": "Business",
       "subregion": "India",
       "source": "Republic World: Business",
-      "title": "New E-commerce Rules from Jan 1 to Ensure Discount Transparency, Curb Unfair Practices: Consumer Affairs Secy - Republic World",
-      "description": "New E-commerce Rules from Jan 1 to Ensure Discount Transparency, Curb Unfair Practices: Consumer Affairs Secy Republic World",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONXFwS3h5YllsS2xvWmhxanhZUXQ4TDBlTXM5RzFOa1Z3bG41MWFyUXg0WE9JWW9pNTJUa01iTm9qTlAxaEZXZ1RCdExBZ2YtYkVtQWlDT0xRbzJIRUItS0FqZjFjMC1MNjBLZzQyZko5cEw3SnpfaWY1RllQWjVqa1VzS2xWWjVmZjUwbWFPY3VadmxaU2dDNnA2OThVZGU0dEJqWllVdXVCaGg1SnVOeS1mNmN1UWdCTWFJWkdpZ0JFcUVlY01iZVFLRkxuMlFkN1FyeG9VV2p2VjY4SldwNV9VZnYxcm5KcWtxcVFXaEN3RlRTOVo00gH8AUFVX3lxTE5QaHZRQkNUM3ZEZXdWX2Z6cEhPekw2QjJCbUF3Tmk1QWstLUpfN3FlSE44RGd1OVpGZGw1YW5hTVVMdVpqYkpiN09qTU1fb1Q1Wk5EczFrODNlMkR1WTJPdWlFWlRuRHpZVjFmakVmSnlOOUJqNHYzRlVscjk3VFZXMVF2bGRUdTlQd1pYTER5UDVjMm5HeFRFX2ctUnBpU2JfRGlVb2NrZG5lY19vU1BDN3ZlQkl5RXV2VVJMckpNMXpiYzQzR0xodzhNQ1lyZGY3VnplS01KOF9IWWhOS2JnUU5DMjg1UjQtNmp2NXk4b3JOaGNxeTB4RFFQSg?oc=5",
-      "published": "2026-12-24T12:35+00:00",
+      "title": "Failed UPI, ATM Transactions? RBI Mandates Rs 100 Daily Compensation For Delayed Refunds - Republic World",
+      "description": "Failed UPI, ATM Transactions? RBI Mandates Rs 100 Daily Compensation For Delayed Refunds Republic World",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTDZsVVZKdmJ5SWNteWJubVFpTWpyRzNLeDJVREZuZVhQOFByRVBla1NaWHFVRjlWb24wRVB0dHE0MVNoRklmVEM2NFNmcW5YTUpSRUY5Q2NQNThYT3l2VXNRY0dDVXpJMWpyYzFrdTBJb252bFlza0ZGRmFVV2pGekxsNTdtWm9nZDNScS1xSmxfSGstRUxveG9iQkVPb3hKNzUzV3VZdjQ1eUVTeENteTJJOC0weVlyMGRXUng3UHRiZFJiSGxyNzJZVi1CbkZJRm8zMC14bUdMa2fSAeABQVVfeXFMUHlxUXVIMGRnNE9OZDRmczRxNTVwQXFnMml4dFJZV3RrZkI4aUVKVW1ySk93R1JkN0xVb1VoeFJLLTl1ZXBpTmtrYmQ5dnY5R0lhNDNvaWhTNDVfRzJrS1Z5Z21wU1hiS1ZhbnZpSERQRU92Z2FZb09fOHozaU9Ddks1RE1Ra18zTk4ycVNKSFJPNDNzMVN4T2JwY2NibHJkYjBqOVQ1b1E1c2lRemFMVDBOQkFza3FZWFFIaXByajlNeHk3RlBkbUZnY2dkMktENmFiSF9xVDAxb3Z3dVAzZGg?oc=5",
+      "published": "2026-12-25T07:29+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 84.56
+      "score": 98.47
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "Times of India: Tech",
+      "title": "This Nobel-winning lab used AI to invent new proteins that can regrow your bones and build computer chips - The Times of India",
+      "description": "This Nobel-winning lab used AI to invent new proteins that can regrow your bones and build computer chips The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPM1JvRUFKRUJCQml0T0VLNlYtUlI5NWRLYWVsSHlzeWZ3TXRmUDRJZENURHBTbUFEYm8tYkYzLTByNWVjblV4NVUya01lTzI2UVdraVV2MmNOR3gyU0VKaDBOaFdZMWx6S3g4d3JmY0NsdlNCVVFxRGRrWkNXejdhekNtMlFaMWozVm5ZMVByc3ozSjdKYWdQYjZVYS1PZEM0dTNESmUtSVhVWUxoc2hBYUxKdG5MNTVEQlFnLTdQcWJjTS1CM2JVZkdlVkMwUTF1YVlPS0JwT1FuNlAwSjlLQUs5QW1uZTB0UHdVM3ltc2hTM0pHdjBhbnVlcnhMQ1VxLThQMVNVaFZlZE1DcXZFMTlCcVNfWjjSAZwCQVVfeXFMTTBPUHROdENsLXE5MHNiU1FBb0JZTlIzUTJlTnhqWk53ZTRZeDB6TGxVbnNKRDlIX3l6WGI4dEg0dGh4WG9Yel9Tblo2ZHF6bkF0NGtwaFpnLUFpWWF2RE0tYzVyaUVkcG5pRnp4RDRKMTZWMXQwM242dnBYQ29BNm1yXzVIUGFueVhwendmZnBFOWNvMHpxRlB0SjJnSk9kV0UyQVg5NW1ZRFc5YnBfbURBdmlZV0VxdTR4d1JFZEhrS0FTRzBndzRCdndlbURNQmJqQW9hTHMyR3JUWE1CZDFPa1gxXzc3aVBMRkxHelFyeFZweHF1ZXFESXlHdUl5T25mU2F3Y0tqQjdKS1RLZXRDTzVTYkM1YXJvTmo?oc=5",
+      "published": "2026-12-25T13:27+00:00",
+      "image": "",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 106.8
     },
     {
       "category": "Technology",
@@ -350,33 +368,20 @@
       "image": "https://th-i.thgim.com/public/incoming/xkwle/article71851773.ece/alternates/LANDSCAPE_1200/2026-09-18T042528Z_2141127689_RC2FLNANBG4N_RTRMADP_3_APPLE-CHINA.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.17
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "Times of India: Tech",
-      "title": "One Microsoft outage stopped emails, another hit flights; CEO Satya Nadella on fixing the systems the wor - The Times of India",
-      "description": "One Microsoft outage stopped emails, another hit flights; CEO Satya Nadella on fixing the systems the wor The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOamdwUFUtVnF1My0yclkydk9QbVlYQ1dNVTdtSFM1OEx4SF8wT1lWMy1JcmhLZFNSRzVWR0JudWxBNjZ6VWN2X3FkcGJadlZ4ZXl6OEZycmhfMlVkRVQ1Y3NXZDdIR2hXcEFVaEJNOGNRS3paT01tYUFmTzgxb1J4bmhmdEdSc3dlSTFXcjFPUkY5R1ZIWXJpbHc5UVgwZkl1clEyVWtwbmstZ2hLOUV0N2QzaHlmWTBKcnE1c2NXZWZldWVBeFk5LWRyV1dkRXZIT3pKMXRTdlFpWmhGZ3NUVHlucHdEZ1FCMjhDOUhHbW1DbTZmbDQ1TEJJc2xrUjlfbDROdlU3UWNnaXBTQ29PY2J3UHZIQ1c3RE5zOGJIYWJidUx6Y01yRmZ0YXAxbVFSdE9KeWpTd212Xy1SZ09nQXh0NmpGbXowMFlFWlBGX1JydzVpYXVQclNzOVJWV2lUTTJvRVZn0gHrAkFVX3lxTE1jZTJhazJlLVVWTnQzTUk0TFVjQWFreV9HQjZRLVF1UnlUVDU4bnRZRmRNUkc3eFNid0pfb2tacTVuQnlsS1VhajBjU3Z3VkUxT3Z4SUl5OUxDV3RGRWdic0VOazZ5UldWbzdpekp1N0tyd1BoTGFnNXRuX3JTS0ppR2dDMHNPbVBIY2V5cXVJZkJyRG1KYmFzSjdrcFBmeFF5RTBEMmd1cGs3MkQtY0xydDhZZ1B4UnZjb2c1WU9vZTJrTlBsMWdJcUw1eUlaTkgxdDFtQ3RybEF0TnV5VWpzQk8tVGFDdWM4TVRUSDZwd0hUalJOMWkwSTJBR01HWEk5cm15NmxDTGg2cDl2S0szOVlFNXhHWFdaM2t3OGowZ2ZReXFwaTNhb2p5MXVhemd2TGpQRnVUeWQ4NUZWcEJXYTdnNmxHeDF2Y0NGTVdxdUQ3bU5YS1AzUzlOcTV5RlZKcW94bEduZ0tEQQ?oc=5",
-      "published": "2026-12-25T06:16+00:00",
-      "image": "",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 109.3
+      "score": 101.61
     },
     {
       "category": "Technology",
       "subregion": "Global",
       "source": "The Register",
-      "title": "Dutch court bans Meta 'pervert glasses'",
-      "description": "He sees you when you're sleeping. He knows when you're awake. But, at least in the Netherlands, Santa's elves won't be using Meta Ray-Bans to do it",
-      "link": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
-      "published": "2026-12-24T19:46+00:00",
-      "image": "https://image.theregister.com/?imageId=5284570&width=800",
+      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
+      "description": "God rest ye merry gentlemen. Until 3am",
+      "link": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
+      "published": "2026-12-25T08:31+00:00",
+      "image": "https://image.theregister.com/?imageId=5316966&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 102.62
+      "score": 97.9
     },
     {
       "category": "Technology",
@@ -389,7 +394,33 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 61.22
+      "score": 48.67
+    },
+    {
+      "category": "Science",
+      "subregion": "Global",
+      "source": "Phys.org",
+      "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+      "description": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at…",
+      "link": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+      "published": "2026-12-25T14:30+00:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-intensely-star-for.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.27
+    },
+    {
+      "category": "Science",
+      "subregion": "Global",
+      "source": "ScienceDaily",
+      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "description": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "published": "2026-12-25T15:33+00:00",
+      "image": "",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 109.75
     },
     {
       "category": "Science",
@@ -402,33 +433,7 @@
       "image": "https://static.toiimg.com/photo/msid-137012543,imgsize-1243420.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.36
-    },
-    {
-      "category": "Science",
-      "subregion": "Global",
-      "source": "Phys.org",
-      "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
-      "description": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive…",
-      "link": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
-      "published": "2026-12-24T20:20+00:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/jwst-spots-the-bazaar.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 103.4
-    },
-    {
-      "category": "Science",
-      "subregion": "Global",
-      "source": "ScienceDaily",
-      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-      "description": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking…",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-      "published": "2026-12-24T17:40+00:00",
-      "image": "",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 91.68
+      "score": 101.81
     },
     {
       "category": "Science",
@@ -441,136 +446,147 @@
       "image": "https://th-i.thgim.com/public/sci-tech/science/ithc1q/article71852324.ece/alternates/LANDSCAPE_1200/julia-taubitz-akOQ2o4TDYE-unsplash.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.07
+      "score": 76.52
     },
     {
       "category": "Music",
       "subregion": "Trending",
       "source": "Billboard",
-      "title": "How to Watch HBO Max’s New ‘Harry Potter’ Series for Free Online",
-      "description": "HBO Max doesn't offer a free trial, but we found a loophole that lets you watch the new series for free during its premiere on Christmas Day.",
-      "link": "https://www.billboard.com/culture/product-recommendations/how-to-watch-harry-potter-tv-series-for-free-online-stream-1236413107",
-      "published": "2026-12-25T00:15+00:00",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/11/Get-DirecTV-free-trial-2.png?w=512&h=512&crop=1",
-      "tags": [
-        "New Release / Video"
-      ],
-      "also_covered_by": [],
-      "score": 126.88
-    },
-    {
-      "category": "Music",
-      "subregion": "Trending",
-      "source": "Billboard",
-      "title": "Brooks & Dunn Share Details About New Album: ‘It’s a Real Challenge to Figure Out What That Music’s Going to Be’",
-      "description": "The country superstars will perform on Dick Clark's New Year's Rockin' Eve on Dec. 31.",
-      "link": "https://www.billboard.com/music/country/brooks-dunn-new-album-details-interview-new-years-eve-1236413359",
-      "published": "2026-12-24T19:33+00:00",
-      "image": "https://i.imgur.com/2HpFicp.png",
-      "tags": [
-        "New Release / Video"
-      ],
-      "also_covered_by": [],
-      "score": 120.3
-    },
-    {
-      "category": "Music",
-      "subregion": "Trending",
-      "source": "Billboard",
-      "title": "Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84",
-      "description": "He played on recordings by Elvis Presley and produced albums for Joan Baez, Jimmy Buffett, Dan Fogelberg and many others.",
-      "link": "https://www.billboard.com/music/music-news/norbert-putnam-death-producer-bassist-dies-obituary-1236413512",
-      "published": "2026-12-25T00:14+00:00",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/08/dolly-parton-1974-billboard-1800.jpg?w=237&h=147&crop=1",
+      "title": "Forever No. 1: Frankie Valli, ‘Grease’",
+      "description": "For Valli's final Hot 100 No. 1, he linked up with a fellow pop great with a generational falsetto for one of the most iconic movie songs of its era.",
+      "link": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446",
+      "published": "2026-12-25T15:12+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/four-seasons-1964-billboard-1800.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.87
+      "score": 125.27
+    },
+    {
+      "category": "Music",
+      "subregion": "Trending",
+      "source": "NME Music",
+      "title": "Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One",
+      "description": "The festive classic returns to the top spot on the 10th anniversary of George Michael’s death",
+      "link": "https://www.nme.com/news/music/whams-last-christmas-makes-history-with-third-uk-christmas-number-one-3979908",
+      "published": "2026-12-25T15:10+00:00",
+      "image": "https://www.nme.com/wp-content/uploads/2026/12/wham_george_andrew.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 125.21
+    },
+    {
+      "category": "Music",
+      "subregion": "Trending",
+      "source": "Billboard",
+      "title": "‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free",
+      "description": "Livestream Mickey Mouse, Minnie Mouse, Goofy, Donald Duck and other play basketball with San Antonio Spurs and New York Knicks on Friday, Dec. 25.",
+      "link": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423",
+      "published": "2026-12-25T15:00+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 124.97
     },
     {
       "category": "Music",
       "subregion": "Power Metal",
       "source": "Power Metal Bands",
-      "title": "Kingdom of Rock 2027: H.E.A.T., Sabaton and prices - modofestival.es",
-      "description": "Kingdom of Rock 2027: H.E.A.T., Sabaton and prices modofestival.es",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2ZYYkIyME5aclU5T0pOdEVZLXBlWUhfTURQM1pPVTVXbVN6ZXpLcHkxU0R1OE9tV3RTMjZ4QVNmQlkxZE1QNVdwbXZYYUY4RFVjRmo0SkZhbElKS0NYcldtc1hzY0xYalN2cDNscWMzTWQtd0pwcDdtNXBsdGhremNHSUFEOUJMSHIxd1B5ZVhRQndUZ29DLWJHRHpOaWJJZk5hTHdmbll1LUk?oc=5",
-      "published": "2026-12-24T14:00+00:00",
+      "title": "CONCEPTION / Ex-KAMELOT Vocalist ROY KHAN Shares Twenty Years Colder Show Recap Video - BraveWords",
+      "description": "CONCEPTION / Ex-KAMELOT Vocalist ROY KHAN Shares Twenty Years Colder Show Recap Video BraveWords",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbFVoODJBYXpYOVQzV205UGsycEhxcEJlTXBaQ1BNTUZ6YmVJLXJqbWtKZzVqdkVZLThJaFdGUmFlMy1rNHlWYXNPX3JoRUsxNktTWXZEV0FPZFRSaXhjbjdRTlAxaWI3QXU5dFpYeDlvRUsxWjMyUVBZc0ZrdzBwa2FWOHgwR1RlQ2F3T0lOcGk3WHBVa2lfMUVTNkw0a3hsVVZlYV9BUEpJNzJBMmF6QXFn?oc=5",
+      "published": "2026-12-25T10:22+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 86.53
+      "score": 102.51
     },
     {
       "category": "Music",
       "subregion": "Power Metal",
       "source": "Power Metal Bands",
-      "title": "Live Review: DragonForce, Rhapsody On Fire and Ensiferum - NewsBreak: Local News & Alerts",
-      "description": "Live Review: DragonForce, Rhapsody On Fire and Ensiferum NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOEo4NGVxcy1FZlhPN2VxcnVUaUMwaExaNFNRdURjanM3czJCM0ZfZFUxX1JIa3pNR2NIaHlZZUhXT19SSy1QbHBPcGZZWE1hYkVXNzBmM250X0ZOdUVlUUIyaElELTZZVnZ2NVpmSmw0NFFpdmhzODhlVU56N3RmSEhZVkVBcGMzVE0tYzBmOE5oWlVRc1VqcktqN3k4SmdLN0tPMFBRY2hVby1uT242LS01U0Y?oc=5",
-      "published": "2026-12-24T12:22+00:00",
+      "title": "BLIND GUARDIAN Share Behind-The-Scenes Documentary Of 2020's \"Merry Xmas Everybody\" Single / Video Shoot - BraveWords",
+      "description": "BLIND GUARDIAN Share Behind-The-Scenes Documentary Of 2020's \"Merry Xmas Everybody\" Single / Video Shoot BraveWords",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOajV2ZTJxVDlmYWxRNzZZblFXN0RKM0k5VXFTdEgwcWQ1X2pfcnBYTnFUN0t0bWpKaGFEN2NEVmREMnVnYzVWdnZHNHBfRm9aVVc4eE9XdDZzQmVBdGVFX0Z6bm5hQ083Wm1MekdxbnJBY1VweHdfNi1wYmp2dWJqVXgtOTM0X3cySTZiWjJyMUdweFQ2dGhJalZYdlFPOXBaOHhlOW5mbDNpSGNZU0pjZFV4WFg5WlhnSkZ3SWtlREF2T3RuT1ZN?oc=5",
+      "published": "2026-12-25T09:17+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 84.25
+      "score": 100.98
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "Times of India: Cricket",
-      "title": "'Sometimes you tend to take it on your ego': Irfan on Ishan Kishan's fighting 82",
-      "description": "Former India all-rounder Irfan Pathan has praised Ishan Kishan for his fighting knock of 82 against Sri Lanka, saying the innings would give the wicketkeeper-batter immense satisfaction. Kishan played a crucial role in India's 30-run victory in the second T20I at the Barabati Stadium in Cuttack on…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/sometimes-you-tend-to-take-it-on-your-ego-irfan-pathan-on-ishan-kishans-fighting-82-vs-sri-lanka/articleshow/137033536.cms",
-      "published": "2026-12-25T05:45+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137033559,imgsize-37418.cms",
+      "source": "Times of India: Sports",
+      "title": "RCB batter scripts history, smashes List A world record with 5 sixes in 5 balls",
+      "description": "Batting at No. 7, Shreyanka scored 124 off just 59 balls, with eight sixes and 13 fours. She reached her century in 53 deliveries and helped Karnataka recover from 182/5 to post 367/8 in their 50 overs. Karnataka eventually won the match by 170 runs.",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/rcb-batter-scripts-history-smashes-list-a-world-record-with-five-sixes-in-five-balls/articleshow/137043768.cms",
+      "published": "2026-12-25T15:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137044015,imgsize-98357.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 116.6
+      "score": 117.72
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "Times of India: Cricket",
-      "title": "Ishan and Tilak achieve major milestone, join Rohit and Kohli in elite T20I club",
-      "description": "Tilak Varma and Ishan Kishan both brought up 100 T20I sixes in India’s second match against Sri Lanka in Cuttack, where India sealed a 30-run win and an unbeatable 2-0 series lead. Kishan’s 82 off 54 steadied India after an early collapse, while Tilak made 30. Their three sixes apiece helped India…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ishan-kishan-and-tilak-varma-achieve-major-milestone-join-rohit-sharma-and-virat-kohli-in-elite-t20i-club/articleshow/137032646.cms",
-      "published": "2026-12-25T04:50+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137032696,imgsize-173044.cms",
+      "source": "ESPNcricinfo India",
+      "title": "South Africa bank on T20I pedigree to challenge strong India",
+      "description": "South Africa have had ample T20I success this year and will be challenged by India, who have excelled under Mandhana",
+      "link": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
+      "published": "2026-12-25T14:47+00:00",
+      "image": "http://p.imgci.com/db/PICTURES/CMS/426600/426686.jpg",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 115.3
+      "score": 116.68
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Beyond the race track: What goes into building a motorsport team in India",
-      "description": "Building a motorsport ecosystem in India involves much beyond the action on the race track. From managing engineers, mechanics and pit crews to encouraging young racers and creating awareness, team owners have several responsibilities. Drawing on insights from Kichcha's Kings Bengaluru co-owner…",
-      "link": "https://timesofindia.indiatimes.com/sports/racing/top-stories/beyond-the-race-track-what-goes-into-building-a-motorsport-team-in-india/articleshow/137010677.cms",
-      "published": "2026-12-25T00:30+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137011038,imgsize-1814012.cms",
+      "title": "After 30 wickets in three ODIs, India coach has a new demand from bowlers",
+      "description": "Reflecting on the team's bowling performance, Salvi said India had taken all 30 wickets in the three matches, while bowling fewer than 50 overs in each game.",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/after-30-wickets-in-three-odis-india-coach-has-a-new-demand-from-bowlers/articleshow/137040346.cms",
+      "published": "2026-12-25T12:34+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137041040,imgsize-168212.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 109.23
+      "score": 113.58
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "‘Sports as people's movement’: Mandaviya eyes diaspora connect through Girmitiya Games",
-      "description": "Sports Minister Mansukh Mandaviya said the inaugural World Girmitiya Games in Kolkata will reconnect descendants of the Indian diaspora with their roots. Scheduled for January 3–5, 2027, the international event recalls Kolkata’s history as a departure point during indenture. Its programme spans…",
-      "link": "https://timesofindia.indiatimes.com/sports/more-sports/others/sports-as-a-peoples-movement-mansukh-mandaviya-eyes-global-indian-diaspora-connect-through-world-girmitiya-games-2027/articleshow/137021143.cms",
-      "published": "2026-12-24T16:12+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137021596,imgsize-702604.cms",
+      "title": "India likely to tour Bangladesh? BCB president hints at 'big surprises' in new FTP",
+      "description": "Relations between Bangladesh and India are showing signs of improvement, Tamim Iqbal says, adding that a tour may feature in the upcoming Future Tours Programme. He expects announcements within days but has not confirmed a bilateral series. Tensions had grown after Bangladesh declined to travel to…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/india-likely-to-tour-bangladesh-bcb-president-hints-at-big-surprises-in-new-ftp/articleshow/137040000.cms",
+      "published": "2026-12-25T12:05+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137040087,imgsize-151159.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 97.63
+      "score": 112.89
+    },
+    {
+      "category": "Sports",
+      "subregion": "World",
+      "source": "Al Jazeera Sports",
+      "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah - Al Jazeera",
+      "description": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVlc0d2hfZlFFdjRCTGRkUDNVMDFGS1ZERjdvYTdKTGpQSV9MNFRHRnI4bWxaQ2k3ZUl3ejh3VVJsQXk4LUl5OTZvOTJZVmc4QnhfV0xJMEtoUjEwdzh5M3NSc0pESGhJS1Eza0gzcFNCSTlQZkhkMVRLbUpPWTFFdXFJMjI3Q3Bkd0xVQzVEMjhqYXltOGNxbExvYjIwNk9zWlZkY2xhNU1LcUFiNFB3ZNIBtgFBVV95cUxNWkNaZm5sY3hyVlBvUWx6NUxra0RGVVdzUmZ2RnRFM1pQTGJDblcza3NsQUtETk1Zd3VIc0dsckJWRGpIT3Fqb001MHBjZE9qdDlmVFllY3lSaVFOWG1YMFlCbFdfNHc4ZERaYi1NMVZqT3dpOXJIZi1TRURwX2lKS1otb09YRkJzRkZ0OGR3WlFYQlVUZHc3aUZiLUtDcUdZUjdqY2FsQ3NVeFdPMFp4NXV1TU9Xdw?oc=5",
+      "published": "2026-12-25T13:52+00:00",
+      "image": "",
+      "tags": [
+        "World Sport"
+      ],
+      "also_covered_by": [],
+      "score": 107.4
     },
     {
       "category": "Sports",
@@ -579,28 +595,13 @@
       "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand - Al Jazeera",
       "description": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVWwzRmFjMnlEdmwtQTg1YkNIcmpOR3pkc2pqUkQtQ2U5TEJtM3Q4WGlEQzR1MVBBai0yTlBMRzRLNC1Sbl9aY2RYV2dicGFDT2s0RUZsTENlSkZ2TDB4OTE5WVdBQlozRzV3UnV1bk5MNDlUcjFTLWRIcDYxb21pRlZpTlhwS1FYWENnVDltZEVSNDFudG1QX0hkVXFGN1kxVElMZUtZZ0VFaFRrNThfeFduOFotY3lS0gG-AUFVX3lxTE8tSHFsYjROTk51ZTFoNjlUc3RoSnR2NzVXaVdJcVdkMEhoUHViVl80aU9KOVdpSW9oRzRGeVVFWkU3TVBXX3NTcGhGMGpsNWhmS0FNUWJVc2RPV2NNaGkzbDdyRFlWZnFtSjl5M0N1UkdrcnhSbjB6RVpodld3ai1EQnU2TDBmYzhxOGFzbEQxTURjWFZnMXpwaUhzd0FwZWlhQ291eUc2SlNCRVQ3M3Z1dFdqX2JnVUtNZFJxZnc?oc=5",
-      "published": "2026-12-25T06:37+00:00",
+      "published": "2026-12-25T06:47+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 109.8
-    },
-    {
-      "category": "Sports",
-      "subregion": "World",
-      "source": "Al Jazeera Sports",
-      "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino - Al Jazeera",
-      "description": "Manchester United need ‘warriors’ in January transfer window: Pochettino Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWlIdlpvV1pOblRtLVNSUDl5Zk1PbmZNMnpUSE55RktiVnZmdGtHT0w1UWxSbDNKc3ZiZGNnQjdmeVNveVk2UGxDYUZvSlBiWVNLbDNZNGUtTnVvdk9CUFA5eUItWEQ4MWFLNnNKS1JGcmNRTXVuU244RVdsODJMUGE2UEhZUTEyVlJiZzVyME1RWHBCTU9JNzI5TS1qdnZjQWfSAacBQVVfeXFMTTBEdHhFT29QX0ktQ3A0U01hYUUySjNkZVlkM0JFV2tDVWt0X2s1bnRYX0JwWXJqUWRHNkU2TmNYblFNQkp1QjRLRkFKZWhjTnFzU1N3N0R0b1pzdEYwS0FtR09EWFFIdS1tRktjbkJ1bGdobzFTWWlFbGVvUktab0d0S2RaQWpMRlBPQ0Z2NjdBUUhzRkdOVjdfMk5WbUEyVFlKWVpDLWM?oc=5",
-      "published": "2026-12-24T17:22+00:00",
-      "image": "",
-      "tags": [
-        "World Sport"
-      ],
-      "also_covered_by": [],
-      "score": 91.26
+      "score": 97.49
     }
   ]
 }
