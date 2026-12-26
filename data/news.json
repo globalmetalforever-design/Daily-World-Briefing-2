@@ -1,17 +1,21 @@
 {
-  "updated_at": "2026-12-25T21:20:02+00:00",
+  "updated_at": "2026-12-26T05:52:12+00:00",
   "edition_date": "2026-12-26",
   "feed_stats": {
     "total": 46,
-    "ok": 41,
-    "failed": 5
+    "ok": 37,
+    "failed": 9
   },
   "feeds_with_errors": [
     "DW Sports (Sports): feed returned 0 matching stories",
-    "Power Metal Bands (Music): HTTP Error 429: Too Many Requests",
     "Scroll.in (India): junk after document element: line 1020, column 0",
-    "The New Indian Express: Bengaluru (India): HTTP Error 404: Not Found",
-    "The Register (Technology): HTTP Error 403: Forbidden"
+    "The Indian Express (India): HTTP Error 403: Forbidden",
+    "The Indian Express: Business (Business): HTTP Error 403: Forbidden",
+    "The Indian Express: Cricket (Sports): HTTP Error 403: Forbidden",
+    "The Indian Express: Science (Science): HTTP Error 403: Forbidden",
+    "The Indian Express: Sports (Sports): HTTP Error 403: Forbidden",
+    "The Indian Express: Tech (Technology): HTTP Error 403: Forbidden",
+    "The New Indian Express: Bengaluru (India): HTTP Error 404: Not Found"
   ],
   "items": [
     {
@@ -25,7 +29,7 @@
       "image": "https://th-i.thgim.com/public/incoming/nl0wt0/article71857424.ece/alternates/LANDSCAPE_1200/Budget-answers-GS8FH6OQG.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.91
+      "score": 124.96
     },
     {
       "category": "India",
@@ -38,7 +42,7 @@
       "image": "https://th-i.thgim.com/public/incoming/2p5i26/article71856875.ece/alternates/LANDSCAPE_1200/IMG_iStock-1464895602_2_1_49FVU252.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 133.08
+      "score": 121.13
     },
     {
       "category": "India",
@@ -51,7 +55,7 @@
       "image": "https://static.toiimg.com/photo/msid-137045277,imgsize-1951871.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 132.92
+      "score": 120.97
     },
     {
       "category": "India",
@@ -64,253 +68,245 @@
       "image": "https://th-i.thgim.com/public/incoming/6ykz16/article71857429.ece/alternates/LANDSCAPE_1200/Vajpayee.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.98
+      "score": 125.03
     },
     {
       "category": "India",
       "subregion": "Karnataka",
       "source": "Times of India: Bengaluru",
-      "title": "Food safety officials inspect 220 bakeries across Karnataka, issue notices to 48",
-      "description": "The department has directed bakery owners and cake manufacturers to maintain proper hygiene and sanitation, secure the necessary licences and ensure all food handlers possess valid medical fitness certificates",
-      "link": "https://timesofindia.indiatimes.com/city/bengaluru/food-safety-officials-inspect-220-bakeries-across-karnataka-issue-notices-to-48/articleshow/137046335.cms",
-      "published": "2026-12-25T17:06+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137046332,imgsize-451084.cms",
+      "title": "Bengaluru airport to add capacity for 1 crore more passengers at T1; here's what will change as KIA targets 8 crore flyers by 2030. With all international flights shifted to T2…",
+      "description": "Bengaluru airport operator BIAL plans to increase Terminal 1 capacity by ten million annual passengers. T1 refurbishment will add gates and food outlets after international flights moved to Terminal 2. KIA handled 44.5 million passengers in 2025-26 and targets 80 million annual passengers by 2030…",
+      "link": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-airport-to-add-capacity-for-1-crore-more-passengers-at-t1-heres-what-will-change-as-kia-targets-8-crore-flyers-by-2030-with-all-international-flights-shifted-to-t2-bial-plans-more-boarding-gates-and-food-outlets-at-t1-to-handle-rising-domestic-traffic/articleshow/137054280.cms",
+      "published": "2026-12-26T05:29+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137054335,imgsize-107364.cms",
       "tags": [],
-      "also_covered_by": [
-        "The Hindu: Karnataka"
-      ],
-      "score": 130.07
+      "also_covered_by": [],
+      "score": 117.48
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Congress releases first list of 51 candidates for Punjab Assembly polls",
-      "description": "The list retains several sitting MLAs, but Punjab Congress president Pargat Singh does not figure in it",
-      "link": "https://www.thehindu.com/news/national/punjab/congress-releases-first-list-of-51-candidates-for-punjab-assembly-polls/article71857206.ece",
-      "published": "2026-12-25T17:40+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/y7opd5/article71857277.ece/alternates/LANDSCAPE_1200/20261217254L.jpg",
+      "title": "Congress slams govt over LPG cylinder costs, asks ‘What kind of Amrit Kaal is this?’",
+      "description": "‘Managing household expenses was already difficult due to inflation, and the new gas connections were adding to the financial strain on families,’ Jairam Ramesh said",
+      "link": "https://www.thehindu.com/news/national/congress-slams-govt-over-lpg-cylinder-costs-asks-what-kind-of-amrit-kaal-is-this/article71858426.ece",
+      "published": "2026-12-26T05:36+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/nl4ipd/article71858436.ece/alternates/LANDSCAPE_1200/Nearby_Shape-wiGEGGUDF8Q.3.jpg.jpg",
       "tags": [],
-      "also_covered_by": [
-        "Times of India: India"
-      ],
-      "score": 152.88
+      "also_covered_by": [],
+      "score": 139.63
     },
     {
       "category": "India",
       "subregion": "India",
-      "source": "Times of India: India",
-      "title": "Lok Sabha sets new record with 154 private members' bills introduced in a day",
-      "description": "The Lok Sabha introduced 154 private members’ bills Thursday, setting a record for one-day introductions. The proposals addressed minority safety, snakebite prevention, lawyers’ protection, education, drug abuse, and community interests. Officials said 145 bills had been introduced in December…",
-      "link": "https://timesofindia.indiatimes.com/india/lok-sabha-sets-new-record-with-154-private-members-bills-introduced-in-a-day/articleshow/137045645.cms",
-      "published": "2026-12-25T16:38+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137045790,imgsize-198502.cms",
+      "source": "The Hindu: National",
+      "title": "An Assembly siege: What triggered the protest by tribal groups in Chhattisgarh | Explained",
+      "description": "Sarva Adivasi Samaj alleged that according to information provided on the Mineral Department’s website, nearly all mines—including those for iron ore, bauxite, tin, and coal—have been handed over to private companies",
+      "link": "https://www.thehindu.com/news/national/chhattisgarh/an-assembly-siege-what-triggered-the-protest-by-tribal-groups-in-chhattisgarh-explained/article71856334.ece",
+      "published": "2026-12-26T04:42+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/mfdufu/article71856412.ece/alternates/LANDSCAPE_1200/20261215522L.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 138.37
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Rahul Gandhi’s campaign has a long road ahead to halt the BJP’s juggernaut",
+      "description": "Rahul Gandhi seems to have emerged as the face of Opposition, but he faces challenge of building an alternative to Modi government",
+      "link": "https://www.thehindu.com/news/national/rahul-gandhis-campaign-has-a-long-road-ahead-to-halt-the-bjps-juggernaut/article71851466.ece",
+      "published": "2026-12-26T03:30+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/7uak62/article71852115.ece/alternates/LANDSCAPE_1200/RAHUL%20GANDHI%20PC%20ADIVASI%2016.JPG",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 136.69
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "NRC should not be rushed, says BJP ally in Manipur",
+      "description": "Manipur Deputy CM and NPF leader Losii Dikho calls for consensus on cut-off year, in the wake of BJP leader Sambit Patra’s announcement that NRC will be compiled and infiltrators deported",
+      "link": "https://www.thehindu.com/news/national/nrc-should-not-be-rushed-says-bjp-ally-in-manipur/article71857110.ece",
+      "published": "2026-12-26T01:28+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/4cu2u8/article71857247.ece/alternates/LANDSCAPE_1200/20260408270L.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 133.86
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
+      "description": "Irrigation Minister Uttam Kumar Reddy expressed satisfaction over the Centre’s approval for its expansion into a six-lane, access-controlled highway of the 226.30-km stretch of National Highway-65 at a total capital cost of ₹ 10,287.08 crore",
+      "link": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
+      "published": "2026-12-26T00:40+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/telangana/uufj1t/article71857223.ece/alternates/LANDSCAPE_1200/Manmohan%20.jpeg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 132.73
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, says mayor",
+      "description": "At least 11 people reportedly injured and power and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine The Ukrainian capital was attacked by missiles after a 48-hour Christmas ceasefire ended, the mayor said on Saturday, urging Kyiv’s residents to ⁠stay…",
+      "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "published": "2026-12-26T05:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/9c78eedaac6a6fb14c9eec84c8a6a6d4807141f1/0_0_3751_3001/master/3751.jpg?width=140&quality=85&auto=format&fit=max&s=67285a722fe2078324ba3ac12af48c65",
+      "tags": [],
+      "also_covered_by": [
+        "Al Jazeera"
+      ],
+      "score": 135.03
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Le Monde (English)",
+      "title": "Floods and landslides kill at least 17 in Ecuador",
+      "description": "Torrential rains linked to El Niño started on Thursday, December 24, sweeping away homes and burying bodies in the Esmeraldas region on the northwest coast.",
+      "link": "https://www.lemonde.fr/en/environment/article/2026/12/26/floods-and-landslides-have-killed-at-least-17-in-ecuador_6813094_114.html",
+      "published": "2026-12-26T04:39+00:00",
+      "image": "https://img.lemde.fr/2026/12/24/576/0/3777/1888/644/322/60/0/2d9e104_ftp-1-nezm92ofmhie-19eac29c97b64287ace6e40782a6e243-1-8992a02ec4cb4e4a8cf9f085dcbd5c80.jpg",
       "tags": [],
       "also_covered_by": [
         "Republic World"
       ],
-      "score": 151.43
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "India, Nepal committed to taking ties to new heights: Modi",
-      "description": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
-      "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
-      "published": "2026-12-25T20:46+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/nfohmj/article71854439.ece/alternates/LANDSCAPE_1200/India_Nepal_7_939.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 139.22
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
-      "description": "The former Chief Minister criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains",
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
-      "published": "2026-12-25T19:32+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/1nxt16/article71855876.ece/alternates/LANDSCAPE_1200/20261219231L.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 137.48
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "511 new buses of Rajasthan Roadways flagged off in Jaipur",
-      "description": "The Chief Minister said the AC sleeper buses, introduced for the first time, would make long-distance journey more comfortable",
-      "link": "https://www.thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece",
-      "published": "2026-12-25T19:20+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/yji9r6/article71857435.ece/alternates/LANDSCAPE_1200/20261225087L.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 137.2
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Al Jazeera",
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "description": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-      "published": "2026-12-25T15:10+00:00",
-      "image": "https://img.lemde.fr/2026/12/25/428/0/5120/2560/644/322/60/0/aa2f9f2_ftp-1-j6g3hj3rmtmv-2026-12-25t111242z-72508161-rc2yepaxgpd0-rtrmadp-3-ukraine-crisis-finland-russia.JPG",
-      "tags": [],
-      "also_covered_by": [
-        "Le Monde (English)"
-      ],
-      "score": 127.37
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Al Jazeera",
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "description": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-      "published": "2026-12-25T14:29+00:00",
-      "image": "",
-      "tags": [],
-      "also_covered_by": [
-        "Euronews"
-      ],
-      "score": 118.42
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Scottish landlady ordered to pay tenant £1,500 over unprotected £750 deposit",
-      "description": "Lorna Dunlop was ordered to pay £1,500 after failing to protect Inede’s £750 deposit under their January 2024 agreement. She claimed resident-landlord status, but evidence showed she lived mainly in Oxfordshire and merely visited Edinburgh. Her room, post and council tax did not make Edinburgh her…",
-      "link": "https://timesofindia.indiatimes.com/world/uk/a-scottish-landlady-said-she-lived-in-the-house-where-she-rented-out-a-room-so-she-did-not-need-to-protect-his-750-deposit-a-tribunal-found-she-visited-about-once-a-month-and-ordered-her-to-pay-him-1500/articleshow/137039145.cms",
-      "published": "2026-12-25T20:30+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137039230,imgsize-141119.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.83
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Convicts aboard a ship to Australia wrote home in 1803; their letters were lost for 220 years",
-      "description": "A German historian has rediscovered 98 letters written in 1803 by convicts and crew aboard HMS Calcutta, which was travelling to establish a settlement at Port Phillip in Australia. The correspondence never reached its intended recipients after a Dutch ship carrying it was seized by British forces…",
-      "link": "https://timesofindia.indiatimes.com/world/australia/convicts-and-crew-on-a-ship-bound-for-australia-wrote-home-in-1803-but-the-letters-never-arrived-a-historian-found-them-unopened-210-years-later-and-one-of-the-98-has-deliberately-been-left-sealed/articleshow/137033573.cms",
-      "published": "2026-12-25T20:25+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137033784,imgsize-93444.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.72
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Australian shop worker wins unfair dismissal case but receives no compensation",
-      "description": "The Commission ruled that a worker at a Bondi Junction UGG store was unfairly dismissed after her average 20.25-hour roster was cut to four hours before her employment ended in August 2025. Managers had not explained their concerns or sought her response. Reinstatement was rejected, and no…",
-      "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-shop-workers-shifts-fell-from-about-20-hours-a-week-to-three-or-four-and-then-to-none-a-tribunal-has-ruled-that-she-was-unfairly-dismissed-but-refused-to-award-her-a-single-dollar-in-compensation/articleshow/137038639.cms",
-      "published": "2026-12-25T19:30+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137038800,imgsize-115550.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.43
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Wisconsin doctor restored farmland for endangered butterflies; land trust buys 230 acres",
-      "description": "After retiring, Wisconsin ophthalmologist John Shillinglaw devoted himself to restoring Mecan Prairie, former farmland in central Wisconsin. He planted wild lupine, the only food source for endangered Karner blue caterpillars, helping rebuild their habitat. By 2017, management had helped an…",
-      "link": "https://timesofindia.indiatimes.com/science/nature/a-wisconsin-eye-doctor-turned-old-farmland-into-habitat-for-endangered-butterflies-planting-the-wild-lupine-their-larvae-need-a-year-after-his-death-a-land-trust-reportedly-bought-230-acres-for-a-public-preserve/articleshow/137014127.cms",
-      "published": "2026-12-25T19:20+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137014390,imgsize-715982.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.2
+      "score": 134.31
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
-      "description": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement officials, who they claim have provided…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
-      "published": "2026-12-25T19:15+00:00",
-      "image": "https://i.guim.co.uk/img/media/f4c6abe204a85016df59a803d74bfc353e054666/707_476_3464_2771/master/3464.jpg?width=140&quality=85&auto=format&fit=max&s=f598de05952a10d18edf0630baf20d9d",
+      "title": "At least 14 die in retirement home fire in Brazil",
+      "description": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the…",
+      "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "published": "2026-12-26T05:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/3a8c312cd9eddf8bfc19b4533d56b2cc730753f8/43_0_1125_900/master/1125.jpg?width=140&quality=85&auto=format&fit=max&s=c2aef69d71e8a86607236bea3c900884",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.1
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Canadian woman denied refund after VIP New Year's Eve party gift bag disappoints",
-      "description": "A Vancouver woman sought a refund after buying eight VIP tickets, worth C$1,560, to a New Year’s Eve party. VIP perks included food, drinks, a DJ, planetarium access and a luxury gift bag, but the bag contained chocolate and four discount coupons. A tribunal rejected her claim, saying its contents…",
-      "link": "https://timesofindia.indiatimes.com/world/canada/a-canadian-woman-bought-eight-c195-vip-tickets-to-a-new-years-eve-party-promising-a-gift-bag-of-luxurious-surprises-she-got-a-chocolate-and-four-coupons-but-a-tribunal-has-refused-to-give-her-money-back/articleshow/137038825.cms",
-      "published": "2026-12-25T18:25+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137039120,imgsize-145822.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 113.92
+      "score": 117.42
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "New York governor extends moratorium on datacenters until end of 2027",
-      "description": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
-      "published": "2026-12-25T20:12+00:00",
-      "image": "https://i.guim.co.uk/img/media/d075f6ec4ac32fe63ebd63d523fe26de5dda1b7e/294_0_6307_5045/master/6307.jpg?width=140&quality=85&auto=format&fit=max&s=bbcc68dc6f0840435816649a07b9c88b",
+      "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+      "description": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing…",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+      "published": "2026-12-26T05:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=140&quality=85&auto=format&fit=max&s=98a9c3250b14b8759ffff9e072417f95",
       "tags": [],
       "also_covered_by": [],
-      "score": 88.43
+      "score": 116.79
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Bing Crosby's family collection sold at Sotheby's for $6.7 million, led by a $1.2 million hunting painting, while the coat his wife Kathryn wore on his 1966 Christmas TV show went…",
-      "description": "Bing and Kathryn Crosby’s collection realized $6.7 million at Sotheby’s New York auction. Nearly 200 lots of paintings, furniture, jewellery, collectibles and personal belongings went under the hammer. The sale topped its $6.3 million high estimate, with every lot sold. A hunting painting brought…",
-      "link": "https://timesofindia.indiatimes.com/world/us/bing-crosbys-family-collection-sold-at-sothebys-for-6-7-million-led-by-a-1-2-million-hunting-painting-while-the-coat-his-wife-kathryn-wore-on-his-1966-christmas-tv-show-went-for-nearly-double-its-estimate/articleshow/137010464.cms",
-      "published": "2026-12-25T17:22+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137011222,imgsize-78354.cms",
+      "title": "Bangladesh adopts three-pronged security approach ahead of Hasina’s planned return: Report",
+      "description": "Bangladesh has tightened security across the country and along its borders after ousted Prime Minister Sheikh Hasina's Awami League announced she would return from India on December 28. Police are monitoring districts, flights and routes into Dhaka, while officers are deployed throughout the…",
+      "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-adopts-three-pronged-security-approach-ahead-of-sheikh-hasinas-planned-return-report/articleshow/137053223.cms",
+      "published": "2026-12-26T04:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137053516,imgsize-2197692.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 84.45
+      "score": 116.12
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+      "description": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "published": "2026-12-26T04:12+00:00",
+      "image": "https://i.guim.co.uk/img/media/5b77542ee61951d14115073721c719e4a894d9b2/251_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=29232319983391840a3075055914cefa",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.67
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Le Monde (English)",
+      "title": "How Russia sent female prisoners to the front, where abuse awaited them",
+      "description": "The independent Russian outlet Verstka reveals that since 2024, the army tested a program to recruit women from penal colonies. Sent near the front lines, many face sexual violence, death threats and commanders who act with impunity.",
+      "link": "https://www.lemonde.fr/en/international/article/2026/12/26/how-russia-sent-female-prisoners-to-the-front-where-abuse-awaited-them_6813028_4.html",
+      "published": "2026-12-26T04:00+00:00",
+      "image": "https://img.lemde.fr/2026/12/23/99/0/1772/886/644/322/60/0/8b6c790_upload-1-tbsiqmmg9fql-detenues-russes.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.39
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Canadian man turns down $230,000 settlement over two road accidents, wins only $71,121 in court",
+      "description": "A Canadian man who sought nearly C$2 million after two road accidents received C$71,121 in damages. The British Columbia Supreme Court ruled that he should have accepted a C$230,000 settlement offer and ordered him to pay legal costs to the defendants and their insurer. His mother, who was cleared…",
+      "link": "https://timesofindia.indiatimes.com/world/canada/a-canadian-man-sought-nearly-c2-million-over-two-road-accidents-and-turned-down-a-c230000-settlement-offer-he-won-just-c71121-in-damages-and-a-judge-has-now-awarded-legal-costs-against-him/articleshow/137013847.cms",
+      "published": "2026-12-26T03:35+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137014696,imgsize-193520.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 114.8
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "California homebuyers sue city after sewer connection cost more than doubled to $53,343",
+      "description": "A California appeals court has allowed homebuyers’ lawsuit against Corona to proceed, rejecting the city’s anti-SLAPP motion. The buyers say they relied on a $24,845.68 city estimate when purchasing property and planning a sewer hookup, but later faced a $53,343.13 fair-share charge. The court…",
+      "link": "https://timesofindia.indiatimes.com/world/us/four-california-homebuyers-say-they-were-quoted-24845-68-for-a-sewer-connection-before-buying-a-house-then-discovered-the-cost-was-53343-13-appeal-judges-have-allowed-their-lawsuit-against-the-city-to-continue/articleshow/137018009.cms",
+      "published": "2026-12-26T04:35+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137018104,imgsize-132772.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 88.2
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "California homeowner spends $37,000 replacing roof after insurer's warning, loses coverage anyway",
+      "description": "A California homeowner spent $37,000 replacing his roof after an insurance representative allegedly assured him that it would address the insurer's wildfire concerns. The company renewed his policy once but refused further coverage in 2023. The appeals court has upheld the insurer's decision…",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-california-homeowner-says-replacing-his-roof-was-supposed-to-resolve-his-insurers-concerns-but-after-spending-37000-he-lost-coverage-in-2023-judges-say-the-alleged-assurance-did-not-promise-future-renewals/articleshow/137014832.cms",
+      "published": "2026-12-26T01:46+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137015452,imgsize-258034.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 84.27
     },
     {
       "category": "Business",
       "subregion": "India",
       "source": "The Hindu: Business",
-      "title": "Oil Industry seeks removal of windfall tax on fuel exports",
-      "description": "The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products",
-      "link": "https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece",
-      "published": "2026-12-25T17:24+00:00",
-      "image": "https://th-i.thgim.com/public/news/a42ttz/article71857371.ece/alternates/LANDSCAPE_1200/iStock-1392128392.jpg",
+      "title": "At 100, Kirloskar Brothers commits to innovations, sustainability",
+      "description": "KBL Chairman and Managing Director Sanjay Kirloskar attributed the milestone to generations of employees, customer trust and the company’s commitment to engineering",
+      "link": "https://www.thehindu.com/business/at-100-kirloskar-brothers-commits-to-innovations-sustainability/article71856951.ece",
+      "published": "2026-12-26T05:14+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/czperm/article71858416.ece/alternates/LANDSCAPE_1200/Kirloskar_Brothers_Limted_100th_year_celebratio_Pune.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 112.5
+      "score": 117.12
     },
     {
       "category": "Business",
       "subregion": "India",
       "source": "Times of India: Business",
-      "title": "Lok Sabha clears GST bills, officials to lose powers to arrest",
-      "description": "The Lok Sabha passed three GST bills to lower compliance costs and ease business burdens. They remove officers’ arrest powers, raise prosecution threshold to Rs 5 crore and waive notices below Rs 10,000. The Centre had already discouraged arrests, while asking states to consider similar directions…",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/lok-sabha-clears-gst-bills-officials-to-lose-powers-to-arrest/articleshow/137031558.cms",
-      "published": "2026-12-25T03:10+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137031577,imgsize-150620.cms",
+      "title": "India becomes world's third-largest renewable energy producer as capacity crosses 309 GW",
+      "description": "India added 51.69 GW of renewable capacity through November, bringing total installations to 309.70 GW. Additions were up 22% year-on-year and exceeded the same period in 2025. Non-fossil sources reached 318.48 GW, or 55.9% of national electricity capacity. Solar contributed 44.73 GW, wind reached…",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/india-becomes-worlds-third-largest-renewable-energy-producer-as-capacity-crosses-309-gw/articleshow/137053416.cms",
+      "published": "2026-12-26T04:23+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137053424,imgsize-497296.cms",
       "tags": [],
-      "also_covered_by": [
-        "The Hindu: Business"
-      ],
-      "score": 110.57
+      "also_covered_by": [],
+      "score": 115.92
     },
     {
       "category": "Business",
@@ -323,7 +319,7 @@
       "image": "https://i.guim.co.uk/img/media/33d8cdd1aa2b4213dedeb9ba598e348934beedb1/469_0_3291_2634/master/3291.jpg?width=140&quality=85&auto=format&fit=max&s=8cab556f940b4753dce8d400b8961a32",
       "tags": [],
       "also_covered_by": [],
-      "score": 106.35
+      "score": 94.4
     },
     {
       "category": "Business",
@@ -336,20 +332,20 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 90.63
+      "score": 78.67
     },
     {
       "category": "Technology",
       "subregion": "India",
       "source": "Times of India: Tech",
-      "title": "LinkedIn co-founder Reid Hoffman on Microsoft and OpenAI competing with each other: It can be uncomfortab - The Times of India",
-      "description": "LinkedIn co-founder Reid Hoffman on Microsoft and OpenAI competing with each other: It can be uncomfortab The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNenNEUlZHaUo3ZVBYNUZwXzVwcE5kRW1qeVg1MmZZVWZkMkhtNVY1VkZFYV9tM0c4eUhJOVNoUThFWkRBWHRJUlA1TW5XQVBTSjJKRDBBblo0dWxoSnN2YzR0NGhCOHhfbzlsb0tPdWFrMWNYZ2pPOG00d1VlT0poX1hXWWhFVllnM0tPSmhkWVJtdHhKSFd5V05OekkxS0Q1VWFzUnp2QUJBR1Utck5QaWdTLWdVUVFkODUxMi1UV0I1NDRVMXg3WnJwVzVyRE03bERIVXFaSU04VkFYV21zT2RqVWxYVEVWWHVkdVNJb19YNDdSYktWSkM4dUhtdHVmeGpaTndwYllEa0dSdGs0NUo5RXVzb0ZzLUhwOVV6SdIBpAJBVV95cUxPRDFGWGEzdGJaUk9xOFhkeXcxUHp0THNTOVFBQ2Z2eVYtdEtSaEVWM1RfZERtMEVEMHV2VjI5c0xqNUw0ampBd2VHWnRIdUNOQXYyQ3g2MVNJOVhndUttYVdaeU1XSW05ZXM4X1lqNG5Yd3pBRXRwZTVjNGhkLVBJRFN2Rzc2bjBydzNad1JTVlNHdzlVdU1Odm1kcjBTUkt5ZUo3U3d6NE1RcnQwa0JwYk1xZmk2a3l5LWdFLTl2cHpzZWptOTVCVVk0Nmp6Qkp6aFNuZ01mRzMxM3Z3RlRKNGNwdDdSbGxYZGVXYzZqVlBWdm1RNm85bTV6TWhqSlNqaDdaeEZOMlU1d0VhWUY5a3NqWEU1NXBDbVJjT1J4aDdiV3F3?oc=5",
-      "published": "2026-12-25T18:04+00:00",
+      "title": "Elon Musk on why Grok needs more time to catch up with ChatGPT and Claude; says: I created OpenAI as a si - The Times of India",
+      "description": "Elon Musk on why Grok needs more time to catch up with ChatGPT and Claude; says: I created OpenAI as a si The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQaEladlVyQzUxTmN6M0h3X1pQQkJ4UXdkRXIyaXRsUGZHd1d1bnF2UUQ5clFWQjExdEJlLUNGSTg0a3dGUHBwSVQ3aEltZUFORzBVZFpJaDRGcHo4S2hDOVNlTHRubFZ1WEI1d1ZuTUhTYnE2NW5mcE1pWjNtQjM3WjB6c3BIb2c2ejNWal94d2ZBemM4WlpfZE1TRUlnclAzaFRRNTVxXzZrbTUza2JaaW5aMTdHckEzODRmYWctaDdQRHJ1R1NjbF9BNWc5alVYdEIyZ2hCQWIxT1ptdHBNanZhU3MtZXlJQ0NIaGJueXV4dGhKOE9DajlSYXRHLUdFT1BFQlAwbDBBeHFtaUhSeXJLaGhDLW5hblRTcjhMQnBxSEZGby1iSEwySERtb21OQ2JzVnI1M2dQdVN3QXlxYkdCRS12ajlKdE5KLWlRdXpwWVdyRVpkUUJ2T010TkFUaHNCSW930gHrAkFVX3lxTE9KTF9iSGNGbWg1dEtkODdKS00zYUtiZmIyUlVMRFRpZlNGajV4bUhSaE5hajRqRUFoSzBWbm44dDdUVU5YRVdZeE5pYkJtbXZURTlNNkloRnIybV8xT2hsXzkyYVBJMXBUcVBnSFlBUTdXNHFVTjhDNFNNYTNQRE9KaDhscUhsZjJVQlMwZllKT3BiVDJ1ZVpfSHVxcDdQTEl1a1ZYUk9ySGlvb0UxZ3ppWk9DQ0ZBbWtCYkQ3RWlxOFA4TThtcERQbG51cEc1OEJiOGV4WWx2NkxzdXNYWERUT3BQbTFsX01QOU9vYXU0ZjVLWFEyNmlMU3dpczl6NU1CUDhPRE0yTk1PYk16em5yMTJ1RGJORFVoeXQ1WnlUNFZsZmVuYmlKdUJxaFI1N1JTUUZGbmJMZlNKMWg5RlVLTGdDUXpsTmtSRHRaRTY2T3F0aklMVlFGZ0Q0dGRMYm91SjVyY1pkNVRWQQ?oc=5",
+      "published": "2026-12-26T04:33+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 105.43
+      "score": 108.15
     },
     {
       "category": "Technology",
@@ -362,20 +358,20 @@
       "image": "https://th-i.thgim.com/public/incoming/xkwle/article71851773.ece/alternates/LANDSCAPE_1200/2026-09-18T042528Z_2141127689_RC2FLNANBG4N_RTRMADP_3_APPLE-CHINA.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 93.77
+      "score": 81.82
     },
     {
       "category": "Technology",
-      "subregion": "India",
-      "source": "The Indian Express: Tech",
-      "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
-      "description": "safe side job scam",
-      "link": "https://indianexpress.com/article/technology/inside-india-job-scam-racket-the-safe-side-11019699",
-      "published": "2026-12-25T06:30+00:00",
-      "image": "https://images.indianexpress.com/2026/12/Tech-featured-image3.jpg",
+      "subregion": "Global",
+      "source": "The Register",
+      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
+      "description": "God rest ye merry gentlemen. Until 3am",
+      "link": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
+      "published": "2026-12-25T08:31+00:00",
+      "image": "https://image.theregister.com/?imageId=5316966&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 87.25
+      "score": 78.1
     },
     {
       "category": "Technology",
@@ -388,7 +384,20 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 40.83
+      "score": 28.88
+    },
+    {
+      "category": "Science",
+      "subregion": "India",
+      "source": "Times of India: Science",
+      "title": "Rare Bronze Age waterhole uncovered with 150 waterlogged timber elements",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/science/archaeology/rare-bronze-age-waterhole-uncovered-near-gloucester-with-150-waterlogged-timber-elements-radiocarbon-dating-reveals-the-structure-dates-to-between-1500-and-1100-bc-with-evidence-of-ancient-woodworking-and-later-iron-age-activity/articleshow/137022359.cms",
+      "published": "2026-12-26T05:30+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137022410,imgsize-258648.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 107.48
     },
     {
       "category": "Science",
@@ -401,20 +410,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-uncovers-tiny-ho.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.6
-    },
-    {
-      "category": "Science",
-      "subregion": "India",
-      "source": "Times of India: Science",
-      "title": "Australia's Mornington Peninsula recorded white-footed dunnarts at just 1% of survey sites",
-      "description": "Parks Victoria reports white-footed dunnarts returning across Mornington Peninsula after conservation work. Their presence fell from ten per cent of sites to one per cent in 2019. Rangers and Balirt Biik teams removed 22 cats in 50 nights using cameras and traps. Surveys found dunnarts at most…",
-      "link": "https://timesofindia.indiatimes.com/science/wildlife/australias-mornington-peninsula-recorded-white-footed-dunnarts-at-just-1-of-survey-sites-in-2019-rangers-removed-22-feral-cats-and-many-foxes-and-the-tiny-native-mammals-are-now-found-at-most-surveyed-camera-sites/articleshow/137033956.cms",
-      "published": "2026-12-25T15:31+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137034016,imgsize-80354.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 109.86
+      "score": 104.65
     },
     {
       "category": "Science",
@@ -427,7 +423,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 101.91
+      "score": 89.96
     },
     {
       "category": "Science",
@@ -440,7 +436,20 @@
       "image": "https://th-i.thgim.com/public/sci-tech/science/ithc1q/article71852324.ece/alternates/LANDSCAPE_1200/julia-taubitz-akOQ2o4TDYE-unsplash.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 68.68
+      "score": 56.72
+    },
+    {
+      "category": "Music",
+      "subregion": "Trending",
+      "source": "Billboard",
+      "title": "Los Angeles Rams vs. Seattle Seahawks: Here’s Where to Watch NFL on Christmas Day Game Live Online Free",
+      "description": "Livestream the NFL holiday game on Friday, Dec. 25 — watch online free.",
+      "link": "https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972",
+      "published": "2026-12-25T23:15+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.73
     },
     {
       "category": "Music",
@@ -453,7 +462,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/four-seasons-1964-billboard-1800.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.43
+      "score": 105.48
     },
     {
       "category": "Music",
@@ -466,20 +475,7 @@
       "image": "https://www.nme.com/wp-content/uploads/2026/12/wham_george_andrew.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.37
-    },
-    {
-      "category": "Music",
-      "subregion": "Trending",
-      "source": "Billboard",
-      "title": "‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free",
-      "description": "Livestream Mickey Mouse, Minnie Mouse, Goofy, Donald Duck and other play basketball with San Antonio Spurs and New York Knicks on Friday, Dec. 25.",
-      "link": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423",
-      "published": "2026-12-25T15:00+00:00",
-      "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 117.13
+      "score": 105.42
     },
     {
       "category": "Music",
@@ -492,83 +488,80 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 102.53
+      "score": 90.58
     },
     {
       "category": "Music",
       "subregion": "Power Metal",
-      "source": "Power Metal News",
-      "title": "Stratovarius at Arsenal Fest 2027: Visions turns 30 - KarloBag.eu",
-      "description": "Stratovarius at Arsenal Fest 2027: Visions turns 30 KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWZtbWpMNk9IdG5iV1JhQzlLZnkxRWF4dVlDSTZ5bVhxeV9vTFZlWEp4QlhYWFppNEZwY0U1S3ZfUzBxYmhtLTdxbXg5M0QtRjdJd1NCSGo4a0RvaTRfdno0WV91Y053c1l4Sm5LR0lHQXd6d0liYU1iTFJTeUdkMmRtN2FPa05WNEVRSzJfQmthTl9xamhVNUlkcU5yMjA2bGR2V1RNSFhoeFhkZTlDSnE2LU5SbDg?oc=5",
-      "published": "2026-12-24T12:18+00:00",
+      "source": "Power Metal Bands",
+      "title": "Power Paladin say there's more to power metal than costumes - Yahoo",
+      "description": "Power Paladin say there's more to power metal than costumes Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDQwYnR6YkRzUWM4UkR2LUVyY25XOVNPZWt0UDVheFViSWxkNm4tdmUxSS1fWXpuZjdHSnJwSlNuM3hnUXRCWnRtdDQ0Z1RneHBzS1VZbUxMbWljWTE5Sm95N1I4QWVYR0hHTVAwaVFuRjFGclFhSTJjcEdiOVpfVHVvUWctRzJucHRUU2hoajgwOWpXNWk5bExpRFdvZS1DN2pZeW03Nk9kZzFL?oc=5",
+      "published": "2026-12-25T16:00+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 63.77
+      "score": 90.58
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "Times of India: Sports",
-      "title": "India vs South Africa 1st WT20I live streaming: When and where to watch the match?",
-      "description": "India Women open their three-match T20I series against South Africa Women in Benoni on Saturday. The first match begins at 9:30 PM IST, following a 9:00 PM toss. Indian fans can watch on Star Sports or stream on JioHotstar. India enter after a 3-0 ODI sweep, winning by 80, 130 and 154 runs…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/india-women-vs-south-africa-women-1st-t20i-live-streaming-when-and-where-to-watch-the-match-in-india/articleshow/137046444.cms",
-      "published": "2026-12-25T17:19+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137046515,imgsize-552041.cms",
+      "source": "Times of India: Cricket",
+      "title": "Akram breaks silence on Imran Khan's jail stint, says 'cases against him are wrong'",
+      "description": "Wasim Akram has voiced support for former Pakistan captain Imran Khan, saying he hopes Khan will eventually be released from prison. Speaking on the Bad Decisions podcast, Akram said he believes Khan has faced injustice and recalled his respected leadership during Pakistan’s 1992 World Cup win. He…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/wasim-akram-breaks-silence-on-imran-khans-jail-stint-says-cases-against-him-are-wrong/articleshow/137053322.cms",
+      "published": "2026-12-26T04:13+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137053329,imgsize-129142.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 112.4
+      "score": 115.69
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "The Indian Express: Cricket",
-      "title": "Pat Cummins hits back at Ricky Ponting’s criticism of Australia’s pay structure",
-      "description": "Pat cummins",
-      "link": "https://indianexpress.com/article/sports/cricket/pat-cummins-ricky-ponting-cricket-australia-pay-travis-head-injuries-11020783",
-      "published": "2026-12-25T10:49+00:00",
-      "image": "https://images.indianexpress.com/2026/11/Sandpapergate-Pat-cummins.jpg",
+      "source": "Times of India: Cricket",
+      "title": "Kyle Jamieson matches 45-year-old Richard Hadlee record in Boxing Day Test",
+      "description": "Kyle Jamieson equalled Richard Hadlee’s New Zealand record by taking his 100th Test wicket in his 25th match, against Australia in Melbourne. After New Zealand chose to bowl, he dismissed Jake Weatherald and Travis Head. Jamieson reached 50 wickets in just nine Tests, faster than any other New…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/kyle-jamieson-matches-45-year-old-richard-hadlee-record-in-boxing-day-test/articleshow/137053180.cms",
+      "published": "2026-12-26T04:05+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137053212,imgsize-76614.cms",
       "tags": [
-        "Cricket",
-        "Local / India"
+        "Cricket"
       ],
-      "also_covered_by": [
-        "Times of India: Sports"
-      ],
-      "score": 111.29
+      "also_covered_by": [],
+      "score": 115.52
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "One win down, Centurion challenge awaits: England face South Africa in Boxing Day Test",
-      "description": "England have also suffered another setback with Asa Tribe ruled out of the series.",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/one-win-down-centurion-challenge-awaits-england-face-south-africa-in-boxing-day-test/articleshow/137047439.cms",
-      "published": "2026-12-25T18:08+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137047544,imgsize-74590.cms",
+      "title": "Faustino Oro Controversy: How ‘Messi of Chess’ award snub sparked storm in Argentina",
+      "description": "Thirteen-year-old chess prodigy Faustino Oro was caught in a controversy after he was not given Argentina's 2026 Olimpia de Oro award despite reportedly topping the voting. Footballer Leandro Paredes received the trophy instead. Organisers later cited a tie and promised Oro his award. Expressing…",
+      "link": "https://timesofindia.indiatimes.com/sports/chess/faustino-oro-controversy-explained-how-messi-of-chess-award-snub-sparked-storm-in-argentina/articleshow/137052890.cms",
+      "published": "2026-12-26T04:16+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137053376,imgsize-68154.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 113.53
+      "score": 115.77
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Why is December 26 called Boxing Day? History, origin and scheduled for 2026",
-      "description": "Boxing Day takes its name from British traditions of gifting workers and sharing charity after Christmas. At Melbourne’s MCG, a Test was played in December 1968, and regular Boxing Day fixtures began in 1980-81. On December 26, 2026, Australia meets New Zealand in the third Test there, while South…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/why-is-december-26-called-boxing-day-history-origin-and-two-big-test-matches-scheduled-for-2026/articleshow/137043918.cms",
-      "published": "2026-12-25T16:00+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137044743,imgsize-245526.cms",
+      "title": "Indian sport's 2026 lesson: Sporting legends, but little power in federation politics",
+      "description": "In 2026, former athletes entering federation leadership struggled to gain influence. At the IOA, P T Usha lost an election, while several candidates withdrew amid reported external pressure. Setbacks in tennis and football highlighted the divide between representation and decision-making power. A…",
+      "link": "https://timesofindia.indiatimes.com/sports/more-sports/others/indian-sports-2026-lesson-sporting-legends-but-little-power-in-federation-politics/articleshow/137052244.cms",
+      "published": "2026-12-26T02:57+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137052343,imgsize-1070786.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 110.54
+      "score": 113.93
     },
     {
       "category": "Sports",
@@ -583,7 +576,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 102.05
+      "score": 90.1
     },
     {
       "category": "Sports",
@@ -598,7 +591,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 89.65
+      "score": 77.7
     }
   ]
 }
