@@ -1,35 +1,28 @@
 {
-  "updated_at": "2026-12-26T23:40:11+00:00",
+  "updated_at": "2026-12-27T05:44:02+00:00",
   "edition_date": "2026-12-27",
   "feed_stats": {
     "total": 46,
-    "ok": 42,
-    "failed": 4
+    "ok": 36,
+    "failed": 10
   },
   "feeds_with_errors": [
     "DW Sports (Sports): feed returned 0 matching stories",
     "Republic World: Business (Business): feed returned 0 matching stories",
     "Scroll.in (India): junk after document element: line 1020, column 0",
+    "The Indian Express (India): HTTP Error 403: Forbidden",
+    "The Indian Express: Business (Business): HTTP Error 403: Forbidden",
+    "The Indian Express: Cricket (Sports): HTTP Error 403: Forbidden",
+    "The Indian Express: Science (Science): HTTP Error 403: Forbidden",
+    "The Indian Express: Sports (Sports): HTTP Error 403: Forbidden",
+    "The Indian Express: Tech (Technology): HTTP Error 403: Forbidden",
     "The New Indian Express: Bengaluru (India): HTTP Error 404: Not Found"
   ],
   "items": [
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Karnataka united on all irrigation projects, including Mekedatu: Bommai",
-      "description": "Former Chief Minister Basavaraj Bommai has said that there is broad unity in Karnataka over the implementation of major irrigation projects, describing them as matters concerning the State’s rights",
-      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece",
-      "published": "2026-12-26T18:43+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/ncnvba/article71860215.ece/alternates/LANDSCAPE_1200/BJP-leader-BasaGURGM9M0D.3.jpg.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 133.08
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
+      "source": "The Hindu: National",
       "title": "Karnataka Anganwadi workers call off protest after govt agrees to consider honorarium hike in Budget",
       "description": "Union receives written assurance that their demands will be taken up in the upcoming Budget after meeting with Chief Minister’s Principal Adviser",
       "link": "https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece",
@@ -37,7 +30,7 @@
       "image": "https://th-i.thgim.com/public/incoming/c0hdx0/article71860108.ece/alternates/LANDSCAPE_1200/_JAI1811.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 131.07
+      "score": 122.58
     },
     {
       "category": "India",
@@ -50,232 +43,241 @@
       "image": "https://th-i.thgim.com/public/incoming/q3uh73/article71858645.ece/alternates/LANDSCAPE_1200/10258_25_12_2026_18_30_14_2_AJAY_DHARAM_SINGH_2.JPEG",
       "tags": [],
       "also_covered_by": [],
-      "score": 128.43
+      "score": 119.94
     },
     {
       "category": "India",
       "subregion": "Karnataka",
       "source": "The Hindu: Karnataka",
-      "title": "Woman jogging in Bengaluru sexually assaulted on road; incident caught on CCTV",
-      "description": "The incident reportedly took place at around 7.38 a.m. under the jurisdiction of the Ramamurthy Nagar police station",
-      "link": "https://www.thehindu.com/news/national/karnataka/woman-jogging-in-bengaluru-sexually-assaulted-on-road-incident-caught-on-cctv/article71859453.ece",
-      "published": "2026-12-26T14:18+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/3446pk/article71859551.ece/alternates/LANDSCAPE_1200/IMG_nkv-stock-minor-rape_1_1_TSCOREDJ.jpg",
+      "title": "Administration reached doorsteps of people to solve problems, says Minister Ajay Dharam Singh",
+      "description": "As part of the initiative, 26 tandas have been converted into revenue villages, with title deeds being distributed to over 4,000 residents. A few beneficiaries received the deeds symbolically during the event",
+      "link": "https://www.thehindu.com/news/national/karnataka/administration-reached-doorsteps-of-people-to-solve-problems-says-minister-ajay-dharam-singh/article71859413.ece",
+      "published": "2026-12-26T14:53+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/rab906/article71859727.ece/alternates/LANDSCAPE_1200/YDRKN_26_12_2026_19_8_44_5_IMG_20261226_WA0466.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 104.88
+      "score": 119.22
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Engineering student killed as speeding lorry rams bike on Bengaluru’s Hosur Road",
-      "description": "The incident occurred around 10.05 p.m. near Konappana Agrahara, when a Tamil Nadu-registered lorry travelling from Namakkal towards Tumakuru allegedly rammed Charan’s scooter.",
-      "link": "https://www.thehindu.com/news/national/karnataka/engineering-student-killed-as-speeding-lorry-rams-bike-on-bengalurus-hosur-road/article71859104.ece",
-      "published": "2026-12-26T13:26+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/76hvrd/article71859299.ece/alternates/LANDSCAPE_1200/iStock-1312795141.jpg",
+      "source": "The Hindu: Bengaluru",
+      "title": "Karnataka united on all irrigation projects, including Mekedatu: Bommai",
+      "description": "Former Chief Minister Basavaraj Bommai has said that there is broad unity in Karnataka over the implementation of major irrigation projects, describing them as matters concerning the State’s rights",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece",
+      "published": "2026-12-26T18:43+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/ncnvba/article71860215.ece/alternates/LANDSCAPE_1200/BJP-leader-BasaGURGM9M0D.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.67
+      "score": 124.59
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: Bengaluru",
+      "title": "Karnataka rejoiced RCB glory, but sports infra woes continued",
+      "description": "There are announcements in every State Budget about fresh investment and cash incentives for medallists. But these will amount to nothing without an increase in athlete participation and adequate support at the grassroots level",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-rejoiced-rcb-glory-but-sports-infra-woes-continued/article71859127.ece",
+      "published": "2026-12-26T14:05+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/4m8psa/article71859457.ece/alternates/LANDSCAPE_1200/PTI12_23_2026_000046A.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 118.1
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "Times of India: India",
+      "title": "Mohammed Shami likely to join RLD during Jayant Chaudhary's visit to his native village",
+      "description": "Cricketer Mohammed Shami is expected to join the Rashtriya Lok Dal when Union minister and party chief Jayant Chaudhary visits Amroha and addresses a gathering in the cricketer’s village on Sunday. If he joins RLD, Shami could be fielded from the Amroha Sadar assembly seat in next year's state…",
+      "link": "https://timesofindia.indiatimes.com/india/mohammed-shami-likely-to-join-rld-during-jayant-chaudharys-visit-to-his-native-village/articleshow/137075097.cms",
+      "published": "2026-12-27T05:18+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137075487,imgsize-109750.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.41
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "Times of India: India",
+      "title": "'Solution to our problems lies with NDA': Sanjay Nishad rules out split amid quota row",
+      "description": "Reservation demands shaped talks between Sanjay Nishad and BJP leaders, yet Nishad reaffirmed his party’s alliance with the NDA for the 2027 Uttar Pradesh Assembly polls. Officials, he said, had assured action on community grievances. Mallah, Kewat and Bind groups remain OBCs, while he seeks…",
+      "link": "https://timesofindia.indiatimes.com/india/solution-to-our-problems-lies-with-nda-sanjay-nishad-rules-out-split-amid-quota-row/articleshow/137075003.cms",
+      "published": "2026-12-27T04:54+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137075114,imgsize-183224.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 138.84
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "TVK’s new office-bearers list features deceased leader and an office-bearer from rival party",
-      "description": "The party names former DMK MLA C. Shanmugam, who had passed away, and AMMK functionary R. Sundarraj as joint organisers. It issues revised list after other parties point out the errors",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/tvks-new-office-bearers-list-features-deceased-leader-and-an-office-bearer-from-rival-party/article71859347.ece",
-      "published": "2026-12-26T19:06+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/yah932/article71859765.ece/alternates/LANDSCAPE_1200/11658_21_3_2026_18_55_45_3_3.JPG",
+      "title": "TVK removes AMMK functionary’s name from office-bearers’ list following criticism over erroneous inclusion",
+      "description": "The initial list had also included the name of former DMK MLA from Alandur late C. Shanmugam as joint organiser of the party’s campaign and propaganda wing",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/tvk-removes-ammk-functionarys-name-from-office-bearers-list-following-criticism-over-erroneous-inclusion/article71861234.ece",
+      "published": "2026-12-27T03:44+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/8udh3i/article71861239.ece/alternates/LANDSCAPE_1200/51e4e964212fa75e0f5f56a19abe3af8248c17bc.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 133.61
+      "score": 137.21
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Congress, PDP demand opening of Zojila Tunnel for stranded civilians in Ladakh, Kashmir",
-      "description": "The Congress urged the Union Ministry of Road Transport and Highways, NHIDCL and the UT Administration of Ladakh “to facilitate the immediate and safe passage of all stranded drivers through the Zojila Tunnel on priority”",
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/congress-pdp-demand-opening-of-zojila-tunnel-for-stranded-civilians-in-ladakh-kashmir/article71860126.ece",
-      "published": "2026-12-26T19:00+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/wjlwnn/article71860223.ece/alternates/LANDSCAPE_1200/58-Final%20Breakthrough%20Ceremony%20of%20the%20Zojila%20Tunnel-09-06-2026.JPG",
+      "title": "Kochi Mayor alleges political bias in cleanliness rankings; Opposition blames UDF council for city’s slide",
+      "description": "From the previous best ranking of 50 among the cleanest cities in India in 2024-25, Kochi slipped to 81st position in the latest ranking for 2025-26. It also dropped from the cleanest city in Keralam to fifth",
+      "link": "https://www.thehindu.com/news/national/kerala/kochi-mayor-alleges-political-bias-in-cleanliness-rankings-opposition-blames-udf-council-for-citys-slide/article71859182.ece",
+      "published": "2026-12-26T19:53+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/izslb2/article71860234.ece/alternates/LANDSCAPE_1200/Kochi-Mayor-eleG80GLS977.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 133.48
+      "score": 126.21
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Amritsar court allows jailed MP Amritpal to attend Parliament from December 28-30",
-      "description": "Although his detention under the National Security Act ended in April 2026, he remains in custody in connection with the Ajnala case and related allegations",
-      "link": "https://www.thehindu.com/news/national/amritsar-court-allows-jailed-mp-amritpal-to-attend-parliament-from-december-28-30/article71860192.ece",
-      "published": "2026-12-26T18:54+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/1gu1pt/article71860218.ece/alternates/LANDSCAPE_1200/PTI11_22_2026_000230B.jpg",
+      "title": "LDF, BJP give Kochi Corpn.’s UDF council zero marks for first year in office",
+      "description": "The LDF alleges that the UDF is passing off projects initiated by the previous council as its own achievements, while questioning its claims on waterlogging mitigation and waste management. The BJP, meanwhile, accuses the administration of failing to deliver on the Mayor’s 21-point action plan and…",
+      "link": "https://www.thehindu.com/news/national/kerala/ldf-bjp-give-kochi-corpns-udf-council-zero-marks-for-first-year-in-office/article71859041.ece",
+      "published": "2026-12-26T19:48+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/c3zcig/article71859653.ece/alternates/LANDSCAPE_1200/SREEJITH.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 133.33
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Veteran Congress leader V.S. Vijayaraghavan passes away",
-      "description": "Vijayaraghavan had played a key role in building the party in Palakkad district and represented Palakkad in the Lok Sabha three times, in 1980, 1984 and 1991",
-      "link": "https://www.thehindu.com/news/national/kerala/veteran-congress-leader-vs-vijayaraghavan-passes-away/article71860141.ece",
-      "published": "2026-12-26T18:25+00:00",
-      "image": "https://th-i.thgim.com/public/news/national/kerala/lpy10j/article71860140.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%2010.44.21%20PM.jpeg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 132.66
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
-      "description": "Calling for continuous monitoring of darshan, accommodation, drinking water, sanitation and other facilities, the Chief Minister stresses the need to provide prompt darshan for ordinary devotees",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
-      "published": "2026-12-26T18:10+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/m7hb2a/article71860182.ece/alternates/LANDSCAPE_1200/DSC_1753.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 132.31
+      "score": 126.09
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
-      "description": "Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands Get our breaking news email , free app or daily news podcast Five Australian retail websites of appliance giant Electrolux are back online and “operating normally” after the company…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-      "published": "2026-12-26T23:24+00:00",
-      "image": "https://i.guim.co.uk/img/media/332e39bb545e4db46aa7b03110b5b106d3468faa/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5a0e16d402e5f3e869fcd5980e01e4d7",
+      "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+      "description": "Estimated $13.4bn needed to repair or replace 500 Australian public pools reaching end of lifespan, Royal Life Saving Australia says Get our breaking news email , free app or daily news podcast Five public pools in a cluster of small towns in central Victoria have become the latest to face the…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
+      "published": "2026-12-27T05:12+00:00",
+      "image": "https://i.guim.co.uk/img/media/f151ad2e7cb4919bc346b6a212dadd58fc6b5f01/203_0_1658_1326/master/1658.jpg?width=140&quality=85&auto=format&fit=max&s=b0fc3a75710270557afc66784570ff31",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.62
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Al Jazeera",
-      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "description": "'Serious Escalation': Al Jazeera Urges Pakistan To Lift Restrictions After Islamabad Bureau Closure Republic World",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-      "published": "2026-12-26T15:46+00:00",
-      "image": "",
-      "tags": [],
-      "also_covered_by": [
-        "Republic World"
-      ],
-      "score": 116.94
+      "score": 117.26
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Le Monde (English)",
-      "title": "China's export-driven economy struggles to boost household consumption",
-      "description": "Rising youth unemployment in urban areas, fierce competition among factories that erodes profit margins and wages in industrial regions, and a property market still in crisis are all fueling anxiety among Chinese citizens.",
-      "link": "https://www.lemonde.fr/en/economy/article/2026/12/26/china-s-export-driven-economy-struggles-to-boost-household-consumption_6813655_19.html",
-      "published": "2026-12-26T22:30+00:00",
-      "image": "https://img.lemde.fr/2026/12/20/917/0/5500/2750/644/322/60/0/f0d5bb1_ftp-1-oooywzs7pu51-2026-12-20t114303z-465717271-rc2lbpatskm7-rtrmadp-3-christmas-season-china.JPG",
+      "title": "Israeli strikes kill 11 Palestinians in Gaza, including 12-year-old child",
+      "description": "Israeli strikes and gunfire killed at least 11 Palestinians across the Gaza Strip on Saturday, including a 12-year-old child, as attacks continue despite a ceasefire in place since October 2025. The Israeli military said it had struck several people it identified as militants and a Hamas official…",
+      "link": "https://www.lemonde.fr/en/international/article/2026/12/27/israeli-strikes-kill-11-palestinians-in-gaza-including-12-year-old-child_6813886_4.html",
+      "published": "2026-12-27T04:37+00:00",
+      "image": "https://img.lemde.fr/2026/12/26/653/0/7835/3917/644/322/60/0/259eb0d_ftp-1-4ftvvafkaxy0-da0e95f003834342afbb67fbe47416ea-0-b0038138162941ea87c281dbf780bf2c.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.37
+      "score": 116.44
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Norfolk metal detectorist finds gold coin with unusual imagery; experts debate its authenticity",
+      "description": "A metal detectorist’s discovery of a gold coin in Norfolk has sparked debate over whether it dates to Anglo-Saxon times. After a Norwich hearing on December 24, 2026, coroner Johanna Thompson declared the object treasure. Dr Adrian Marsden identified it as a genuine seventh-century thrymsa, but two…",
+      "link": "https://timesofindia.indiatimes.com/world/uk/a-gold-coin-found-by-a-metal-detectorist-on-a-farm-near-norwich-was-so-unusual-that-experts-thought-it-might-be-fake-but-a-coroner-has-now-ruled-it-a-genuine-1400-year-old-anglo-saxon-shilling-and-declared-it-treasure/articleshow/137059994.cms",
+      "published": "2026-12-27T04:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137060945,imgsize-805910.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.3
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-      "description": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital Israel has carried out an airstrike just south of Beirut, targeting what it said was the head of Hezbollah’s military wing, in its first airstrike near Lebanon’s capital since a…",
-      "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-      "published": "2026-12-26T21:51+00:00",
-      "image": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=aab97a4a7f1d5bf0b19a1dd927337993",
+      "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+      "description": "Hardware giant’s emails come as Electrolux reveals 18,000 online customers’ credit card details could have been stolen Get our breaking news email , free app or daily news podcast Bunnings has warned all its online shoppers they may have been affected by a hack earlier this month, as appliance…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "published": "2026-12-27T04:26+00:00",
+      "image": "https://i.guim.co.uk/img/media/3dde6dcea72f3c45119df8c189674e819d73d9c5/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=b0e6772ee8e73a4790fc949de9933dc8",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.46
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Al Jazeera",
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "description": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-      "published": "2026-12-26T14:30+00:00",
-      "image": "",
-      "tags": [],
-      "also_covered_by": [
-        "DW World"
-      ],
-      "score": 115.18
+      "score": 116.19
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Two Kobe Bryant cards with matching jersey patches reunite at auction, fetch $610,000",
-      "description": "Heritage Auctions’ December sale spotlighted high-profile basketball collectibles, including two reunited Kobe Bryant cards with matching Lakers jersey pieces that sold for a combined $610,000. A Michael Jordan autograph card featuring a 1992 All-Star jersey piece brought $5.551 million, an issue…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-collector-acquired-two-consecutively-numbered-kobe-bryant-cards-separately-then-sent-them-to-the-same-texas-auction-their-jersey-patches-are-believed-to-come-from-one-uniform-and-together-they-fetched-610000/articleshow/137048298.cms",
-      "published": "2026-12-26T21:29+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137048381,imgsize-840150.cms",
+      "title": "Hasina Extradition: Bangladesh seeks return through formal process; security tightened nationwide",
+      "description": "Bangladesh told India it would seek Sheikh Hasina’s return through formal extradition as officials reviewed security. After Rahman and Salahuddin met, agencies were directed to prevent Hasina and Awami League leaders from entering illegally. The party warned the order risked excessive force and…",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/bangladesh-tells-india-it-will-accept-sheikh-hasina-only-through-legal-extradition-report/articleshow/137074650.cms",
+      "published": "2026-12-27T04:20+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137074841,imgsize-98266.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.94
+      "score": 116.04
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
+      "description": "When Bishop Franco Mulakkal was acquitted in 2022 of the alleged rape of Sister Ranit, she was forced into business making clothes with fellow nuns while awaiting her appeal In the backroom of a crumbling convent, the gentle hum of sewing machines cuts through the heady afternoon heat of Kottayam…",
+      "link": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+      "published": "2026-12-27T04:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/ef23bb384b1ed8d757085944f98dc5897cdb096b/628_0_3614_2892/master/3614.jpg?width=140&quality=85&auto=format&fit=max&s=39c534282160dd1ef6d9b348137c9d1a",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.59
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Le Monde (English)",
+      "title": "Macron and journalists, a story of deep mistrust",
+      "description": "Macron's failed revolution (4/7). For ten years, the president has maintained an ambivalent relationship with journalists, either refusing to let them witness his political actions or selecting them to relay his communication strategies and political messages.",
+      "link": "https://www.lemonde.fr/en/politics/article/2026/12/27/macron-and-journalists-a-story-of-deep-mistrust_6813820_5.html",
+      "published": "2026-12-27T04:00+00:00",
+      "image": "https://img.lemde.fr/2026/12/23/1377/0/4000/2000/644/322/60/0/c7020b5_upload-1-m85ikeqlxryy-kzihnioglu-pol-macron-portrait-09022026-22.JPG",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.57
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Babe Ruth's cap kept for 42 years by baseball player sells for $261,943 at auction",
-      "description": "In 1934, semiprofessional player Samuel Schaadt received a Yankees uniform worn by Lou Gehrig and a cap belonging to Babe Ruth. He returned the uniform after the season but kept the cap while teaching chemistry in Pennsylvania. His family held onto it after his death, and his daughter sold it in…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-semi-pro-baseball-player-was-lent-babe-ruths-cap-and-lou-gehrigs-uniform-in-1934-he-returned-the-uniform-but-kept-the-cap-until-he-died-in-1976-and-it-has-now-sold-at-auction-for-261943/articleshow/137037575.cms",
-      "published": "2026-12-26T20:29+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137037757,imgsize-69847.cms",
+      "title": "Christmas Celebration: Nave rallied 55 businesses; 602 gifts reached children",
+      "description": "After leaving prison, Chris Nave returned to Illinois without a home, car or job and set out to rebuild. He organized a free Christmas celebration at Grant Park Community Center, bringing local businesses together to provide food, activities and gifts. Families enjoyed Irish music, bingo, a film…",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-man-left-an-ohio-prison-with-no-home-car-or-job-after-nearly-a-decade-behind-bars-just-over-a-year-later-he-rallied-55-businesses-to-provide-602-christmas-gifts-for-families-near-his-illinois-home/articleshow/137054698.cms",
+      "published": "2026-12-27T03:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137054732,imgsize-151120.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.54
+      "score": 114.9
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Australian builder loses claim to A$170,480 found in demolition waste, court rules",
-      "description": "After an excavator operator uncovered A$170,480 in a sports bag at Canberra’s ACT Recycling facility on 1 October 2024, builder Dominic Spencer Loader said he had left the cash in his former Curtin home before it was demolished. The company disputed his claim. Citing inconsistencies and missing…",
-      "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-recycling-workers-excavator-tore-open-a-bag-containing-a170480-in-cash-a-builder-said-he-had-forgotten-it-before-his-house-was-demolished-but-a-judge-ordered-the-money-paid-to-the-recycling-firm/articleshow/137056285.cms",
-      "published": "2026-12-26T19:29+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137056354,imgsize-1241397.cms",
+      "title": "Cuba president says 'open to US dialogue' but draws red line on sovereignty",
+      "description": "Cuban President Miguel Díaz-Canel said Havana would pursue dialogue while defending sovereignty, socialism and Revolution. US pressure and warnings from Donald Trump have intensified tensions, though Havana acknowledged talks this year. Díaz-Canel accused Washington of coercion; US lawmakers…",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/cuba-president-says-open-to-us-dialogue-but-draws-red-line-on-sovereignty/articleshow/137073863.cms",
+      "published": "2026-12-27T02:52+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137074041,imgsize-49116.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 112.14
+      "score": 86.0
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Widower's $299,710 debt cut to $4,000 after daughter finds loan data on late mother's computer",
-      "description": "A Texas appeals court has reduced a widower's repayment order from $299,710.63 to $4,000 after finding that his late wife's estate could not prove most of the alleged loans. Her daughter had relied on spreadsheets found on her mother's computer, a signed loan note and audio recordings.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-texas-widower-was-ordered-to-repay-299710-63-to-his-late-wifes-estate-after-her-daughter-found-a-spreadsheet-of-loans-on-her-computer-judges-have-now-upheld-only-4000-the-sum-on-a-note-he-signed/articleshow/137034979.cms",
-      "published": "2026-12-26T23:29+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137035087,imgsize-122630.cms",
+      "source": "Le Monde (English)",
+      "title": "Cuba vows resistance as Trump weighs possible military action against island",
+      "description": "Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, as tensions rise over President Donald Trump's warnings of possible military action and a reported buildup of American aircraft in Florida.",
+      "link": "https://www.lemonde.fr/en/international/article/2026/12/27/cuba-vows-resistance-as-trump-weighs-possible-military-action-against-island_6813787_4.html",
+      "published": "2026-12-27T02:43+00:00",
+      "image": "https://img.lemde.fr/2026/12/26/487/0/5500/2750/644/322/60/0/71c9ff8_ftp-1-7bzcijnpxena-2026-12-26t012953z-1898123678-rc2nepad5933-rtrmadp-3-christmas-season-cuba.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.74
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "California condor Milagra returns to wild after lead poisoning treatment",
-      "description": "Milagra, a California condor rescued as an egg during avian flu, was released in Arizona. She hatched in 2023 after her mother died and was raised at a breeding centre. Her release marked the first of a condor raised entirely in human care from hatching. After treatment for lead exposure, her blood…",
-      "link": "https://timesofindia.indiatimes.com/science/wildlife/meet-milagra-the-california-condor-rescued-as-an-egg-in-2023-after-her-mother-died-of-bird-flu-and-her-father-incubated-it-alone-now-three-years-old-she-has-returned-to-the-wild-after-treatment-for-lead-exposure/articleshow/137037213.cms",
-      "published": "2026-12-26T23:27+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137037263,imgsize-917539.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 89.69
+      "score": 85.79
     },
     {
       "category": "Business",
@@ -290,7 +292,20 @@
       "also_covered_by": [
         "Times of India: Business"
       ],
-      "score": 126.6
+      "score": 118.11
+    },
+    {
+      "category": "Business",
+      "subregion": "India",
+      "source": "Times of India: Business",
+      "title": "Petrol pump owner reports Rs 39.64L income, taxman raises it to Rs 60.73L; what ITAT said",
+      "description": "A man had a petrol pump in Bangalore and in July 2023 he filed his income tax return (ITR), reporting a total income of Rs 39.64 lakh from the sale of petrol and diesel. Among the expenses claimed in the return were Rs 5.08 lakh that he claimed were spent on providing food, tea, coffee and snacks…",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/a-petrol-pump-owner-who-declared-rs-39-64-lakh-income-saw-his-assessed-income-rise-to-rs-60-73-lakh-after-the-taxman-disallowed-rs-21-08-lakh-in-staff-food-and-labour-costs-itat-bangalore-grants-relief-after-considering-his-ledger-extracts-sample-vouchers-and-audited-books/articleshow/137042685.cms",
+      "published": "2026-12-27T05:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137043946,imgsize-630141.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.7
     },
     {
       "category": "Business",
@@ -303,46 +318,33 @@
       "image": "https://i.guim.co.uk/img/media/1c4d1d39f0a0a88b7d0c48be4665a02ed756c18e/334_0_4297_3437/master/4297.jpg?width=140&quality=85&auto=format&fit=max&s=60db0dfcb23afa6452e4a6a035377ad4",
       "tags": [],
       "also_covered_by": [],
-      "score": 107.27
+      "score": 98.78
     },
     {
       "category": "Business",
       "subregion": "India",
-      "source": "The Indian Express: Business",
-      "title": "India, Poland eye doubling trade by 2030: Polish Envoy Piotr Antoni Switalski",
-      "description": "Piotr Antoni",
-      "link": "https://indianexpress.com/article/business/india-poland-eye-doubling-trade-by-2030-polish-envoy-piotr-antoni-switalski-11022242",
-      "published": "2026-12-26T22:36+00:00",
-      "image": "https://images.indianexpress.com/2026/12/Piotr-Antoni.jpg",
+      "source": "The Hindu: Business",
+      "title": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
+      "description": "Ambuja Cements said it has received an order from the Assistant Commissioner, State Tax (Audit), Ropar, Punjab, raising a tax demand of ₹68.85 crore, along with a penalty of ₹6.88 crore and interest of ₹21.23 crore",
+      "link": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
+      "published": "2026-12-26T17:42+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/39ud7h/article71860124.ece/alternates/LANDSCAPE_1200/Ambuja-Cements-G37GOE276.4.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 106.51
-    },
-    {
-      "category": "Business",
-      "subregion": "India",
-      "source": "Times of India: Business",
-      "title": "Train-wrecking offences to be brought under NIA Act through proposed Railways Bill",
-      "description": "The Railways (Amendment) Bill, 2026, is set for introduction in Rajya Sabha and proposes safety measures. It would establish rules for operating and maintaining high-speed railways, while accommodating technologies such as maglev and hyperloop. Proposed penalties include Rs 3,000 for stone-pelting…",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/train-wrecking-offences-to-be-brought-under-nia-act-through-proposed-railways-bill/articleshow/137062802.cms",
-      "published": "2026-12-26T13:47+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137063970,imgsize-167998.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 104.17
+      "score": 101.16
     },
     {
       "category": "Technology",
       "subregion": "India",
       "source": "Times of India: Tech",
-      "title": "Windows 11 has been slowing down your SSD with 1980s technology, and Microsoft now has a fix - The Times of India",
-      "description": "Windows 11 has been slowing down your SSD with 1980s technology, and Microsoft now has a fix The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPTHE3bC1zTVUtR2F6ZWI2NWFsdHNfRUxnR2RES3h0bE1BbUNhaVZ0T19qT0lTWEZnYWs3X0N3dDVBT3FjYnlUWlZ4MlRFNWkzQ04teXI2akQxeGJpWHJiRDhpcDZxd3hDQmZOZnk5THlJU3J3dWFnX1BjS0xMY0MtbnV3ZV91U3l0T3lDd2ZMSUNGMFZUOTJjUXgzdV9pNGVtNHBGcEE0Z2ZDZ29ITkF0WFFWeHNsX01LMUFxVURpR1V6aFZ3NTBFNkZuMDRIUEZxTEF1VXROZTJBc3ZaWlRSTGdQQ3ZhbFRfODZqMnh5UmR2QTMzYjd3aTlSNng5ejZsZ3VMS0Jn0gGLAkFVX3lxTE1GQk1mNnoza3gxdERhN1VlMlk1Vm1OSmZXblVnSzlscFpRUklyNHlyOUJ1ejdFZWxhS1VlSjA5a0VFRXNvN2c4ZWxjR3V6RDhsVEhQWF9ham9WSFRMbFZPMzZXS3puQW0tdkk5MU9kbERIandfcWhOV2docDZxMmR5SjByNVd1OE1XLW1tYlp6X05JelNPbG5CUGtRLXJVbEoyVS1CeXRGQTJwb3MwcGtTZ3pFMXZ5OWdUc0RTR0VFa3FDbGtFSlpfYi03WjdRLTNWOGhqb3lwNHFYdjJ6WDZDcGxjMjJlSEVsTzZhcUpLWEFuSTg5dTNYMUdaTDlQQUFWVWZFQlBYSlZ2QQ?oc=5",
-      "published": "2026-12-26T17:31+00:00",
+      "title": "Green Card rules are changing for these applicants starting January 1, here's what will be different and - The Times of India",
+      "description": "Green Card rules are changing for these applicants starting January 1, here's what will be different and The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUy1pdXpsLW0wbG9UMDFJWVUzLWlJNmVVUlVIQ1VLeXpLanJ0aGlQWVhib2pHVElXUERoRi16NXc2dS1DTzgzTldVSFQ2YVhYR0Z3b1V0MnZodEZpclFFNWpVdnN3T3FoR09PUUVxTmdaWjQtYUhQRkRUUkkzaElqQmlwMVY1TmdZcTZsc2JyTkVPdW1LZUNaRndrT1dHeGdwUGlNVVlmZkxGQ1UzbzRXb1hZRTViTGJpM2tIS3UzYVJOVGcycEJfNjBOQzA4WHY0bWFpbTh2MVRRSXpFOWx3enB4QS0xYk1qYmV2VFpSMEUydmNHX3ZqcWs4RUJOQUpHYi14YTc2UnBtZlF5cmRDZjE3WXBVRVRr0gGeAkFVX3lxTE5VczVOUVNoUm9GVEZDX2xreVRfS3J4Yk96Z01zcmxkSHZaYzJabmRoRVpPbFNjNjdTUU1GR0lfMzE5VFk0MWI4bFo3RzlhQUVXU0NkUDNPajRJNDVTaUEtdlYyOGVxRmVKREg5UHJyQlVqTGNvLWRYZklDTDYycWlOOGFoanBWXzlodUU5ZWYwVG9zMUFQSGQ2U0dlbkctZGxNdWZwNlR3TTlwV2xXMXRiQ3NrNktvOUt2MlRrS0daZ2RyOEVKYkctaGhGaGFwamJlTEh2ZUpIR2NrZmwzbkxLTHM0YlJFM2FsaXJMaWZoTDNQdDIzOUNXbkw1YXhFT3NvdzNZTlRBS0hSenJvU0w4cXRUR1pvTGoxNzBUOEE?oc=5",
+      "published": "2026-12-27T04:46+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 101.39
+      "score": 108.65
     },
     {
       "category": "Technology",
@@ -355,20 +357,7 @@
       "image": "https://image.theregister.com/?imageId=5308699&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 96.81
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "The Indian Express: Tech",
-      "title": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
-      "description": "Meta Muse AI review",
-      "link": "https://indianexpress.com/article/technology/artificial-intelligence/i-let-metas-muse-ai-manage-parts-of-my-daily-life-11021484",
-      "published": "2026-12-26T05:46+00:00",
-      "image": "https://images.indianexpress.com/2026/12/Meta-Muse-AI-review.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 82.94
+      "score": 88.32
     },
     {
       "category": "Technology",
@@ -381,7 +370,33 @@
       "image": "https://th-i.thgim.com/public/incoming/xkwle/article71851773.ece/alternates/LANDSCAPE_1200/2026-09-18T042528Z_2141127689_RC2FLNANBG4N_RTRMADP_3_APPLE-CHINA.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 56.9
+      "score": 48.41
+    },
+    {
+      "category": "Technology",
+      "subregion": "Europe",
+      "source": "Euronews Next",
+      "title": "Year in review: What were the biggest tech and health tech stories of 2026? | Password",
+      "description": "From AI solving maths problems to vaccines for melanoma, 2026 saw a number of groundbreaking developments and changes in the world of tech and health tech. Password rounds up some of the biggest stories of the year and predicts what could be on the horizon for 2027.",
+      "link": "https://www.euronews.com/2026/12/25/year-in-review-what-were-the-biggest-tech-and-health-tech-stories-of-2026-password",
+      "published": "2026-12-25T08:00+00:00",
+      "image": "",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 45.99
+    },
+    {
+      "category": "Science",
+      "subregion": "India",
+      "source": "Times of India: Science",
+      "title": "Helveticosaurus Skull Reconstruction: 3D scans correct bone IDs; lips hid most teeth",
+      "description": "Using three-dimensional scans of rare fossils, UZH researchers digitally rebuilt the skull of Helveticosaurus zollingeri, a reptile that lived 242 million years ago in a lagoon near today’s Monte San Giorgio. Comparing related species helped them identify bones and revise earlier interpretations…",
+      "link": "https://timesofindia.indiatimes.com/science/archaeology/a-marine-reptile-that-swam-over-what-is-now-switzerland-and-italy-242-million-years-ago-has-a-new-face-after-scientists-rebuilt-its-skull-in-3d-and-found-that-fleshy-lips-probably-covered-its-jaws/articleshow/137054489.cms",
+      "published": "2026-12-27T01:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137054632,imgsize-165522.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 112.1
     },
     {
       "category": "Science",
@@ -394,7 +409,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/crowds-filled-copacaba.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.5
+      "score": 106.01
     },
     {
       "category": "Science",
@@ -407,33 +422,33 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 101.78
-    },
-    {
-      "category": "Science",
-      "subregion": "India",
-      "source": "Times of India: Science",
-      "title": "Wolf 2403 Returned: Colorado released wolf in Lake County; future conflicts judged case by case",
-      "description": "Colorado returned wolf 2403 from New Mexico to Lake County after linking him to livestock injury. Two-year-old, he had crossed state lines twice since leaving the Copper Creek pack in autumn 2025. A regional agreement requires returning Colorado wolves to protect Mexican wolves farther south…",
-      "link": "https://timesofindia.indiatimes.com/science/wildlife/a-2-year-old-colorado-wolf-keeps-escaping-to-new-mexico-and-after-he-was-blamed-for-killing-a-heifer-there-officers-darted-him-and-released-him-170-miles-away-the-second-time-he-has-been-caught-and-sent-back/articleshow/137020867.cms",
-      "published": "2026-12-26T11:38+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137021184,imgsize-148817.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 101.16
+      "score": 93.29
     },
     {
       "category": "Science",
       "subregion": "India",
       "source": "The Hindu: Science",
-      "title": "The sign language, heard at last in India",
-      "description": "Although the third edition of the ISL Dictionary has 10,000 words, including many medical and technical terms, there remain many words for which there are no definitive signs",
-      "link": "https://www.thehindu.com/sci-tech/science/the-sign-language-heard-at-last-in-india/article71852338.ece",
-      "published": "2026-12-24T10:06+00:00",
-      "image": "https://th-i.thgim.com/public/sci-tech/science/ithc1q/article71852324.ece/alternates/LANDSCAPE_1200/julia-taubitz-akOQ2o4TDYE-unsplash.jpg",
+      "title": "Now agentic AI can perform complex lab research, and maybe cheaper too",
+      "description": "On November 4, 2026, in the journal Nature, researchers from Shanghai Jiao Tong University presented their findings on an Agentic laboratory platform, “AutoDNA”. It is an artificial intelligence system with agents performing the function of humans who usually perform complex experiments",
+      "link": "https://www.thehindu.com/education/now-agentic-ai-can-perform-complex-lab-research-and-maybe-cheaper-too/article71692756.ece",
+      "published": "2026-12-26T07:56+00:00",
+      "image": "https://th-i.thgim.com/public/education/45ocrm/article71692854.ece/alternates/LANDSCAPE_1200/Screenshot%202026-11-12%20133639.png",
       "tags": [],
       "also_covered_by": [],
-      "score": 31.81
+      "score": 87.5
+    },
+    {
+      "category": "Music",
+      "subregion": "Trending",
+      "source": "Billboard",
+      "title": "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
+      "description": "An unreleased ballad plays in her Christmas message to fans.",
+      "link": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568",
+      "published": "2026-12-27T00:18+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/lana-del-rey-oct-2026-billboard-1800.jpg?w=237&h=147&crop=1",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 118.4
     },
     {
       "category": "Music",
@@ -446,7 +461,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/2298597919-e1798042564468.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 123.42
+      "score": 114.93
     },
     {
       "category": "Music",
@@ -459,20 +474,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/Get-Fubo-free-trial.jpg?w=447&h=447&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 119.43
-    },
-    {
-      "category": "Music",
-      "subregion": "Trending",
-      "source": "Billboard",
-      "title": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
-      "description": "\"#1!! My favorite Christmas song of mine is…,\" she captioned a video of herself lip-syncing the 1994 classic.",
-      "link": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544",
-      "published": "2026-12-26T18:55+00:00",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/10/P106DV7E-e1792443186142.jpg?w=237&h=147&crop=1",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 119.35
+      "score": 110.94
     },
     {
       "category": "Music",
@@ -487,7 +489,7 @@
         "New Release / Video"
       ],
       "also_covered_by": [],
-      "score": 118.03
+      "score": 109.54
     },
     {
       "category": "Music",
@@ -502,101 +504,97 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 103.88
+      "score": 95.39
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
       "source": "Times of India: Cricket",
-      "title": "'Gone back to older philosophy': Aakash Chopra explains why CSK signed Nitish Rana",
-      "description": "After investing heavily in players last season, CSK has turned toward experience while shaping its squad. Aakash Chopra believes Rana’s Rs 50 lakh signing adds a left-handed top-order option. Though Rana has struggled in domestic cricket, he brings IPL experience and averaged 25 for Delhi Capitals…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/gone-back-to-older-philosophy-aakash-chopra-explains-why-csk-signed-nitish-rana/articleshow/137060287.cms",
-      "published": "2026-12-26T11:18+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137060429,imgsize-33082.cms",
+      "title": "‘No Indo-Pak cricket, no money’: Akram's blunt take on biggest rivalry in cricket",
+      "description": "Wasim Akram says India-Pakistan matches continue to draw audiences and generate major revenue for cricket’s governing bodies. The sides have not played bilateral cricket since 2012-13, with political tensions limiting encounters to tournaments. They could meet three times at the 2027 World Cup…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/no-indo-pak-cricket-no-money-wasim-akrams-blunt-take-on-biggest-rivalry-in-world-cricket/articleshow/137075737.cms",
+      "published": "2026-12-27T05:38+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137075756,imgsize-71187.cms",
       "tags": [
         "Cricket"
       ],
-      "also_covered_by": [
-        "The Indian Express: Cricket"
-      ],
-      "score": 118.7
+      "also_covered_by": [],
+      "score": 117.87
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "Times of India: Cricket",
-      "title": "'Kohli should be given the opportunity to reach 100 tons even beyond the WC'",
-      "description": "Former India cricketer Sadagoppan Ramesh believes Virat Kohli should continue playing beyond the 2027 ODI World Cup to reach 100 international centuries. Kohli currently has 88 centuries. Ramesh said India should support him as long as he remains in good form, just as England backs Joe Root in his…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/virat-kohli-should-be-given-the-opportunity-to-reach-100-tons-even-beyond-the-world-cup-former-india-cricketer-makes-honest-admission/articleshow/137056501.cms",
-      "published": "2026-12-26T07:54+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137056819,imgsize-120027.cms",
+      "source": "Times of India: Sports",
+      "title": "Shafali Verma becomes first woman ever to reach 1,000-run T20I milestone",
+      "description": "Shafali Verma became the first batter in women's cricket to score 1,000 T20I runs in a calendar year after her unbeaten 61 helped India beat South Africa by five wickets in the opening T20I. Despite the historic milestone, Verma said winning the World Cup remained her happiest achievement. India…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/shafali-verma-scripts-history-becomes-first-woman-ever-to-reach-1000-run-t20-milestone/articleshow/137074832.cms",
+      "published": "2026-12-27T05:10+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137075309,imgsize-83946.cms",
       "tags": [
         "Cricket"
       ],
-      "also_covered_by": [
-        "The Indian Express: Cricket"
-      ],
-      "score": 113.93
+      "also_covered_by": [],
+      "score": 117.22
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Sourav Kothari scripts history, becomes only 2nd Indian to complete billiards Grand Slam",
-      "description": "Sourav Kothari completed billiards’ Grand Slam, winning national, Asian and world titles in the same year. In Bangkok, he beat Min Sithu Tun 4-2 in the Asian final, earning his second continental crown. He won the national title after his father’s death and retained the IBSF World crown in April…",
-      "link": "https://timesofindia.indiatimes.com/sports/more-sports/snooker/billiards/sourav-kothari-scripts-history-becomes-only-second-indian-after-pankaj-advani-to-complete-billiards-grand-slam/articleshow/137067650.cms",
-      "published": "2026-12-26T17:13+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137067743,imgsize-488572.cms",
+      "title": "‘You'll harm the team’: Kapil Dev's blunt warning amid Gautam Gambhir controversy",
+      "description": "Kapil Dev has called to move on from Gautam Gambhir’s remarks about NRI commentators, warning that prolonged debate could affect India’s team. He urged journalists to direct attention toward the team’s performances. Gambhir spoke after India and New Zealand drew their two-Test series, and his…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/youre-going-to-harm-the-team-kapil-devs-blunt-warning-amid-gautam-gambhir-controversy/articleshow/137075132.cms",
+      "published": "2026-12-27T04:51+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137075144,imgsize-1745948.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 108.99
+      "score": 116.77
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "A Christmas gift! Leeds' comical own goal hands Aston Villa a win in EPL – Watch",
-      "description": "Aston Villa moved up to fifth in the Premier League after beating Leeds United 2-0, extending their unbeaten league streak to 13 matches. Nicolas Jackson opened the scoring, before Ilia Gruev’s first-half back-pass rolled into his own net after goalkeeper James Trafford had left his position. Villa…",
-      "link": "https://timesofindia.indiatimes.com/sports/football/top-stories/a-christmas-gift-leeds-uniteds-comical-own-goal-hands-aston-villa-a-win-in-premier-league-watch/articleshow/137066112.cms",
-      "published": "2026-12-26T15:50+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137066275,imgsize-857943.cms",
+      "title": "Watch: Phillips takes one-handed stunner to dismiss Smith in Boxing Day Test",
+      "description": "New Zealand’s Glenn Phillips produced a moment of brilliance in the field, taking a spectacular diving catch to dismiss Steve Smith and spark an Australian collapse on Day 2 of the Boxing Day Test in Melbourne.",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/watch-glenn-phillips-takes-one-handed-stunner-to-dismiss-steve-smith-as-australia-stumble-in-boxing-day-test/articleshow/137073791.cms",
+      "published": "2026-12-27T02:42+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137073963,imgsize-62549.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 107.05
+      "score": 113.77
     },
     {
       "category": "Sports",
       "subregion": "World",
       "source": "Al Jazeera Sports",
-      "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner - Al Jazeera",
-      "description": "PSL’s overseas spending spree driven by market reality, says Sultans owner Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdlNxY3BCQkFfQ2oyZnZPTWwwd1IxZlk0aC1aVTZOVWU3ZnZYYzZIblkzTGFuelI1MnB5WFA4aG1yQ1NTUFpKR01FY1dkbndTTjhnem5fdVRocWZTLUJiU2tIRUtuRXZUMlpsZmdvajFaNkhxRXZIWDVzdzViU1NybWtoRDJzX1lxbkhVTWJlTVV1V0lsc1U1MEhqNHpVQWlic2NzU3ctNmVjMVBVa216dFg0OVozeVNvTllQWldWUDbSAcYBQVVfeXFMT25icHBDdnFOSk43dV9ycEd3UHgwTjg1Q1ZuRXBiR0VudlZZZTg1dXl5M3dkZEx1eHBMOFo5MGFreG5nbFlYU2tzaGVfSG11MEtHaE5MRTZ0WFdFc2c2N0JNdkhLQVl4cmJWbFFrLU1BMlhlNGlhbGNsY3FjNVhhNTVxZXM3U2JtUkZRdEVPY3VEcTdKWWhFazl1NF9hTlZSX3N6WkkxVm1GMEY1U005LXpXdHFsLVBhbGhzWEwwdW5kMThZV05B?oc=5",
-      "published": "2026-12-26T13:33+00:00",
+      "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again - Al Jazeera",
+      "description": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVWRLUi1WRzdsdTVwWDlFWTdsOXpQWGFSRXYxemJ3eXBycXNJUDZFRDZaU01VdjlzdHlWclZaRTZENHM2Z19jX3FqVEtjWHpTXzZ1UmpscXFTMzROU09zS1VncHBMV0h3b19Ta2tId3VGYkxTY0dVLVFXU2haZWs0WFZrQnpLMGZwRl80N1IyaFVOcm96TkFPeEJFY0h0WElYa29NTnNVc3ZqM1oyLXpocmJuYlE4NVlaSUHSAb8BQVVfeXFMUEhZTmcxMU9EQktET3dvdjhzdmV1QWI0Tmt5ZjY0Y0FUbXNhalFZcWNid2FpeEFXcDRWNmVoaTg4SjBUYlpTMkVqd3o3RjVlWEVhOWt3OG1pS1lhVWxHa3FGTnBrd0RabFVKSmFpdWhYS2R0MkN6N2lDX2UwU0JkR20wWjBsOWVDR2h6OFlnVC1DTlBRQlBFRXp0cC1yZHNKSDFlUjgxOW1STDR4eHNBMUdEVXdlM1NPaktxc3lYTTg?oc=5",
+      "published": "2026-12-26T23:38+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 95.84
+      "score": 101.47
     },
     {
       "category": "Sports",
       "subregion": "World",
       "source": "Al Jazeera Sports",
-      "title": "Manchester United vs Nottingham Forest: Premier League – teams, prediction - Al Jazeera",
-      "description": "Manchester United vs Nottingham Forest: Premier League – teams, prediction Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObF95M0NILUN5eXExelo5SlZuUTFFTE8wYm9rekpsNG1FVnNwSXJxOVQycFBhdlVVUDNWUHZCTzBPbTVQZjFlaGlqTkZzZzhYZG1zUW0wU0M2Nk9TbHIxcngteVlUU2VONXhsMW1DVTRPLWZHdVlqdFlqc2xjVFcza1ZOMGRYUDJrZ2d0RlJ1OXZnZjFabkxnUlpJU2o1empfVFpPTmtPdFllekFOWHd1MzlIY3rSAboBQVVfeXFMUEhHM2ZnbkIyOEpSazh4WjN0Tm1xTGFaczMwdVZxLUNHWmFPNUNyVjczeVVEWFBMNHdFdXpZUTdRV010RkZpRVRvVnYwOFVrQ1lLY3BzRmFxYUtqT0hWeUFjLUJmMXEtcHg5SkRwQ3M4Q3c1WUVqZjFTNXUyVDRFNFJpazhLN2lnRW5Hc3VnSHM5ekoyLWEyek5UNkZjbW5kZHhLYVJuU0xWdzRuZVlwWG1xcDlLUHI2R1JB?oc=5",
-      "published": "2026-12-26T06:46+00:00",
+      "title": "Who are Manchester United’s top five January transfer window targets? - Al Jazeera",
+      "description": "Who are Manchester United’s top five January transfer window targets? Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmVfdG1MMVRVU1FXNTBJbFJlaVFNZ2xLU1F6bXVWblllemxjN1gwUHBfS3lHRERWdmdxZ2pRUVN5MUFnQ0VmZVJ1QnNFZl9tcTN0amZURVRXMldlNVZTa25UVi0xSG1jZFdNLWhUOWhyUkpTTDIwY05GMEFCTjJMM0t3V2g4Q0REa0FwaFFDR21fcWZZQ1hQNVZ5STlIWVpVZy1id2wzSHBvNHdFR19XStIBtgFBVV95cUxNZGxYMDdaMWthUFV2R1RwTjVGVFA1b1B2XzIwNmdZcGhEVlpjdHZ6Q2VEN2RRRDZrQUwzSkpEQ1lMVWtzQWdZblNDWnRveGEyRUFlMkNueUcyUEt2VnNfMjc5Y2IzVVdybmUyR1NKRUJNQnB5cW9QUXBNZHFjcFFVZlFDeXBwenJRaDNSWXlnTExseEFHeEo4b2ZoLUNMUWt6VDBsYnJoMEFtdUpnTTZ6UU5ZQ0JGZw?oc=5",
+      "published": "2026-12-26T22:28+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 86.36
+      "score": 99.83
     }
   ]
 }
