@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:44:02+00:00",
+  "updated_at": "2026-12-27T06:18:31+00:00",
   "edition_date": "2026-12-27",
   "feed_stats": {
     "total": 46,
@@ -22,7 +22,7 @@
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: National",
+      "source": "The Hindu: Karnataka",
       "title": "Karnataka Anganwadi workers call off protest after govt agrees to consider honorarium hike in Budget",
       "description": "Union receives written assurance that their demands will be taken up in the upcoming Budget after meeting with Chief Minister’s Principal Adviser",
       "link": "https://www.thehindu.com/news/national/karnataka/karnataka-anganwadi-workers-call-off-protest-after-govt-agrees-to-consider-honorarium-hike-in-budget/article71860098.ece",
@@ -30,7 +30,7 @@
       "image": "https://th-i.thgim.com/public/incoming/c0hdx0/article71860108.ece/alternates/LANDSCAPE_1200/_JAI1811.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 122.58
+      "score": 121.78
     },
     {
       "category": "India",
@@ -43,7 +43,7 @@
       "image": "https://th-i.thgim.com/public/incoming/q3uh73/article71858645.ece/alternates/LANDSCAPE_1200/10258_25_12_2026_18_30_14_2_AJAY_DHARAM_SINGH_2.JPEG",
       "tags": [],
       "also_covered_by": [],
-      "score": 119.94
+      "score": 119.13
     },
     {
       "category": "India",
@@ -56,7 +56,7 @@
       "image": "https://th-i.thgim.com/public/incoming/rab906/article71859727.ece/alternates/LANDSCAPE_1200/YDRKN_26_12_2026_19_8_44_5_IMG_20261226_WA0466.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 119.22
+      "score": 118.42
     },
     {
       "category": "India",
@@ -69,7 +69,7 @@
       "image": "https://th-i.thgim.com/public/incoming/ncnvba/article71860215.ece/alternates/LANDSCAPE_1200/BJP-leader-BasaGURGM9M0D.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 124.59
+      "score": 123.79
     },
     {
       "category": "India",
@@ -82,7 +82,46 @@
       "image": "https://th-i.thgim.com/public/incoming/4m8psa/article71859457.ece/alternates/LANDSCAPE_1200/PTI12_23_2026_000046A.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 118.1
+      "score": 117.29
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "NRC should not be rushed, says BJP ally in Manipur",
+      "description": "Manipur Deputy CM and NPF leader Losii Dikho calls for consensus on cut-off year, in the wake of BJP leader Sambit Patra’s announcement that NRC will be compiled and infiltrators deported",
+      "link": "https://www.thehindu.com/news/national/nrc-should-not-be-rushed-says-bjp-ally-in-manipur/article71857110.ece",
+      "published": "2026-12-27T06:10+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/4cu2u8/article71857247.ece/alternates/LANDSCAPE_1200/20260408270L.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.82
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "‘One voter, multiple elections’: Congress slams ‘BJP-ECI collusion’, says Bihar voters listed in U.P. as well",
+      "description": "The Opposition party reiterated its ‘vote chori’ allegation and demanded an impartial investigation into the matter",
+      "link": "https://www.thehindu.com/news/national/one-voter-multiple-elections-congress-slams-bjp-ec-collusion-says-bihar-voters-listed-in-up-as-well/article71861371.ece",
+      "published": "2026-12-27T06:09+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/7tw2ou/article71861405.ece/alternates/LANDSCAPE_1200/TH16-Sobhana-InGNMGUKVTC.4.jpg.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.79
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "S.C. Chandrahasan, son of Thanthai Chelva and founder of OfERR, dies at 84",
+      "description": "S.C. Chandrahasan, a lawyer, began his career in the Supreme Court of Sri Lanka but moved to India after three attempts were made on his life",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/sc-chandrahasan-son-of-thanthai-chelva-and-founder-of-oferr-dies-at-84/article71861395.ece",
+      "published": "2026-12-27T06:00+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/6mn3p7/article71861391.ece/alternates/LANDSCAPE_1200/CHANDRAHASAN_AND_OFERR_01.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.57
     },
     {
       "category": "India",
@@ -95,7 +134,7 @@
       "image": "https://static.toiimg.com/photo/msid-137075487,imgsize-109750.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.41
+      "score": 138.61
     },
     {
       "category": "India",
@@ -108,46 +147,20 @@
       "image": "https://static.toiimg.com/photo/msid-137075114,imgsize-183224.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.84
+      "score": 138.04
     },
     {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "TVK removes AMMK functionary’s name from office-bearers’ list following criticism over erroneous inclusion",
-      "description": "The initial list had also included the name of former DMK MLA from Alandur late C. Shanmugam as joint organiser of the party’s campaign and propaganda wing",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/tvk-removes-ammk-functionarys-name-from-office-bearers-list-following-criticism-over-erroneous-inclusion/article71861234.ece",
-      "published": "2026-12-27T03:44+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/8udh3i/article71861239.ece/alternates/LANDSCAPE_1200/51e4e964212fa75e0f5f56a19abe3af8248c17bc.jpg",
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "description": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new…",
+      "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "published": "2026-12-27T05:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=aab97a4a7f1d5bf0b19a1dd927337993",
       "tags": [],
       "also_covered_by": [],
-      "score": 137.21
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Kochi Mayor alleges political bias in cleanliness rankings; Opposition blames UDF council for city’s slide",
-      "description": "From the previous best ranking of 50 among the cleanest cities in India in 2024-25, Kochi slipped to 81st position in the latest ranking for 2025-26. It also dropped from the cleanest city in Keralam to fifth",
-      "link": "https://www.thehindu.com/news/national/kerala/kochi-mayor-alleges-political-bias-in-cleanliness-rankings-opposition-blames-udf-council-for-citys-slide/article71859182.ece",
-      "published": "2026-12-26T19:53+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/izslb2/article71860234.ece/alternates/LANDSCAPE_1200/Kochi-Mayor-eleG80GLS977.3.jpg.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 126.21
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "LDF, BJP give Kochi Corpn.’s UDF council zero marks for first year in office",
-      "description": "The LDF alleges that the UDF is passing off projects initiated by the previous council as its own achievements, while questioning its claims on waterlogging mitigation and waste management. The BJP, meanwhile, accuses the administration of failing to deliver on the Mayor’s 21-point action plan and…",
-      "link": "https://www.thehindu.com/news/national/kerala/ldf-bjp-give-kochi-corpns-udf-council-zero-marks-for-first-year-in-office/article71859041.ece",
-      "published": "2026-12-26T19:48+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/c3zcig/article71859653.ece/alternates/LANDSCAPE_1200/SREEJITH.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 126.09
+      "score": 117.1
     },
     {
       "category": "World",
@@ -160,7 +173,7 @@
       "image": "https://i.guim.co.uk/img/media/f151ad2e7cb4919bc346b6a212dadd58fc6b5f01/203_0_1658_1326/master/1658.jpg?width=140&quality=85&auto=format&fit=max&s=b0fc3a75710270557afc66784570ff31",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.26
+      "score": 116.46
     },
     {
       "category": "World",
@@ -173,7 +186,7 @@
       "image": "https://img.lemde.fr/2026/12/26/653/0/7835/3917/644/322/60/0/259eb0d_ftp-1-4ftvvafkaxy0-da0e95f003834342afbb67fbe47416ea-0-b0038138162941ea87c281dbf780bf2c.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.44
+      "score": 115.63
     },
     {
       "category": "World",
@@ -186,7 +199,7 @@
       "image": "https://static.toiimg.com/photo/msid-137060945,imgsize-805910.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.3
+      "score": 115.49
     },
     {
       "category": "World",
@@ -199,7 +212,7 @@
       "image": "https://i.guim.co.uk/img/media/3dde6dcea72f3c45119df8c189674e819d73d9c5/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=b0e6772ee8e73a4790fc949de9933dc8",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.19
+      "score": 115.39
     },
     {
       "category": "World",
@@ -212,7 +225,7 @@
       "image": "https://static.toiimg.com/photo/msid-137074841,imgsize-98266.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.04
+      "score": 115.23
     },
     {
       "category": "World",
@@ -225,7 +238,7 @@
       "image": "https://i.guim.co.uk/img/media/ef23bb384b1ed8d757085944f98dc5897cdb096b/628_0_3614_2892/master/3614.jpg?width=140&quality=85&auto=format&fit=max&s=39c534282160dd1ef6d9b348137c9d1a",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.59
+      "score": 114.78
     },
     {
       "category": "World",
@@ -238,20 +251,20 @@
       "image": "https://img.lemde.fr/2026/12/23/1377/0/4000/2000/644/322/60/0/c7020b5_upload-1-m85ikeqlxryy-kzihnioglu-pol-macron-portrait-09022026-22.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.57
+      "score": 114.77
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Christmas Celebration: Nave rallied 55 businesses; 602 gifts reached children",
-      "description": "After leaving prison, Chris Nave returned to Illinois without a home, car or job and set out to rebuild. He organized a free Christmas celebration at Grant Park Community Center, bringing local businesses together to provide food, activities and gifts. Families enjoyed Irish music, bingo, a film…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-man-left-an-ohio-prison-with-no-home-car-or-job-after-nearly-a-decade-behind-bars-just-over-a-year-later-he-rallied-55-businesses-to-provide-602-christmas-gifts-for-families-near-his-illinois-home/articleshow/137054698.cms",
-      "published": "2026-12-27T03:31+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137054732,imgsize-151120.cms",
+      "source": "The Guardian",
+      "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+      "description": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and…",
+      "link": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
+      "published": "2026-12-27T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/c1e0104960e21e19fced291a0d4778a99dce2267/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=1da637f901f3fc57b4343baa3011d986",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.9
+      "score": 89.58
     },
     {
       "category": "World",
@@ -264,20 +277,7 @@
       "image": "https://static.toiimg.com/photo/msid-137074041,imgsize-49116.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 86.0
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Le Monde (English)",
-      "title": "Cuba vows resistance as Trump weighs possible military action against island",
-      "description": "Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, as tensions rise over President Donald Trump's warnings of possible military action and a reported buildup of American aircraft in Florida.",
-      "link": "https://www.lemonde.fr/en/international/article/2026/12/27/cuba-vows-resistance-as-trump-weighs-possible-military-action-against-island_6813787_4.html",
-      "published": "2026-12-27T02:43+00:00",
-      "image": "https://img.lemde.fr/2026/12/26/487/0/5500/2750/644/322/60/0/71c9ff8_ftp-1-7bzcijnpxena-2026-12-26t012953z-1898123678-rc2nepad5933-rtrmadp-3-christmas-season-cuba.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 85.79
+      "score": 85.2
     },
     {
       "category": "Business",
@@ -292,7 +292,7 @@
       "also_covered_by": [
         "Times of India: Business"
       ],
-      "score": 118.11
+      "score": 117.31
     },
     {
       "category": "Business",
@@ -305,7 +305,7 @@
       "image": "https://static.toiimg.com/photo/msid-137043946,imgsize-630141.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.7
+      "score": 116.89
     },
     {
       "category": "Business",
@@ -318,7 +318,7 @@
       "image": "https://i.guim.co.uk/img/media/1c4d1d39f0a0a88b7d0c48be4665a02ed756c18e/334_0_4297_3437/master/4297.jpg?width=140&quality=85&auto=format&fit=max&s=60db0dfcb23afa6452e4a6a035377ad4",
       "tags": [],
       "also_covered_by": [],
-      "score": 98.78
+      "score": 97.98
     },
     {
       "category": "Business",
@@ -331,7 +331,7 @@
       "image": "https://th-i.thgim.com/public/incoming/39ud7h/article71860124.ece/alternates/LANDSCAPE_1200/Ambuja-Cements-G37GOE276.4.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 101.16
+      "score": 100.35
     },
     {
       "category": "Technology",
@@ -344,7 +344,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 108.65
+      "score": 107.84
     },
     {
       "category": "Technology",
@@ -357,7 +357,7 @@
       "image": "https://image.theregister.com/?imageId=5308699&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 88.32
+      "score": 87.51
     },
     {
       "category": "Technology",
@@ -370,7 +370,7 @@
       "image": "https://th-i.thgim.com/public/incoming/xkwle/article71851773.ece/alternates/LANDSCAPE_1200/2026-09-18T042528Z_2141127689_RC2FLNANBG4N_RTRMADP_3_APPLE-CHINA.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 48.41
+      "score": 47.61
     },
     {
       "category": "Technology",
@@ -383,20 +383,20 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 45.99
+      "score": 45.19
     },
     {
       "category": "Science",
       "subregion": "India",
       "source": "Times of India: Science",
-      "title": "Helveticosaurus Skull Reconstruction: 3D scans correct bone IDs; lips hid most teeth",
-      "description": "Using three-dimensional scans of rare fossils, UZH researchers digitally rebuilt the skull of Helveticosaurus zollingeri, a reptile that lived 242 million years ago in a lagoon near today’s Monte San Giorgio. Comparing related species helped them identify bones and revise earlier interpretations…",
-      "link": "https://timesofindia.indiatimes.com/science/archaeology/a-marine-reptile-that-swam-over-what-is-now-switzerland-and-italy-242-million-years-ago-has-a-new-face-after-scientists-rebuilt-its-skull-in-3d-and-found-that-fleshy-lips-probably-covered-its-jaws/articleshow/137054489.cms",
-      "published": "2026-12-27T01:31+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137054632,imgsize-165522.cms",
+      "title": "NASA's Curiosity rover had gone five years without taking a selfie to limit wear on its arm",
+      "description": "Curiosity completed 5,112 sols, becoming Mars’ longest-operating mission and surpassing Opportunity. It marked the record with a self-portrait after a five-year pause, as engineers addressed concerns about arm wear by adapting its movements. They assembled 57 MAHLI images and Mastcam photographs on…",
+      "link": "https://timesofindia.indiatimes.com/science/space/nasas-curiosity-rover-had-gone-five-years-without-taking-a-selfie-to-limit-wear-on-its-robotic-arm-engineers-adapted-its-movements-to-capture-57-images-ahead-of-a-record-5112-martian-days-on-the-planet/articleshow/137048805.cms",
+      "published": "2026-12-27T05:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137048811,imgsize-177124.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 112.1
+      "score": 116.89
     },
     {
       "category": "Science",
@@ -409,7 +409,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/crowds-filled-copacaba.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 106.01
+      "score": 105.2
     },
     {
       "category": "Science",
@@ -422,7 +422,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 93.29
+      "score": 92.49
     },
     {
       "category": "Science",
@@ -435,7 +435,7 @@
       "image": "https://th-i.thgim.com/public/education/45ocrm/article71692854.ece/alternates/LANDSCAPE_1200/Screenshot%202026-11-12%20133639.png",
       "tags": [],
       "also_covered_by": [],
-      "score": 87.5
+      "score": 86.7
     },
     {
       "category": "Music",
@@ -448,7 +448,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/lana-del-rey-oct-2026-billboard-1800.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 118.4
+      "score": 117.6
     },
     {
       "category": "Music",
@@ -461,7 +461,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/2298597919-e1798042564468.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.93
+      "score": 114.12
     },
     {
       "category": "Music",
@@ -474,7 +474,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/Get-Fubo-free-trial.jpg?w=447&h=447&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 110.94
+      "score": 110.14
     },
     {
       "category": "Music",
@@ -489,7 +489,7 @@
         "New Release / Video"
       ],
       "also_covered_by": [],
-      "score": 109.54
+      "score": 108.73
     },
     {
       "category": "Music",
@@ -504,12 +504,12 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 95.39
+      "score": 94.59
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "Times of India: Cricket",
+      "source": "Times of India: Sports",
       "title": "‘No Indo-Pak cricket, no money’: Akram's blunt take on biggest rivalry in cricket",
       "description": "Wasim Akram says India-Pakistan matches continue to draw audiences and generate major revenue for cricket’s governing bodies. The sides have not played bilateral cricket since 2012-13, with political tensions limiting encounters to tournaments. They could meet three times at the 2027 World Cup…",
       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/no-indo-pak-cricket-no-money-wasim-akrams-blunt-take-on-biggest-rivalry-in-world-cricket/articleshow/137075737.cms",
@@ -519,7 +519,7 @@
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 117.87
+      "score": 117.06
     },
     {
       "category": "Sports",
@@ -534,7 +534,7 @@
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 117.22
+      "score": 116.41
     },
     {
       "category": "Sports",
@@ -549,7 +549,7 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 116.77
+      "score": 115.97
     },
     {
       "category": "Sports",
@@ -564,7 +564,7 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 113.77
+      "score": 112.96
     },
     {
       "category": "Sports",
@@ -579,7 +579,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 101.47
+      "score": 100.66
     },
     {
       "category": "Sports",
@@ -594,7 +594,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 99.83
+      "score": 99.03
     }
   ]
 }
