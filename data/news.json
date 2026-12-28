@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28T06:30:17+00:00",
+  "updated_at": "2026-12-28T07:13:31+00:00",
   "edition_date": "2026-12-28",
   "feed_stats": {
     "total": 46,
-    "ok": 38,
-    "failed": 8
+    "ok": 37,
+    "failed": 9
   },
   "feeds_with_errors": [
     "DW Sports (Sports): feed returned 0 matching stories",
@@ -14,7 +14,8 @@
     "The Indian Express: Science (Science): HTTP Error 403: Forbidden",
     "The Indian Express: Sports (Sports): HTTP Error 403: Forbidden",
     "The Indian Express: Tech (Technology): HTTP Error 403: Forbidden",
-    "The New Indian Express: Bengaluru (India): HTTP Error 404: Not Found"
+    "The New Indian Express: Bengaluru (India): HTTP Error 404: Not Found",
+    "The Register (Technology): not well-formed (invalid token): line 7, column 22"
   ],
   "items": [
     {
@@ -24,11 +25,11 @@
       "title": "Six young cricketers returning home with trophy killed in Kurnool road accident",
       "description": "PM Modi and Chief Minister N. Chandrababu Naidu condole the deaths of the players from Nandikotkur, who were returning from a tournament in Karnataka",
       "link": "https://www.thehindu.com/news/national/andhra-pradesh/many-killed-scores-injured-in-road-accident-in-kurnool-district/article71863843.ece",
-      "published": "2026-12-28T05:58+00:00",
+      "published": "2026-12-28T06:30+00:00",
       "image": "https://th-i.thgim.com/public/news/international/j8r6x4/article71863888.ece/alternates/LANDSCAPE_1200/SUVaccident.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.27
+      "score": 139.01
     },
     {
       "category": "India",
@@ -41,46 +42,46 @@
       "image": "https://static.toiimg.com/photo/msid-137094999,imgsize-31274.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 134.38
+      "score": 133.37
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "Times of India: Mysuru",
-      "title": "Karnataka Congress to hold mega farmers’ convention in Mysuru on Jan 12 over drought relief",
-      "description": "Party expects nearly 50,000 farmers and party workers to attend the convention as it steps up pressure on the Centre",
-      "link": "https://timesofindia.indiatimes.com/city/mysuru/karnataka-congress-to-hold-mega-farmers-convention-in-mysuru-on-jan-12-over-drought-relief/articleshow/137087693.cms",
-      "published": "2026-12-27T17:39+00:00",
-      "image": "https://static.toiimg.com/photo/msid-47529300.cms",
+      "source": "The Hindu: Karnataka",
+      "title": "Only two stanzas of Vande Mataram should be sung at official functions: Shivraj Tangadagi",
+      "description": "‘We need not learn patriotism from BJP’; Minister warns of action against officials violating government order",
+      "link": "https://www.thehindu.com/news/national/karnataka/only-two-stanzas-of-vande-mataram-to-be-sung-at-official-functions-shivraj-tangadagi/article71861666.ece",
+      "published": "2026-12-27T17:52+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/v3gop1/article71861793.ece/alternates/LANDSCAPE_1200/10258_15_8_2026_18_20_46_1_TANGADAGI_1.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 122.0
+      "score": 121.3
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "Times of India: Bengaluru",
-      "title": "Bengaluru man arrested for harassing woman jogger in Kasturi Nagar",
-      "description": "Police arrested Shane Christopher Paul after he allegedly harassed a woman jogger in Kasturi Nagar. The incident occurred Friday morning, and CCTV footage circulated online, prompting users to seek action. Police traced the victim, registered an FIR, and formed a team to investigate the incident…",
-      "link": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-man-arrested-for-harassing-woman-jogger-in-kasturi-nagar/articleshow/137097638.cms",
-      "published": "2026-12-28T05:10+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137097855,imgsize-76671.cms",
+      "source": "The Hindu: National",
+      "title": "Tunnel roads, Peripheral Ring Road make headway despite criticism",
+      "description": "On the other hand, the year also saw progress on projects that had been stalled for several years. These included the Wind Tunnel Junction underpass (planned in 2014), Varthur Flyover, Yelahanka Flyover and Kanteerava Studio Underpass",
+      "link": "https://www.thehindu.com/news/cities/bangalore/tunnel-roads-peripheral-ring-road-make-headway-despite-criticism/article71823827.ece",
+      "published": "2026-12-28T06:54+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/5e2dka/article71824125.ece/alternates/LANDSCAPE_1200/_JAI8356.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.15
+      "score": 117.56
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "Times of India: Bengaluru",
-      "title": "A Karnataka man gifts his cousin a Rs 23,499 smartphone, which 'explodes' in his trouser pocket during a scooter ride, leaving him with burn injuries and requiring plastic…",
-      "description": "Dharwad's commission held phone makers liable after a handset allegedly exploded during a scooter ride. Cousins said a Rs 23,499 phone bought in October 2023 caused burns and scooter damage. He was hospitalised for 13 days, underwent plastic surgery, and reported expenses and lost income. Records…",
-      "link": "https://timesofindia.indiatimes.com/city/bengaluru/a-karnataka-man-buys-a-smartphone-for-rs-23499-but-it-explodes-in-his-trouser-pocket-during-a-scooter-ride-leaving-him-with-burn-injuries-and-requiring-plastic-surgery-consumer-commission-orders-brand-owner-and-manufacturer-to-pay-rs-1-23-lakh/articleshow/137095906.cms",
-      "published": "2026-12-28T04:29+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137096948,imgsize-124730.cms",
+      "source": "The Hindu: National",
+      "title": "Bengaluru’s infrastructure push stuck in a maze of delays",
+      "description": "A combination of poor road conditions on the city’s periphery, particularly in the southeastern outskirts, and delays in whitetopping projects within the city drew widespread criticism and triggered debates that went viral on social media in 2026",
+      "link": "https://www.thehindu.com/news/cities/bangalore/bengalurus-infrastructure-push-stuck-in-a-maze-of-delays/article71822096.ece",
+      "published": "2026-12-28T06:54+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/qvqwss/article71824129.ece/alternates/LANDSCAPE_1200/_JAI5370.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.18
+      "score": 117.55
     },
     {
       "category": "India",
@@ -95,59 +96,74 @@
       "also_covered_by": [
         "Scroll.in"
       ],
-      "score": 152.53
+      "score": 151.53
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Tamil Nadu all-party meeting on Mekedatu gets under way in Chennai",
-      "description": "Chief Minister C. Joseph Vijay is chairing the meeting. A resolution opposing the construction of the dam is expected to be adopted",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-all-party-meeting-mekedatu-dam-cm-vijay-chennai/article71864177.ece",
-      "published": "2026-12-28T06:23+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/1pgu8v/article71864195.ece/alternates/LANDSCAPE_1200/DSC_6723.JPG",
+      "title": "CPI(M) blames Keralam govt for TDB president’s death; Congress terms charges ‘political bankruptcy’",
+      "description": "CPI(M) leaders Kadakampally Surendran and V N Vasavan, both former Devaswom Ministers, allege that K. Jayakumar was under a lot of pressure from State govt which blamed him for the problems during Sabarimala pilgrimage. KPCC chief hits back at Left party",
+      "link": "https://www.thehindu.com/news/national/kerala/cpim-blames-keralam-govt-for-tdb-presidents-death-congress-terms-charges-political-bankruptcy/article71864267.ece",
+      "published": "2026-12-28T07:05+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/r5h49v/article71864279.ece/alternates/LANDSCAPE_1200/K%20Jayakumar%20IAS.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.85
+      "score": 139.8
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Youth Congress, DYFI file complaints against BJP leader over defamatory post allegedly celebrating death of TDB chief K. Jayakumar",
-      "description": "BJP suspends Sooraj Elanthoor, a Pathanamthitta district leader, from its membership following controversy",
-      "link": "https://www.thehindu.com/news/national/kerala/youth-congress-dyfi-file-complaints-against-bjp-leader-over-defamatory-post-allegedly-celebrating-death-of-tdb-chief-k-jayakumar/article71864167.ece",
-      "published": "2026-12-28T06:18+00:00",
-      "image": "https://th-i.thgim.com/public/news/national/kerala/l8xlhd/article71864183.ece/alternates/LANDSCAPE_1200/sooraj.jpg",
+      "title": "PM Modi interacts with Bal Puraskar winners, urges them to learn about Sahibzadas' sacrifice",
+      "description": "Addressing the children, PM Modi stressed the importance of commemorating 'Veer Bal Diwas' on December 26",
+      "link": "https://www.thehindu.com/news/national/pm-modi-interacts-with-bal-puraskar-winners-urges-them-to-learn-about-sahibzadas-sacrifice/article71864218.ece",
+      "published": "2026-12-28T06:58+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/1zzmn2/article71864262.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-28%20122136.png",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.73
+      "score": 139.65
     },
     {
       "category": "India",
       "subregion": "India",
-      "source": "Scroll.in",
-      "title": "Updates: Sheikh Hasina arrives at Petrapole border ahead of planned return to Bangladesh",
-      "description": "Dhaka has told New Delhi that it will take back the ousted prime minister only through extradition, according to reports.",
-      "link": "https://scroll.in/latest/1098020/updates-sheikh-hasina-arrives-in-kolkata-ahead-of-planned-return-to-bangladesh",
-      "published": "2026-12-28T06:12+00:00",
-      "image": "https://sc0.blr1.cdn.digitaloceanspaces.com/article/217217-thtcgqglkk-1798436937.jpg",
+      "source": "The Hindu: National",
+      "title": "Sheikh Hasina enters Petrapole land port, attempting to cross into Bangladesh two years after fleeing to India",
+      "description": "The former Prime Minister said she would return to Bangladesh whatever punishment awaited her",
+      "link": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+      "published": "2026-12-28T06:57+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/etrjmn/article71864200.ece/alternates/LANDSCAPE_1200/2026-12-28T061305Z_2122109963_RC2TGPA7AZTQ_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.58
+      "score": 139.63
     },
     {
       "category": "India",
       "subregion": "India",
-      "source": "Times of India: India",
-      "title": "'Pray for speedy recovery': PM Modi reacts to deadly Kurnool road accident",
-      "description": "Prime Minister Narendra Modi condoled six deaths in an accident near Nalakadoddi, Kurnool, and wished eight injured a speedy recovery. Chief Minister Chandrababu Naidu directed officials to provide treatment and pledged to monitor victims. The Nandikotkur residents were returning from a cricket…",
-      "link": "https://timesofindia.indiatimes.com/india/pray-for-speedy-recovery-pm-modi-reacts-to-deadly-kurnool-road-accident/articleshow/137098303.cms",
-      "published": "2026-12-28T05:50+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137098509,imgsize-128309.cms",
+      "source": "The Hindu: National",
+      "title": "Nadda accuses Opposition of holding Rajya Sabha to ransom after Congress walkout",
+      "description": "Nadda also accused Opposition MPs of disrupting speeches by Treasury-bench members while demanding uninterrupted opportunities for their own leaders",
+      "link": "https://www.thehindu.com/news/national/nadda-accuses-opposition-of-holding-rajya-sabha-to-ransom-after-congress-walkout/article71864229.ece",
+      "published": "2026-12-28T06:53+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/gou86z/article71864237.ece/alternates/LANDSCAPE_1200/20261224121L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.07
+      "score": 139.53
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+      "description": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home…",
+      "link": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+      "published": "2026-12-28T06:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/a26a140c5afe806c9b1df57ef16b01d9bae3b3db/296_0_4228_3383/master/4228.jpg?width=140&quality=85&auto=format&fit=max&s=9d03bab7c5d6c5bf6ba0cd9780d0e0fe",
+      "tags": [],
+      "also_covered_by": [
+        "Al Jazeera"
+      ],
+      "score": 134.91
     },
     {
       "category": "World",
@@ -162,7 +178,59 @@
       "also_covered_by": [
         "The Guardian"
       ],
-      "score": 130.9
+      "score": 129.9
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Popularity of Japanese anime and manga surges among British teenagers",
+      "description": "The genres have gone from niche subculture to mainstream entertainment in recent years, experts say Whether it is the action-packed panels of a super-powered ninja comic or the heated rivalry of cartoon Tokyo baseball players, young people are driving record interest in anime and manga across the…",
+      "link": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+      "published": "2026-12-28T07:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/d079a06ad9f497137112b6b895a563455d53ba97/105_0_1058_846/master/1058.jpg?width=140&quality=85&auto=format&fit=max&s=013bf6f58baf103046304d06d903037c",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.69
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+      "description": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing…",
+      "link": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+      "published": "2026-12-28T06:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/6b4cd4e10ad1767deb64f3ff4908b2e5131578fb/235_0_5593_4475/master/5593.jpg?width=140&quality=85&auto=format&fit=max&s=3bc215949afc4960481b878735aa2fae",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.22
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Ohio family loses $306,000 Tennessee home to road project; judge dismisses lawsuit after demolition",
+      "description": "The Races bought a Pigeon Forge home in 2022, unaware officials had approved a road route. In 2024, the city condemned the property for the Westside Connector, took possession and demolished it. A state court set compensation at $490,000, far below the couple’s $3-million request. A federal judge…",
+      "link": "https://timesofindia.indiatimes.com/world/us/an-ohio-family-bought-a-tennessee-house-for-306000-and-renovated-it-unaware-a-road-route-through-it-had-been-approved-nine-months-earlier-the-city-demolished-it-and-a-judge-has-now-dismissed-their-lawsuit/articleshow/137080525.cms",
+      "published": "2026-12-28T06:35+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137080626,imgsize-200487.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.1
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Sock Drive Ends After 10 Years: Aiden Silverton ends campaign after 20,836 items; hopes to keep helping others",
+      "description": "After seeing a homeless man's torn sock in Kentucky, Aiden Silverton began gathering supplies. His family matched his first $40 contribution, and neighbors soon joined. The campaign provided clothing and blankets to a soup kitchen and students. In its tenth year, it collected over 6,000 items…",
+      "link": "https://timesofindia.indiatimes.com/world/us/at-7-a-kentucky-boy-spent-40-of-his-paper-route-money-on-socks-after-seeing-a-homeless-man-with-holes-in-his-and-10-winters-later-the-17-year-old-has-collected-more-than-20000-items-for-people-in-need/articleshow/137075595.cms",
+      "published": "2026-12-28T06:33+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137075619,imgsize-1355527.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.07
     },
     {
       "category": "World",
@@ -175,7 +243,7 @@
       "image": "https://i.guim.co.uk/img/media/38da24db7a0db6d05a4b004ae8be91713ad31a49/502_0_5016_4013/master/5016.jpg?width=140&quality=85&auto=format&fit=max&s=314b001d1ee5e84b26e1e4a059fee973",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.63
+      "score": 116.62
     },
     {
       "category": "World",
@@ -188,85 +256,20 @@
       "image": "https://i.guim.co.uk/img/media/590687f6e9f4638123dc677a9a7f7b9f791ae5bf/164_0_1707_1366/master/1707.jpg?width=140&quality=85&auto=format&fit=max&s=bdf1d2d82d0289b24297b92745837c71",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.3
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Illinois man sought $4,800 after tree branch wrecked his AC, but survey showed the tree was on his own land",
-      "description": "After an oak branch damaged his air conditioner in May 2022, Cook sued neighbor Paul Raley, alleging negligence. A survey placed the tree on Cook’s property, and the trial court accepted that finding. Illinois appellate judges affirmed, concluding Raley had no duty to care for a tree on Cook’s…",
-      "link": "https://timesofindia.indiatimes.com/world/us/an-illinois-man-said-a-branch-from-his-neighbours-tree-wrecked-his-air-conditioner-and-wanted-help-with-the-4800-replacement-a-surveyor-found-the-tree-stood-on-his-own-land-and-appeals-judges-have-upheld-his-defeat/articleshow/137079758.cms",
-      "published": "2026-12-28T05:40+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137080398,imgsize-2439461.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.83
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
-      "description": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email , free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
-      "published": "2026-12-28T05:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/1eba36fe1929361c90668a7f36d77ac54d921e32/61_0_1149_919/master/1149.jpg?width=140&quality=85&auto=format&fit=max&s=df4755f222e32bafa3a5b19e92b8d1bd",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.98
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
-      "description": "Exclusive: Matilda Davis’s family campaign for change after she told professionals she was struggling before killing herself England’s 100,000 social workers will have mandatory suicide prevention training under plans being considered by ministers after the death of an “inspirational” parent-carer…",
-      "link": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
-      "published": "2026-12-28T05:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/2a2e54652dda7d4e76b8d285578969051c5430f4/1082_843_2865_2292/master/2865.png?width=140&quality=85&auto=format&fit=max&s=d44d81f82944d8fa601b278007ebfe63",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.9
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-      "description": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger…",
-      "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
-      "published": "2026-12-28T05:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.9
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Le Monde (English)",
-      "title": "France grapples with decline as its social model frays",
-      "description": "'The Fear of French Decline' (1/10). From deindustrialization to declining education performance and record debt and government instability, numerous indicators have fueled deep pessimism about the state of France. This context is having a major impact on the 2027 presidential election campaign.",
-      "link": "https://www.lemonde.fr/en/france/article/2026/12/28/france-grapples-with-decline-as-its-social-model-frays_6814447_7.html",
-      "published": "2026-12-28T04:31+00:00",
-      "image": "https://img.lemde.fr/2026/12/23/248/0/4724/2362/644/322/60/0/7dc32b9_upload-1-k8klpicr0sxl-mmagnin-meeting-melenchon-65.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.22
+      "score": 116.29
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Le Monde (English)",
       "title": "Trump says he won't sign chip export control bill, but will allow it to become law",
-      "description": "Despite Trump's refusal to sign the bill, a move known as a 'pocket veto,' the legislation is set to become law on January 2 as Congressional lawmakers intend to hold brief sessions through the end of 2026.",
+      "description": "Despite US President Donald Trump's refusal to sign the bill, a move known as a 'pocket veto,' the legislation tightening chip export rules is set to become law on January 2, as lawmakers intend to hold brief sessions through the end of 2026.",
       "link": "https://www.lemonde.fr/en/international/article/2026/12/28/trump-says-he-won-t-sign-chip-export-control-bill-but-will-allow-it-to-become-law_6814448_4.html",
       "published": "2026-12-28T04:32+00:00",
       "image": "https://img.lemde.fr/2026/12/25/456/0/5456/2728/644/322/60/0/634b077_ftp-1-777u211ta64r-2026-12-25t025257z-928232782-rc2mepagnjrs-rtrmadp-3-usa-trump.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 87.24
+      "score": 86.23
     },
     {
       "category": "World",
@@ -279,7 +282,33 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 80.82
+      "score": 79.81
+    },
+    {
+      "category": "Business",
+      "subregion": "India",
+      "source": "The Hindu: Business",
+      "title": "Saraswat Bank’s digital banking services likely to be restored by Monday evening",
+      "description": "The bank had suspended online and mobile banking services as a precautionary measure after detecting a cyber incident; it says no customers have been affected",
+      "link": "https://www.thehindu.com/business/saraswat-banks-digital-banking-services-likely-to-be-restored-by-monday-evening/article71864217.ece",
+      "published": "2026-12-28T07:09+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/tvhyla/article71864254.ece/alternates/LANDSCAPE_1200/Cyber-attacks-oGDNH05QOQ.4.jpg.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.9
+    },
+    {
+      "category": "Business",
+      "subregion": "Global",
+      "source": "The Guardian: Business",
+      "title": "Anna Tims’ dishonours list: awards for the year’s worst customer service",
+      "description": "Our consumer ‘agony aunt’ hands out her annual gongs to all those who have worked so hard to keep customers unhappy Polite disappointment is a common response when strangers learn what kind of journalist I am. Why, I can see them wondering, would I spend three decades poring over the utility bills…",
+      "link": "https://www.theguardian.com/money/2026/dec/28/anna-tims-dishonours-list-awards-worst-customer-service",
+      "published": "2026-12-28T07:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/582_0_4168_3334/master/4168.jpg?width=140&quality=85&auto=format&fit=max&s=a708be76354ee6e91f1d89b148ce1d2f",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.69
     },
     {
       "category": "Business",
@@ -292,20 +321,7 @@
       "image": "https://static.toiimg.com/photo/msid-137099465,imgsize-138328.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.78
-    },
-    {
-      "category": "Business",
-      "subregion": "India",
-      "source": "The Hindu: Business",
-      "title": "Stock markets down in early trade, dragged by banks, foreign fund outflows",
-      "description": "The 30-share BSE Sensex declined 194.69 points to 81,984.51 in early trade. The 50-share NSE Nifty was down 73.45 points to 25,206.95",
-      "link": "https://www.thehindu.com/business/Industry/stock-markets-down-in-early-trade-dragged-by-banks-foreign-fund-outflows/article71863952.ece",
-      "published": "2026-12-28T04:51+00:00",
-      "image": "https://th-i.thgim.com/public/news/national/ie7wdz/article71863974.ece/alternates/LANDSCAPE_1200/iStock-1253811918%204.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.69
+      "score": 116.77
     },
     {
       "category": "Business",
@@ -318,59 +334,33 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 106.59
-    },
-    {
-      "category": "Business",
-      "subregion": "Global",
-      "source": "The Guardian: Business",
-      "title": "How snacks are attempting a healthy makeover with a protein injection",
-      "description": "Some experts worry consumers are paying a heavy premium to meet a need many don’t have There are days you want to eat healthily – and there are days when you want to sit on the sofa, open a packet of something unnaturally coloured whose ingredients you don’t understand, and indulge in an extremely…",
-      "link": "https://www.theguardian.com/food/2026/dec/27/how-snacks-are-attempting-a-healthy-makeover-with-a-protein-injection",
-      "published": "2026-12-27T16:20+00:00",
-      "image": "https://i.guim.co.uk/img/media/668443d11c34124e01e2cd968ac43df9e64e7d4d/0_0_5906_4724/master/5906.jpg?width=140&quality=85&auto=format&fit=max&s=d6791f6fea05f3cf92543ddfbf9942be",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 98.18
+      "score": 105.59
     },
     {
       "category": "Technology",
       "subregion": "India",
       "source": "The Hindu: Tech",
-      "title": "Axis Bank detects cybersecurity incident, shares slip 1%",
-      "description": "Saraswat Co-operative Bank also reports cyberattack, suspends digital operations",
-      "link": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
-      "published": "2026-12-28T05:44+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/uhnoqk/article71862984.ece/alternates/LANDSCAPE_1200/2026-06-29T112255Z_863449192_RC2N3MAQ5ZJM_RTRMADP_3_AXIS-BANK-CFO.JPG",
+      "title": "Nothing Phone 4c launched for under ₹25K buyers in India",
+      "description": "With the rising smartphone prices, Nothing said that Phone 4c would offer a more accessible proposition into company’s design philosophy",
+      "link": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-phone-4c-launched-for-under-25k-buyers-in-india/article71864270.ece",
+      "published": "2026-12-28T06:55+00:00",
+      "image": "https://th-i.thgim.com/public/sci-tech/technology/gadgets/o2hax5/article71864271.ece/alternates/LANDSCAPE_1200/Nothing%20Phone%204c%20Image%202.jpeg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.94
+      "score": 117.58
     },
     {
       "category": "Technology",
       "subregion": "India",
       "source": "Times of India: Tech",
-      "title": "Zerodha co-founder Nikhil Kamath has a prediction for Amazon, Flipkart; says the next decade of online sh - The Times of India",
-      "description": "Zerodha co-founder Nikhil Kamath has a prediction for Amazon, Flipkart; says the next decade of online sh The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPcWswdEVZQXUtZlZ2dW45Mjk1bGtVbzRKSnU3X2t1dVI4ZnpNblV3QUVZVTk1R2xmc3JEbE95OTBYVjdaekEyZHNlSGtOMDdGNy16X255cGs0Sm95UTh2ekhWYmNTbDk1UkpQQldxaWR3QUZfTW9GZURHN0QtNXd3bS14SjYyNkRzejVkdWhrODhzVW1FdFF1NWRBbXhRMXk3OWxjNjY1YlFYT2RaaUZzOVctTWZsaEVfNnI1d2o0cXZfQXZnSUktbjhyYmhUTjdCZ3JiTUJqYmstZkZXTEhQZkRWYVhYaE9uQWFGYWg3U29aOXYtTHZSUklhenFieUV1UnNjSTFra2hTYzhwYnpDQkdvYjZYR2gzSzBOSkNpb1RBMFJUT3B3V9IBrgJBVV95cUxQN0stUmNxRFJZRjJlMGpMT3k1UHZpZXZOQUZES3lSd3ZVc0U3WW51cW5aTXNFTzRNY19QS2w1dzBNUmhuQ0dic0p5QnlvU183Ulh6bjU2czJaeDBZV29qbmxkLWFWMm1oLWFKbHl1N29JZEtwd3NBWFBUZXpxRGkyTThaczhiZm5BMlFGc2t1OEJ2M29vU055ZmpQeWZJSlZBemZkUjRwOVhOVlNXNHY3cWhDOTIxZmNUanY0eWxWNEJpT0dpNEo0cTJtRHZzS24tYVAxVHA5dHBaazA0ZGk4OHdubTJqRW9ZTWt5VUU2OVAxZE96X3FKNFVCeS0xRVFrVzVGelJHcVp6amJ1UGJjOUVFd0JFLXZ0SWRYY25ianBvOEpNRC1oemJ1bW5kdw?oc=5",
-      "published": "2026-12-28T05:33+00:00",
+      "title": "New rules for international air travellers starting January 1: Dos and don'ts for power banks, spare batt - The Times of India",
+      "description": "New rules for international air travellers starting January 1: Dos and don'ts for power banks, spare batt The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxONm93b3czRTRvSF9qSzF0dEI2ellMRHZOT2RCZzBjTWpTVlhGZ3BKQ3FWMjhaandZZDJQUElUT1ZGNFRqczlsaDMxaFNycDhLRmJmTzQ1alJNa2o3TmxHdzNhOGZkeHZMQ3NFZFdZZm53MVEza1ZhLWFaTTFVeXdTN0pOZ1F1VFRsYUttV2xvS1JoNkpkZW5KazdVdVc4SG5Ed084NlRQY2hZZHFOX1lBd2ZOSE9yMEZnenlaMHJ3TG5YU3RrZlNpYi00OGtIbng2dnozakhZMzVVMzdoZEliRTRNelVzV3IxY3o5U013S0k0Zm9LWGNfT3NDTlBod3BLYmJCYzJkWXJKYmQwMHVJbGt2aUx3MGw2dFNPRWlEVTdZaTQwek9seldoY0E0VFJQcy1DbFpJcTJpb1hTdXN0SjB1dnEtZkljbmRQN2ZsV2bSAdYCQVVfeXFMT2ItR2w0NkJZejBWVzFpRjJYZF8zeDd2QkN5WEloOUVoZXBnQm8yR0FNUVdfOEZPM1lxYnJBZ1ktenBLT1doNlpIX21RRDJvOWNGeG9HbTFfV3ctOHBGUE9DMnkyUFpLWVhaWEhqQ0o3TjhiSkZobnJZd3lXaHBrOWdodnMwT0ZudTlwLWtnNXJtOWFaS0R5eml1OHB1RW9Ncl92eTZyNWc0T256TmQwbGJtRU5uQTlGR3NRVWQwdEhZTUNZcEdOUGNwZGJoZ19JNnRMUUdyenZqQUNYdU9LcVc1ak1Wb2ZMVV9TN0o2Wm5ZbU5adlF4R3JLS1k0eUlQTElBN3dQdGdoc3k2X0hkUU9ZbWJpSlpFNlVZWXhTSGlhX243a21Sa2lQWTJiZ09lT1lVWXpiWTRYNjNwVmp5RTItdlBJMTZhZ2xQdi1uZl9qRXZ1WVh3?oc=5",
+      "published": "2026-12-28T06:57+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 108.66
-    },
-    {
-      "category": "Technology",
-      "subregion": "Global",
-      "source": "The Register",
-      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-      "description": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
-      "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-      "published": "2026-12-27T14:28+00:00",
-      "image": "https://image.theregister.com/?imageId=254867&width=800",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 95.55
+      "score": 109.61
     },
     {
       "category": "Technology",
@@ -383,7 +373,20 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 11.31
+      "score": 10.3
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "The Hindu: Tech",
+      "title": "How are wearable makers experimenting with screen-less gadgets? | Explained",
+      "description": "Wearable gadget makers are experimenting with building intentional limits into their technology, to fulfill a customer preference that has received less focus until now",
+      "link": "https://www.thehindu.com/sci-tech/technology/how-are-wearable-makers-experimenting-with-screen-less-gadgets-explained/article71780144.ece",
+      "published": "2026-12-28T06:22+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/9ie3ko/article71780137.ece/alternates/LANDSCAPE_1200/AFP_D9GN388.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.81
     },
     {
       "category": "Science",
@@ -396,7 +399,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-sex-could-pro.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.76
+      "score": 102.75
     },
     {
       "category": "Science",
@@ -409,7 +412,7 @@
       "image": "https://static.toiimg.com/photo/msid-137055311,imgsize-149756.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 95.78
+      "score": 94.77
     },
     {
       "category": "Science",
@@ -422,7 +425,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.66
+      "score": 88.65
     },
     {
       "category": "Science",
@@ -435,7 +438,7 @@
       "image": "https://th-i.thgim.com/public/sci-tech/science/p2q185/article71861493.ece/alternates/LANDSCAPE_1200/Valhalla_crater_on_Callisto.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 85.76
+      "score": 84.75
     },
     {
       "category": "Music",
@@ -448,7 +451,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/harry-styles-msg-30-nights-billboard-2026-bb14-elizabeth-renstrom-1-1200.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 121.23
+      "score": 120.22
     },
     {
       "category": "Music",
@@ -461,7 +464,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/ariana-grande-eternal-sunshine-tour-film-1800.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.15
+      "score": 115.14
     },
     {
       "category": "Music",
@@ -474,7 +477,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.49
+      "score": 114.48
     },
     {
       "category": "Music",
@@ -487,7 +490,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 91.18
+      "score": 90.18
     },
     {
       "category": "Music",
@@ -502,7 +505,22 @@
         "New Release / Video"
       ],
       "also_covered_by": [],
-      "score": 74.86
+      "score": 73.85
+    },
+    {
+      "category": "Sports",
+      "subregion": "Cricket",
+      "source": "Times of India: Cricket",
+      "title": "Markram under scrutiny after bat hits England fan, possible ICC action looms",
+      "description": "An awkward moment at Centurion may have consequences for Aiden Markram: after his dismissal, he threw his bat, which ricocheted off a fence and hit spectator Tony Phillips. Officials apologised, while Simon Harmer made sure Phillips was all right; Phillips later accepted the apology. ICC rules on…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/aiden-markram-under-scrutiny-after-bat-hits-england-fan-possible-icc-action-looms/articleshow/137099737.cms",
+      "published": "2026-12-28T06:37+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137099903,imgsize-98130.cms",
+      "tags": [
+        "Cricket"
+      ],
+      "also_covered_by": [],
+      "score": 117.17
     },
     {
       "category": "Sports",
@@ -517,22 +535,7 @@
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 117.49
-    },
-    {
-      "category": "Sports",
-      "subregion": "Cricket",
-      "source": "Times of India: Cricket",
-      "title": "29 wins in a year: Team India sets new T20I record after 3-0 Sri Lanka sweep",
-      "description": "India's 29 victories in 2026 put them at the top of the list of most T20I wins by a full-member team in a calendar year. They had held the previous record with 28 wins in 2022. Pakistan are next on the list with 21 wins in 2025 and 20 in 2021. India's win-loss ratio of 2.416 in 2026 is lower than…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/29-wins-in-a-year-team-india-sets-new-t20i-record-after-3-0-sri-lanka-sweep/articleshow/137097754.cms",
-      "published": "2026-12-28T05:18+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137098024,imgsize-69193.cms",
-      "tags": [
-        "Cricket"
-      ],
-      "also_covered_by": [],
-      "score": 116.34
+      "score": 116.48
     },
     {
       "category": "Sports",
@@ -547,7 +550,7 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 113.46
+      "score": 112.45
     },
     {
       "category": "Sports",
@@ -562,7 +565,7 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 112.85
+      "score": 111.84
     },
     {
       "category": "Sports",
@@ -577,7 +580,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 99.66
+      "score": 98.65
     },
     {
       "category": "Sports",
@@ -592,7 +595,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 94.33
+      "score": 93.32
     }
   ]
 }
