@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-27T20:40:08+00:00",
+  "updated_at": "2026-12-28T06:30:17+00:00",
   "edition_date": "2026-12-28",
   "feed_stats": {
     "total": 46,
-    "ok": 37,
-    "failed": 9
+    "ok": 38,
+    "failed": 8
   },
   "feeds_with_errors": [
     "DW Sports (Sports): feed returned 0 matching stories",
-    "Republic World: Business (Business): feed returned 0 matching stories",
     "The Indian Express (India): HTTP Error 403: Forbidden",
     "The Indian Express: Business (Business): HTTP Error 403: Forbidden",
     "The Indian Express: Cricket (Sports): HTTP Error 403: Forbidden",
@@ -21,6 +20,32 @@
     {
       "category": "India",
       "subregion": "Karnataka",
+      "source": "The Hindu: National",
+      "title": "Six young cricketers returning home with trophy killed in Kurnool road accident",
+      "description": "PM Modi and Chief Minister N. Chandrababu Naidu condole the deaths of the players from Nandikotkur, who were returning from a tournament in Karnataka",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/many-killed-scores-injured-in-road-accident-in-kurnool-district/article71863843.ece",
+      "published": "2026-12-28T05:58+00:00",
+      "image": "https://th-i.thgim.com/public/news/international/j8r6x4/article71863888.ece/alternates/LANDSCAPE_1200/SUVaccident.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.27
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "Times of India: Hubballi",
+      "title": "Violate 2-stanza Vande Mataram rule, face music, warns Karnataka minister",
+      "description": "Tangadagi said Karnataka would prosecute people singing all six Vande Mataram stanzas at government events. Union directive prescribes six stanzas, but Karnataka permits two, except when president, vice-president, prime minister or governor attends. Tangadagi said the limit would continue, rejected…",
+      "link": "https://timesofindia.indiatimes.com/city/hubballi/violate-2-stanza-vande-mataram-rule-face-music-warns-karnataka-minister/articleshow/137094972.cms",
+      "published": "2026-12-28T02:29+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137094999,imgsize-31274.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 134.38
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
       "source": "Times of India: Mysuru",
       "title": "Karnataka Congress to hold mega farmers’ convention in Mysuru on Jan 12 over drought relief",
       "description": "Party expects nearly 50,000 farmers and party workers to attend the convention as it steps up pressure on the Centre",
@@ -29,262 +54,271 @@
       "image": "https://static.toiimg.com/photo/msid-47529300.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 135.77
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "MLA oversees preparations for today’s Praja Seva Abhiyan in Hubballi",
-      "description": "The Chief Minister will personally listen to the problems being faced by the people and try to solve them on the spot",
-      "link": "https://www.thehindu.com/news/national/karnataka/mla-oversees-preparations-for-todays-praja-seva-abhiyan-in-hubballi/article71861841.ece",
-      "published": "2026-12-27T15:27+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/v4paw3/article71862587.ece/alternates/LANDSCAPE_1200/9727_27_12_2026_19_24_8_1_28BGMABBAYYADC1.JPEG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 132.71
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Karnataka Chief Minister D.K. Shivakumar comforts girl battling cancer, tells her not to lose heart",
-      "description": "Chief Minister meets class 5 student after promising to do so during a video call from Japan; assures family of government support for treatment",
-      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-dk-shivakumar-comforts-girl-battling-cancer-tells-her-not-to-lose-heart/article71862018.ece",
-      "published": "2026-12-27T15:16+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/6hkm03/article71862539.ece/alternates/LANDSCAPE_1200/CM-to-meet-AngaG7HGVMV3F.3.jpg.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 132.46
+      "score": 122.0
     },
     {
       "category": "India",
       "subregion": "Karnataka",
       "source": "Times of India: Bengaluru",
-      "title": "A slap over delay in handing over towel, Karnataka Minister under fire after purported video surfaces",
-      "description": "Karnataka Agriculture Minister P M Narendraswamy faced criticism after a video purportedly showed him slapping his gunman at an event. The incident reportedly occurred Saturday during a public grievance programme in Chottanahalli village, Mandya district, Karnataka. Reports said the gunman delayed…",
-      "link": "https://timesofindia.indiatimes.com/city/bengaluru/a-slap-over-delay-in-handing-over-towel-karnataka-minister-under-fire-after-purported-video-surfaces/articleshow/137080068.cms",
-      "published": "2026-12-27T11:04+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137080455,imgsize-9806555.cms",
+      "title": "Bengaluru man arrested for harassing woman jogger in Kasturi Nagar",
+      "description": "Police arrested Shane Christopher Paul after he allegedly harassed a woman jogger in Kasturi Nagar. The incident occurred Friday morning, and CCTV footage circulated online, prompting users to seek action. Police traced the victim, registered an FIR, and formed a team to investigate the incident…",
+      "link": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-man-arrested-for-harassing-woman-jogger-in-kasturi-nagar/articleshow/137097638.cms",
+      "published": "2026-12-28T05:10+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137097855,imgsize-76671.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 126.57
+      "score": 116.15
     },
     {
       "category": "India",
       "subregion": "Karnataka",
       "source": "Times of India: Bengaluru",
-      "title": "HD Kumaraswamy continues to dilly-dally as Karnataka chief minister reaffirms roots",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/city/bengaluru/hd-kumaraswamy-continues-to-dilly-dally-as-karnataka-chief-minister-reaffirms-roots/articleshow/137085957.cms",
-      "published": "2026-12-27T15:51+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137085956,imgsize-56239.cms",
+      "title": "A Karnataka man gifts his cousin a Rs 23,499 smartphone, which 'explodes' in his trouser pocket during a scooter ride, leaving him with burn injuries and requiring plastic…",
+      "description": "Dharwad's commission held phone makers liable after a handset allegedly exploded during a scooter ride. Cousins said a Rs 23,499 phone bought in October 2023 caused burns and scooter damage. He was hospitalised for 13 days, underwent plastic surgery, and reported expenses and lost income. Records…",
+      "link": "https://timesofindia.indiatimes.com/city/bengaluru/a-karnataka-man-buys-a-smartphone-for-rs-23499-but-it-explodes-in-his-trouser-pocket-during-a-scooter-ride-leaving-him-with-burn-injuries-and-requiring-plastic-surgery-consumer-commission-orders-brand-owner-and-manufacturer-to-pay-rs-1-23-lakh/articleshow/137095906.cms",
+      "published": "2026-12-28T04:29+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137096948,imgsize-124730.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 123.26
+      "score": 115.18
     },
     {
       "category": "India",
       "subregion": "India",
-      "source": "Republic World",
-      "title": "Goa Assembly Elections 2027: Congress Forms 3-Party Alliance With GFP, RGP; Who Gets How Many Seats? - Republic World",
-      "description": "Goa Assembly Elections 2027: Congress Forms 3-Party Alliance With GFP, RGP; Who Gets How Many Seats? Republic World",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPelhrR0N0ZHA5NFNSWjB6cmNULVlMUHdkSWtoZGwyMVU4VnlIM19ZV0tkU2dSbjlzSkg4UU5nNjZOVzE4ek9oTGktOXlfMTYtbktlOHRNbms0ejhhU1h5Y0xCU0JFSFFLLUlINlZHbzFsR2F6TE5RcnZIOFVtLUtiMDY0ZEJqaTJ3dEpSdmMxWnV4c3ZtWVFqenZBN2NFdDRZd1N2NzVvRnZ0OWlkUHB3MzhtM09QTVRTUHJhbVF0V1F6eGU2dkhZbHZkSTZlLW56ZHZUNm16bDhreWJ6ZDRybWZpQmrSAeoBQVVfeXFMTkxGV0lDSlloXzROOEdmZDhaS0kxZkw3ZkVfc3o3UnpiUDZ0MHJ0c0NKRkVxbzFfQVlZckJQdV9lTHBFNnJWNWN2b3AwbXlkZ0F4WjBrNFB6VEZhdHBLRnpLYlUxbW83eUMtdFlIc2VabTh5YlM0SmlreVMyRmxYNWlSbjVKbXEtNG1xNndKcGQ1eXZhUm9VM3FXLWZ3TmNxSE5aYWg5M2txLUp6ZFo3aU5JUkhIbHBVZk1OR3lIYmVuUmx4YWNSb0RTaHZIUUdpYy1FTm9kc0Npd2lPRWFHVlR0OFozS1VacnlB?oc=5",
-      "published": "2026-12-27T15:18+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137084716,imgsize-125558.cms",
+      "source": "The Hindu: National",
+      "title": "Jailed MP Amritpal Singh won’t attend Parliament as HC quashes parole order",
+      "description": "Mr. Amritpal, the chief of Waris Punjab De, has been held in Assam's Dibrugarh jail since his arrest in April 2023 following the February 2023 attack on the Ajnala police station in Amritsar district",
+      "link": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
+      "published": "2026-12-28T02:36+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/pj35p0/article71862994.ece/alternates/LANDSCAPE_1200/20261122090L.jpg",
       "tags": [],
       "also_covered_by": [
-        "Times of India: India"
+        "Scroll.in"
       ],
-      "score": 150.49
+      "score": 152.53
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Congress, GFP and RGP finalise alliance for Goa polls",
-      "description": "D.K. Shivakumar says the three parties agreed to work together to form a government under the leadership of Congress",
-      "link": "https://www.thehindu.com/news/national/congress-gfp-and-rgp-finalise-alliance-for-goa-polls/article71862922.ece",
-      "published": "2026-12-27T18:33+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/h02cl9/article71862948.ece/alternates/LANDSCAPE_1200/PTI12_27_2026_000258B.jpg",
+      "title": "Tamil Nadu all-party meeting on Mekedatu gets under way in Chennai",
+      "description": "Chief Minister C. Joseph Vijay is chairing the meeting. A resolution opposing the construction of the dam is expected to be adopted",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-all-party-meeting-mekedatu-dam-cm-vijay-chennai/article71864177.ece",
+      "published": "2026-12-28T06:23+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/1pgu8v/article71864195.ece/alternates/LANDSCAPE_1200/DSC_6723.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 137.04
+      "score": 139.85
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Only two stanzas of Vande Mataram should be sung at official functions: Shivraj Tangadagi",
-      "description": "‘We need not learn patriotism from BJP’; Minister warns of action against officials violating government order",
-      "link": "https://www.thehindu.com/news/national/karnataka/only-two-stanzas-of-vande-mataram-to-be-sung-at-official-functions-shivraj-tangadagi/article71861666.ece",
-      "published": "2026-12-27T17:52+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/v3gop1/article71861793.ece/alternates/LANDSCAPE_1200/10258_15_8_2026_18_20_46_1_TANGADAGI_1.JPG",
+      "title": "Youth Congress, DYFI file complaints against BJP leader over defamatory post allegedly celebrating death of TDB chief K. Jayakumar",
+      "description": "BJP suspends Sooraj Elanthoor, a Pathanamthitta district leader, from its membership following controversy",
+      "link": "https://www.thehindu.com/news/national/kerala/youth-congress-dyfi-file-complaints-against-bjp-leader-over-defamatory-post-allegedly-celebrating-death-of-tdb-chief-k-jayakumar/article71864167.ece",
+      "published": "2026-12-28T06:18+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/kerala/l8xlhd/article71864183.ece/alternates/LANDSCAPE_1200/sooraj.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.08
+      "score": 139.73
     },
     {
       "category": "India",
       "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Election Commission has become a loudspeaker for the ruling BJP: Akhilesh Yadav",
-      "description": "The SP chief claims that a firm connected to the BJP’s poll campaigns and governments has been hired to manage social media communications for the ECI; poll body denies the claim, says same firm has also worked for SP government",
-      "link": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-yadav-alleges-two-companies-working-simultaneously-for-bjp-up-government-election-authorities/article71861667.ece",
-      "published": "2026-12-27T17:49+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/9idzi7/article71861672.ece/alternates/LANDSCAPE_1200/20261226524L.jpg",
+      "source": "Scroll.in",
+      "title": "Updates: Sheikh Hasina arrives at Petrapole border ahead of planned return to Bangladesh",
+      "description": "Dhaka has told New Delhi that it will take back the ousted prime minister only through extradition, according to reports.",
+      "link": "https://scroll.in/latest/1098020/updates-sheikh-hasina-arrives-in-kolkata-ahead-of-planned-return-to-bangladesh",
+      "published": "2026-12-28T06:12+00:00",
+      "image": "https://sc0.blr1.cdn.digitaloceanspaces.com/article/217217-thtcgqglkk-1798436937.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.02
+      "score": 139.58
     },
     {
       "category": "India",
       "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "PM Modi calls on States to tap into opportunities from recent FTAs",
-      "description": "At Chief Secretaries’ meet, PM Modi also emphasises need for a ‘whole-of-government’ and ‘whole-of-society’ approach to tackle drug abuse",
-      "link": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece",
-      "published": "2026-12-27T17:42+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/ih8q3h/article71862872.ece/alternates/LANDSCAPE_1200/HXUfDpJaUAAB1M-.jpeg",
+      "source": "Times of India: India",
+      "title": "'Pray for speedy recovery': PM Modi reacts to deadly Kurnool road accident",
+      "description": "Prime Minister Narendra Modi condoled six deaths in an accident near Nalakadoddi, Kurnool, and wished eight injured a speedy recovery. Chief Minister Chandrababu Naidu directed officials to provide treatment and pledged to monitor victims. The Nandikotkur residents were returning from a cricket…",
+      "link": "https://timesofindia.indiatimes.com/india/pray-for-speedy-recovery-pm-modi-reacts-to-deadly-kurnool-road-accident/articleshow/137098303.cms",
+      "published": "2026-12-28T05:50+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137098509,imgsize-128309.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 135.85
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Euronews",
-      "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
-      "description": "The accusation follows clashes near the Ethiopian border, raising fears that Sudan's nearly four-year civil war could spill further into the wider region.",
-      "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
-      "published": "2026-12-27T20:38+00:00",
-      "image": "",
-      "tags": [],
-      "also_covered_by": [
-        "Al Jazeera"
-      ],
-      "score": 127.97
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Al Jazeera",
-      "title": "Ebola cases soar to 14,000 in DR Congo",
-      "description": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-      "published": "2026-12-27T18:01+00:00",
-      "image": "",
-      "tags": [],
-      "also_covered_by": [
-        "Euronews"
-      ],
-      "score": 124.3
+      "score": 139.07
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Meet Nikita Khandheria, who managed a restaurant at 17 and now serves OpenAI and Anthropic",
-      "description": "At 17, Khandheria began managing a restaurant, overseeing employees and rent and payroll costs. She later ran Ditas in Sausalito, where private gatherings introduced her to event planning. Her first Anthropic event was a dinner for about 50 guests; ERIA later worked with OpenAI and Meta. The…",
-      "link": "https://timesofindia.indiatimes.com/world/us/meet-nikita-khandheria-the-indian-origin-entrepreneur-who-began-managing-a-restaurant-at-17-her-san-francisco-events-business-now-counts-openai-and-anthropic-as-clients-and-handles-budgets-of-up-to-2-5-million/articleshow/137074714.cms",
-      "published": "2026-12-27T20:27+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137074788,imgsize-458075.cms",
+      "title": "Eisenkot promises firm action: Israel on alert after violent protests in Tel Aviv",
+      "description": "Eisenkot vowed response after protests in Tel Aviv ended with clashes, arrests and injuries Saturday. He met Yair Golan as Hezbollah supporters cancelled planned Beirut airport protests after commander's killing. An explosion sparked a fire, while authorities had not confirmed its cause or casualty…",
+      "link": "https://timesofindia.indiatimes.com/world/middle-east/eisenkot-promises-firm-action-israel-on-alert-after-violent-protests-in-tel-aviv/articleshow/137095216.cms",
+      "published": "2026-12-28T02:51+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137095459,imgsize-69625.cms",
       "tags": [],
-      "also_covered_by": [],
-      "score": 117.69
+      "also_covered_by": [
+        "The Guardian"
+      ],
+      "score": 130.9
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
-      "description": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid police Minnesota police arrested a 32-year-old man on Saturday accused of fatally shooting a 19-year-old man during a road rage confrontation days before Christmas – along with the suspect’s…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
-      "published": "2026-12-27T19:29+00:00",
-      "image": "https://i.guim.co.uk/img/media/4e83cdc508fed32d3d9ef356bc08917e081c7983/339_0_2941_2353/master/2941.jpg?width=140&quality=85&auto=format&fit=max&s=35ef2bfbb98e8f56dd1a847b7976401b",
+      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "description": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email , free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "published": "2026-12-28T06:14+00:00",
+      "image": "https://i.guim.co.uk/img/media/38da24db7a0db6d05a4b004ae8be91713ad31a49/502_0_5016_4013/master/5016.jpg?width=140&quality=85&auto=format&fit=max&s=314b001d1ee5e84b26e1e4a059fee973",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.35
+      "score": 117.63
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
+      "description": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news It was a year of thrilling sightings in the parks and gardens of the UK, from hummingbird hawk-moths to black-crowned night herons . But the heat and storms of 2026 also caused huge…",
+      "link": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
+      "published": "2026-12-28T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/590687f6e9f4638123dc677a9a7f7b9f791ae5bf/164_0_1707_1366/master/1707.jpg?width=140&quality=85&auto=format&fit=max&s=bdf1d2d82d0289b24297b92745837c71",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.3
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Arizona sisters challenge brother's secret transfer of family land to himself and wife",
-      "description": "Two Arizona sisters have had their lawsuit over 4.48 acres of family land revived. Their brother transferred the property to himself and his wife in 2005. The sisters said they discovered the transaction after his death in 2021. An appeals court said a jury must examine whether they should have…",
-      "link": "https://timesofindia.indiatimes.com/world/us/two-arizona-sisters-trusted-their-brother-with-4-48-acres-owned-by-the-family-company-after-he-died-they-learned-he-had-signed-it-over-to-himself-and-his-wife-in-2005-and-judges-have-now-revived-their-case/articleshow/137074627.cms",
-      "published": "2026-12-27T19:29+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137074783,imgsize-143230.cms",
+      "title": "Illinois man sought $4,800 after tree branch wrecked his AC, but survey showed the tree was on his own land",
+      "description": "After an oak branch damaged his air conditioner in May 2022, Cook sued neighbor Paul Raley, alleging negligence. A survey placed the tree on Cook’s property, and the trial court accepted that finding. Illinois appellate judges affirmed, concluding Raley had no duty to care for a tree on Cook’s…",
+      "link": "https://timesofindia.indiatimes.com/world/us/an-illinois-man-said-a-branch-from-his-neighbours-tree-wrecked-his-air-conditioner-and-wanted-help-with-the-4800-replacement-a-surveyor-found-the-tree-stood-on-his-own-land-and-appeals-judges-have-upheld-his-defeat/articleshow/137079758.cms",
+      "published": "2026-12-28T05:40+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137080398,imgsize-2439461.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.34
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Former West Village gas station sells for record $136.25 million, interiors unfinished",
-      "description": "A townhouse at 775 Washington Street sold for $136.25 million, setting a Manhattan sale record. Before redevelopment, the site housed a Gulf station, a Rolls-Royce garage, and Barbuto restaurant. Winter Properties bought it for $89 million in 2018, preserving brick while adding glass. Interior work…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-west-village-building-that-was-once-a-gulf-gas-station-and-a-rolls-royce-garage-was-bought-for-89-million-in-2018-and-it-has-now-sold-for-136-25-million-a-manhattan-home-record-with-its-interiors-still-unfinished/articleshow/137075480.cms",
-      "published": "2026-12-27T19:27+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137075763,imgsize-120908.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.29
+      "score": 116.83
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-      "description": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual assault of a teen cheerleader jailed a 75-year-old man as the suspect in the case two days before Christmas, according to…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
-      "published": "2026-12-27T18:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/d3861cb325ece29118a2a5fba00e6fb1555b860f/0_123_1806_1445/master/1806.jpg?width=140&quality=85&auto=format&fit=max&s=8072d0c4a997b49e8e8674fa79823a02",
+      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+      "description": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email , free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+      "published": "2026-12-28T05:03+00:00",
+      "image": "https://i.guim.co.uk/img/media/1eba36fe1929361c90668a7f36d77ac54d921e32/61_0_1149_919/master/1149.jpg?width=140&quality=85&auto=format&fit=max&s=df4755f222e32bafa3a5b19e92b8d1bd",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.34
+      "score": 115.98
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Man charged with racially aggravated criminal damage over incidents at east London mosque",
-      "description": "Vasile Batiu, 40, was arrested on 24 December in connection with two incidents at Hasanah Centre, Stratford A man has been charged with two counts of racially aggravated criminal damage in connection with two separate incidents at an east London mosque. Worshippers had been praying inside the…",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
-      "published": "2026-12-27T18:34+00:00",
-      "image": "https://i.guim.co.uk/img/media/07bebece894a549c89f2c1cab1c41a23293dac1b/591_0_8858_7087/master/8858.jpg?width=140&quality=85&auto=format&fit=max&s=51acd7f51584b20c098d84092b2bdabd",
+      "title": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
+      "description": "Exclusive: Matilda Davis’s family campaign for change after she told professionals she was struggling before killing herself England’s 100,000 social workers will have mandatory suicide prevention training under plans being considered by ministers after the death of an “inspirational” parent-carer…",
+      "link": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
+      "published": "2026-12-28T05:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/2a2e54652dda7d4e76b8d285578969051c5430f4/1082_843_2865_2292/master/2865.png?width=140&quality=85&auto=format&fit=max&s=d44d81f82944d8fa601b278007ebfe63",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.07
+      "score": 115.9
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+      "description": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger…",
+      "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+      "published": "2026-12-28T05:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.9
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Le Monde (English)",
-      "title": "US lawmakers warn against launching Cuba military action",
-      "description": "For weeks, US media reports have suggested Donald Trump could order an operation to oust the communist Cuban government, amid a buildup of US military assets in the region.",
-      "link": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
-      "published": "2026-12-27T18:32+00:00",
-      "image": "https://img.lemde.fr/2026/12/26/33/0/1066/533/644/322/60/0/a1228a8_ftp-1-hhirifl0siss-2026-12-26t055813z-1807321151-rc2bfpacf8z6-rtrmadp-3-usa-defence-cuba.JPG",
+      "title": "France grapples with decline as its social model frays",
+      "description": "'The Fear of French Decline' (1/10). From deindustrialization to declining education performance and record debt and government instability, numerous indicators have fueled deep pessimism about the state of France. This context is having a major impact on the 2027 presidential election campaign.",
+      "link": "https://www.lemonde.fr/en/france/article/2026/12/28/france-grapples-with-decline-as-its-social-model-frays_6814447_7.html",
+      "published": "2026-12-28T04:31+00:00",
+      "image": "https://img.lemde.fr/2026/12/23/248/0/4724/2362/644/322/60/0/7dc32b9_upload-1-k8klpicr0sxl-mmagnin-meeting-melenchon-65.jpg",
       "tags": [],
-      "also_covered_by": [
-        "Republic World"
-      ],
-      "score": 105.02
+      "also_covered_by": [],
+      "score": 115.22
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "The Guardian",
-      "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
-      "description": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms Donald Trump’ s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting that he fears sacrificing his own credibility…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
-      "published": "2026-12-27T20:34+00:00",
-      "image": "https://i.guim.co.uk/img/media/0da67b932702c459cce0bdf0f74eb3ca305df3d2/492_0_4916_3933/master/4916.jpg?width=140&quality=85&auto=format&fit=max&s=5be64bf61bba7b8da42b2296ad454400",
+      "source": "Le Monde (English)",
+      "title": "Trump says he won't sign chip export control bill, but will allow it to become law",
+      "description": "Despite Trump's refusal to sign the bill, a move known as a 'pocket veto,' the legislation is set to become law on January 2 as Congressional lawmakers intend to hold brief sessions through the end of 2026.",
+      "link": "https://www.lemonde.fr/en/international/article/2026/12/28/trump-says-he-won-t-sign-chip-export-control-bill-but-will-allow-it-to-become-law_6814448_4.html",
+      "published": "2026-12-28T04:32+00:00",
+      "image": "https://img.lemde.fr/2026/12/25/456/0/5456/2728/644/322/60/0/634b077_ftp-1-777u211ta64r-2026-12-25t025257z-928232782-rc2mepagnjrs-rtrmadp-3-usa-trump.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.87
+      "score": 87.24
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Euronews",
+      "title": "Trump refuses to sign chip export controls but lets them become law",
+      "description": "Trump had indicated as recently as Thursday that he would sign it, and has not explained why he changed his mind.",
+      "link": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+      "published": "2026-12-28T05:39+00:00",
+      "image": "",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 80.82
+    },
+    {
+      "category": "Business",
+      "subregion": "India",
+      "source": "Times of India: Business",
+      "title": "India's IPO market hits record high in 2026; Rs 3.5 lakh crore pipeline for 2027",
+      "description": "India’s IPO market raised a record Rs 1.97 lakh crore through 138 mainboard issues in 2026, with domestic participation providing support. Jio and NSE raised Rs 52,782 crore, while fresh issues and shareholder sales contributed almost equally. SME offerings added Rs 9,946 crore, and listings…",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/indias-ipo-market-hits-record-high-in-2026-rs-3-5-lakh-crore-pipeline-for-2027/articleshow/137099369.cms",
+      "published": "2026-12-28T06:20+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137099465,imgsize-138328.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.78
+    },
+    {
+      "category": "Business",
+      "subregion": "India",
+      "source": "The Hindu: Business",
+      "title": "Stock markets down in early trade, dragged by banks, foreign fund outflows",
+      "description": "The 30-share BSE Sensex declined 194.69 points to 81,984.51 in early trade. The 50-share NSE Nifty was down 73.45 points to 25,206.95",
+      "link": "https://www.thehindu.com/business/Industry/stock-markets-down-in-early-trade-dragged-by-banks-foreign-fund-outflows/article71863952.ece",
+      "published": "2026-12-28T04:51+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/ie7wdz/article71863974.ece/alternates/LANDSCAPE_1200/iStock-1253811918%204.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.69
+    },
+    {
+      "category": "Business",
+      "subregion": "India",
+      "source": "Republic World: Business",
+      "title": "India's LPG Imports May Rise To 26.3 Million Tonnes By FY30: Report - Republic World",
+      "description": "India's LPG Imports May Rise To 26.3 Million Tonnes By FY30: Report Republic World",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcmUyNmp0TWk1Q0dlcWJNQzFYM2NFWTFRNGhTdmgzNl9FYXJEVnBMT1FLS3ZUb3dqQ3I3Mld6V3VELVZnaHMyTmhEYTJ5YUhBLVNVRS1OT183S082X2c5THhpYWJhTmw0Qjl0UXJINS1NTFZmSDQ5X3psVU1EQW5hTF9SdjQ1ZjgwemZiQnlIaXhfc0JzOEQtSWdwSVRGN0M0dDFDeDRMZ0x6Q3ZOM1VsLVJmR19paHkxWm1URVI2WdIBxAFBVV95cUxPc1pVTzZId1FaS1FJeXZGWWh4TXF0SmpYa3h5QVNTNy1ZUU5oNXQ2VDIyS2NZQTdPVTBIRGVNVHNjaC1Tc1l2dEU5Y3FIRTE0V09QYXpnMHIyaWVYVmc2Qk1yUXdpWWllT1BuaGdrLTlGNVVfXzN4T0c5OGZUOUVhbjNCUUpoRFdudDVoTWU2bmZCdTlzYnhaUGlmd0F2MnJycXFkZjlYa0wyVTdhVkpoT1hQWlM5OFFXMHI5bWNHT2tPR1BH?oc=5",
+      "published": "2026-12-28T04:04+00:00",
+      "image": "",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 106.59
     },
     {
       "category": "Business",
@@ -297,46 +331,33 @@
       "image": "https://i.guim.co.uk/img/media/668443d11c34124e01e2cd968ac43df9e64e7d4d/0_0_5906_4724/master/5906.jpg?width=140&quality=85&auto=format&fit=max&s=d6791f6fea05f3cf92543ddfbf9942be",
       "tags": [],
       "also_covered_by": [],
-      "score": 111.95
+      "score": 98.18
     },
     {
-      "category": "Business",
+      "category": "Technology",
       "subregion": "India",
-      "source": "Times of India: Business",
-      "title": "PM Modi asks states to frame district-level strategies to tap FTA opportunities",
-      "description": "Modi urged states to develop district-level export strategies, pursue new markets and target one trillion dollars. He also asked each state to raise one tourism destination to international standards, using India's global profile. Export facilitation desks and product diversification were…",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/pm-modi-asks-states-to-frame-district-level-strategies-to-tap-fta-opportunities/articleshow/137085639.cms",
-      "published": "2026-12-27T15:31+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137085674,imgsize-26910.cms",
+      "source": "The Hindu: Tech",
+      "title": "Axis Bank detects cybersecurity incident, shares slip 1%",
+      "description": "Saraswat Co-operative Bank also reports cyberattack, suspends digital operations",
+      "link": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+      "published": "2026-12-28T05:44+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/uhnoqk/article71862984.ece/alternates/LANDSCAPE_1200/2026-06-29T112255Z_863449192_RC2N3MAQ5ZJM_RTRMADP_3_AXIS-BANK-CFO.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 110.79
+      "score": 116.94
     },
     {
-      "category": "Business",
+      "category": "Technology",
       "subregion": "India",
-      "source": "The Hindu: Business",
-      "title": "Ambuja Cements gets GST orders involving ₹102 crore in tax & penalty; plans to file appeal",
-      "description": "Ambuja Cements said it has received an order from the Assistant Commissioner, State Tax (Audit), Ropar, Punjab, raising a tax demand of ₹68.85 crore, along with a penalty of ₹6.88 crore and interest of ₹21.23 crore",
-      "link": "https://www.thehindu.com/business/Industry/ambuja-cements-gets-gst-orders-involving-102-crore-in-tax-penalty-plans-to-file-appeal/article71860117.ece",
-      "published": "2026-12-26T17:42+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/39ud7h/article71860124.ece/alternates/LANDSCAPE_1200/Ambuja-Cements-G37GOE276.4.jpg.jpg",
+      "source": "Times of India: Tech",
+      "title": "Zerodha co-founder Nikhil Kamath has a prediction for Amazon, Flipkart; says the next decade of online sh - The Times of India",
+      "description": "Zerodha co-founder Nikhil Kamath has a prediction for Amazon, Flipkart; says the next decade of online sh The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPcWswdEVZQXUtZlZ2dW45Mjk1bGtVbzRKSnU3X2t1dVI4ZnpNblV3QUVZVTk1R2xmc3JEbE95OTBYVjdaekEyZHNlSGtOMDdGNy16X255cGs0Sm95UTh2ekhWYmNTbDk1UkpQQldxaWR3QUZfTW9GZURHN0QtNXd3bS14SjYyNkRzejVkdWhrODhzVW1FdFF1NWRBbXhRMXk3OWxjNjY1YlFYT2RaaUZzOVctTWZsaEVfNnI1d2o0cXZfQXZnSUktbjhyYmhUTjdCZ3JiTUJqYmstZkZXTEhQZkRWYVhYaE9uQWFGYWg3U29aOXYtTHZSUklhenFieUV1UnNjSTFra2hTYzhwYnpDQkdvYjZYR2gzSzBOSkNpb1RBMFJUT3B3V9IBrgJBVV95cUxQN0stUmNxRFJZRjJlMGpMT3k1UHZpZXZOQUZES3lSd3ZVc0U3WW51cW5aTXNFTzRNY19QS2w1dzBNUmhuQ0dic0p5QnlvU183Ulh6bjU2czJaeDBZV29qbmxkLWFWMm1oLWFKbHl1N29JZEtwd3NBWFBUZXpxRGkyTThaczhiZm5BMlFGc2t1OEJ2M29vU055ZmpQeWZJSlZBemZkUjRwOVhOVlNXNHY3cWhDOTIxZmNUanY0eWxWNEJpT0dpNEo0cTJtRHZzS24tYVAxVHA5dHBaazA0ZGk4OHdubTJqRW9ZTWt5VUU2OVAxZE96X3FKNFVCeS0xRVFrVzVGelJHcVp6amJ1UGJjOUVFd0JFLXZ0SWRYY25ianBvOEpNRC1oemJ1bW5kdw?oc=5",
+      "published": "2026-12-28T05:33+00:00",
+      "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 80.25
-    },
-    {
-      "category": "Business",
-      "subregion": "Global",
-      "source": "The Guardian: Business",
-      "title": "Britain’s safeguards against AI attacks are too weak | Letters",
-      "description": "Patrick Cosgrove , Stuart Harrington and Raj Parkash respond to articles on the growing risks of AI and cyber-attacks Your report ( Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown, 18 December ) focuses on the AI laboratories. But if such a disaster comes…",
-      "link": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
-      "published": "2026-12-27T16:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/a550c1d2cdc4bfc77b5cd171035d4c1d568066a5/516_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=0c58122295aa8c44b58f440e55ebe8bb",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 111.54
+      "score": 108.66
     },
     {
       "category": "Technology",
@@ -349,33 +370,7 @@
       "image": "https://image.theregister.com/?imageId=254867&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.32
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "Times of India: Tech",
-      "title": "Axis Bank discloses cybersecurity incident, read the bank's 'disclosure statement' to stock exchanges - The Times of India",
-      "description": "Axis Bank discloses cybersecurity incident, read the bank's 'disclosure statement' to stock exchanges The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNb2tkRXJRN0ZaLVBlaExjTWdXc0lfV3dWdVU4OUhoLXBHeHh5SHVYbWVKUlBjblJ5Zno2S0l1dGNialVWOC1maGstNzhGSUJPWm5YREpmaXpfWHNqV3ZYbHpUTzAtYncxS1h2M2ROV19FT285NnN6a1E1TFVwMjhaOW9vT0VzTUdFcmhmSTdMNDFwV3VsZ3pQeFVFcjVfbGtybmwzWThsSGZjUFdPenVOb2k1eWlUbjVVZWRralV5LWhoUUFueWstWERJTXQtTEQ0RVdIM3FDdm5TSHBaVjhRN1NKc3F1WjBpVTZTbnhnNUN1UlhuamJYdktqLUExTXRidEFVNEhaaERtXzVG0gGSAkFVX3lxTFBZa1IzUVpyb0JUaVFkaE1ZR3hJWXB3SE1DeFM0WGtXM1hIVmxsR1FqWlRtN1ljZExCcnl3R3J4Y3RkQjE0MlA3NGNYN1dqaGVyeUpfN0ZYblVyWmhTTHk2QmM4NUpORE1nSXdBa0dMUjFQUlhmTnNyYllBT2ZmMElWNDluQWlweF9HNjltbDVnNXY2dGZNMVlXa2V2Y2tpdXFEdEFnSGhvLURBTkR5T0Q4VVd0UUV3em16SHQ2OXVRT3pET3JlRzFreDljOHdmckNabkZxYjhnUVZ3UjZRNFQzRzMwRlh1dGhSWjBONFAwSzlkLUczaHZJVDRwZDBXVWN4MF9GU3EyX1hGblNnX05uVnc?oc=5",
-      "published": "2026-12-27T19:38+00:00",
-      "image": "",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 108.55
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "The Hindu: Tech",
-      "title": "How major smartphone brands weathered 2026 amid memory chip crunch",
-      "description": "While the broader smartphone market faced headwinds from rising memory prices and component costs, the foldable segment remained a relative bright spot in India",
-      "link": "https://www.thehindu.com/sci-tech/technology/how-major-smartphone-brands-weathered-2026-amid-memory-chip-crunch/article71851791.ece",
-      "published": "2026-12-25T04:01+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/xkwle/article71851773.ece/alternates/LANDSCAPE_1200/2026-09-18T042528Z_2141127689_RC2FLNANBG4N_RTRMADP_3_APPLE-CHINA.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 27.5
+      "score": 95.55
     },
     {
       "category": "Technology",
@@ -388,7 +383,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 25.08
+      "score": 11.31
     },
     {
       "category": "Science",
@@ -401,7 +396,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-sex-could-pro.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.53
+      "score": 103.76
     },
     {
       "category": "Science",
@@ -414,7 +409,7 @@
       "image": "https://static.toiimg.com/photo/msid-137055311,imgsize-149756.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.55
+      "score": 95.78
     },
     {
       "category": "Science",
@@ -427,63 +422,59 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.43
+      "score": 89.66
     },
     {
       "category": "Science",
       "subregion": "India",
       "source": "The Hindu: Science",
-      "title": "Now agentic AI can perform complex lab research, and maybe cheaper too",
-      "description": "On November 4, 2026, in the journal Nature, researchers from Shanghai Jiao Tong University presented their findings on an Agentic laboratory platform, “AutoDNA”. It is an artificial intelligence system with agents performing the function of humans who usually perform complex experiments",
-      "link": "https://www.thehindu.com/education/now-agentic-ai-can-perform-complex-lab-research-and-maybe-cheaper-too/article71692756.ece",
-      "published": "2026-12-26T07:56+00:00",
-      "image": "https://th-i.thgim.com/public/education/45ocrm/article71692854.ece/alternates/LANDSCAPE_1200/Screenshot%202026-11-12%20133639.png",
+      "title": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
+      "description": "Sending space probes to the outer planets and moons presents great challenges to space engineers, who must reckon with the consequences of years of travel rather than the months it usually takes to access, say, Mars. The long communication delays further complicate the task of keeping spacecraft…",
+      "link": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
+      "published": "2026-12-27T07:28+00:00",
+      "image": "https://th-i.thgim.com/public/sci-tech/science/p2q185/article71861493.ece/alternates/LANDSCAPE_1200/Valhalla_crater_on_Callisto.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 66.59
-    },
-    {
-      "category": "Music",
-      "subregion": "Trending",
-      "source": "NME Music",
-      "title": "Doja Cat surprise-releases 20-track collection of unreleased songs, ‘GIRLJUNK MIXTAPE’",
-      "description": "The mixtape features material from her last three album eras, with Mac DeMarco among the songwriting credits",
-      "link": "https://www.nme.com/news/music/doja-cat-surprise-releases-20-track-collection-unreleased-songs-girljunk-mixtape-3979925",
-      "published": "2026-12-27T08:27+00:00",
-      "image": "https://www.nme.com/wp-content/uploads/2026/12/doja_cat_2026.jpg",
-      "tags": [],
-      "also_covered_by": [
-        "Billboard"
-      ],
-      "score": 126.9
+      "score": 85.76
     },
     {
       "category": "Music",
       "subregion": "Trending",
       "source": "Billboard",
-      "title": "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
-      "description": "The Philadelphia rapper released the song alongside a Kid Art-directed video, three months after tensions between the pair resurfaced.",
-      "link": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583",
-      "published": "2026-12-27T08:11+00:00",
-      "image": "https://townsquare.media/site/812/files/2026/12/attachment-meek-mill-ak-47.jpg?format=natural",
+      "title": "Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video",
+      "description": "\"Berlin, Berlin. Out Now,\" Styles posted on social media Sunday (Dec. 27).",
+      "link": "https://www.billboard.com/music/music-news/harry-styles-berlin-berlin-video-1236413701",
+      "published": "2026-12-28T03:05+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/harry-styles-msg-30-nights-billboard-2026-bb14-elizabeth-renstrom-1-1200.jpg?w=237&h=147&crop=1",
       "tags": [],
-      "also_covered_by": [
-        "XXL Magazine"
-      ],
-      "score": 126.53
+      "also_covered_by": [],
+      "score": 121.23
     },
     {
       "category": "Music",
       "subregion": "Trending",
       "source": "Billboard",
-      "title": "Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell",
-      "description": "The elusive singer's latest release marks his first new music since 2021.",
-      "link": "https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590",
-      "published": "2026-12-27T17:58+00:00",
-      "image": "https://www.billboard.com/wp-content/uploads/2023/04/Frank-Ocean-2019-met-gala-billboard-1548.jpg?w=237&h=147&crop=1",
+      "title": "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
+      "description": "\"a hundred slides and words wouldn’t be nearly enough,\" Grande wrote alongside the pics.",
+      "link": "https://www.billboard.com/music/music-news/ariana-grande-ricky-alvarez-photo-slideshow-christmas-2026-1236413656",
+      "published": "2026-12-27T23:28+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/ariana-grande-eternal-sunshine-tour-film-1800.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 122.23
+      "score": 116.15
+    },
+    {
+      "category": "Music",
+      "subregion": "Trending",
+      "source": "Billboard",
+      "title": "Here’s Where to Watch 2026 Kennedy Center Honors Online for Free",
+      "description": "Stream the 49th annual gala on Dec. 27 — watch online free.",
+      "link": "https://www.billboard.com/culture/product-recommendations/kennedy-center-honors-2026-watch-cbs-online-free-1236412904",
+      "published": "2026-12-27T23:00+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.49
     },
     {
       "category": "Music",
@@ -496,7 +487,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 104.96
+      "score": 91.18
     },
     {
       "category": "Music",
@@ -511,67 +502,82 @@
         "New Release / Video"
       ],
       "also_covered_by": [],
-      "score": 88.63
+      "score": 74.86
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "ESPNcricinfo India",
-      "title": "'A rollercoaster ride' - Iyer on first year as full-time T20I captain",
-      "description": "Ishan Kishan, who was named the Player of the Series, finished with the most runs in T20Is this year",
-      "link": "https://www.cricinfo.com/ci/content/story/1568575.html?ex_cid=OTC-RSS",
-      "published": "2026-12-27T18:50+00:00",
-      "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427346.jpg",
+      "source": "Times of India: Cricket",
+      "title": "'Sooryavanshi doesn't care who you are': Shanaka on sharing IPL dressing room at RR",
+      "description": "Sri Lanka captain Dasun Shanaka praised teenager Vaibhav Sooryavanshi, recalling his six off Jofra Archer at an IPL practice. Sooryavanshi blasted 66 from 25 balls as India reached 259/6 and sealed a 3-0 sweep. Shanaka said the on-field clash had not affected friendships, admitted Sri Lanka needed…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/he-doesnt-care-who-you-are-what-dasun-shanaka-witnessed-while-sharing-ipl-dressing-room-with-vaibhav-sooryavanshi/articleshow/137098458.cms",
+      "published": "2026-12-28T06:08+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137099162,imgsize-192060.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 115.43
+      "score": 117.49
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "ESPNcricinfo India",
-      "title": "Sooryavanshi pips Shanaka as India survive Sixer Shower and whitewash Sri Lanka",
-      "description": "Pune produced 39 sixes and 501 runs in 40 overs, and gave both teams an explosive end to 2026",
-      "link": "https://www.cricinfo.com/ci/content/story/1568570.html?ex_cid=OTC-RSS",
-      "published": "2026-12-27T18:10+00:00",
-      "image": "http://p.imgci.com/db/PICTURES/CMS/427300/427324.jpg",
+      "source": "Times of India: Cricket",
+      "title": "29 wins in a year: Team India sets new T20I record after 3-0 Sri Lanka sweep",
+      "description": "India's 29 victories in 2026 put them at the top of the list of most T20I wins by a full-member team in a calendar year. They had held the previous record with 28 wins in 2022. Pakistan are next on the list with 21 wins in 2025 and 20 in 2021. India's win-loss ratio of 2.416 in 2026 is lower than…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/29-wins-in-a-year-team-india-sets-new-t20i-record-after-3-0-sri-lanka-sweep/articleshow/137097754.cms",
+      "published": "2026-12-28T05:18+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137098024,imgsize-69193.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 114.51
+      "score": 116.34
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Punjab end long wait for senior women’s national hockey crown",
-      "description": "It was a remarkable turnaround for Punjab, who had spent much of the opening half defending against an Odisha side that created several clear opportunities.",
-      "link": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/punjab-end-long-wait-for-senior-womens-national-hockey-crown/articleshow/137089117.cms",
-      "published": "2026-12-27T17:58+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137089159,imgsize-222610.cms",
+      "title": "'Mama, mama': The difficult goodbyes Simran Sharma hopes will lead to Paralympic gold",
+      "description": "After winning bronze at the 2024 Paris Paralympics and two gold medals in the 100m and 200m T12 events at the 2026 Asian Para Games, Simran Sharma has set her sights on gold at the Los Angeles 2028 Paralympics. She opens up about the sacrifices of balancing motherhood and elite sport, her daily…",
+      "link": "https://timesofindia.indiatimes.com/sports/more-sports/athletics/mama-mama-the-difficult-goodbyes-simran-sharma-hopes-will-lead-to-paralympic-gold/articleshow/137095747.cms",
+      "published": "2026-12-28T03:15+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137095764,imgsize-43876.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 114.23
+      "score": 113.46
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "World Rapid C'ship: Arjuni, Pragg share lead; Humpy makes remarkable comeback",
-      "description": "India’s Arjun Erigaisi and Rameshbabu Praggnanandhaa remain firmly in contention at the World Rapid Chess Championship, with seven points each after nine rounds. The two are among six players tied at the top of the Open standings, led by Azerbaijan’s Khagan Ahmad on tiebreaks. In the women’s event…",
-      "link": "https://timesofindia.indiatimes.com/sports/chess/world-rapid-chess-championship-arjun-erigaisi-praggnanandhaa-share-lead-koneru-humpy-makes-remarkable-comeback/articleshow/137086492.cms",
-      "published": "2026-12-27T16:50+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137086711,imgsize-133879.cms",
+      "title": "From Messi-Ronaldo to Yamal-Mbappe: Football's next great rivalry takes shape",
+      "description": "Fans weigh Messi and Ronaldo’s rivalry against their pursuit of 1,000 goals, though Messi’s trophies seem to have settled the debate. Spain’s Yamal claimed the 2026 World Cup, while Mbappé reached a final and scored 22 goals. Barcelona and Real Madrid lead the Champions League and may meet in its…",
+      "link": "https://timesofindia.indiatimes.com/sports/football/top-stories/from-messi-ronaldo-to-yamal-mbappe-footballs-next-great-rivalry-takes-shape/articleshow/137095374.cms",
+      "published": "2026-12-28T02:49+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137095406,imgsize-101564.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 112.64
+      "score": 112.85
+    },
+    {
+      "category": "Sports",
+      "subregion": "World",
+      "source": "Al Jazeera Sports",
+      "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late - Al Jazeera",
+      "description": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbnBndWlBVkl2UFo5ZHRxSUdaeDNZQlBKaW1RckZwSVVsRUZxempQX2FhVXdKRmI0NmM2bkRtaHduckJnRnJuZGgtTmNBaWZlMGx2NHAySHhvNHgzWTdfNjZrQktTQXVBams2Q0ZoRWd3S05UQkdFeDNPZnFVZDFXSkJVaHlkSHoydTFiOEkxQnhTc1BaUTZTTjJkSVdVNVZCX1RiSHZvSlR5cjZWU00xVVRnNWhiWm_SAbwBQVVfeXFMT1c1M3I5allKd3F4R2hVVVBTcVFVZTRTQ0xwMTRpR292WklVS1BxM2dxV1hvQXp0ejZKX2J0V3BEMTFlYXdRd3V6SmFDY3pfU1g2aFM2Mlg5bG9sQlIzc085cWRacGN2V0x6YUxyLVFQNHRpT1o0TE1xcWxuclcwdTZ3dDVWZ0MwUm1MNlh5ckUydk1pSDVkVl8tTDJVRXJfa2VkcVJvWXJWc0xjSFotMFRZU0RKZmFDRjExNm0?oc=5",
+      "published": "2026-12-27T23:07+00:00",
+      "image": "",
+      "tags": [
+        "World Sport"
+      ],
+      "also_covered_by": [],
+      "score": 99.66
     },
     {
       "category": "Sports",
@@ -580,28 +586,13 @@
       "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone - Al Jazeera",
       "description": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS0s5RXdJZEJBWjJJMkkzekZNb096V25HMlJvUC1BY05kQ1NvUTFobmZLNHNYMi1EYkNjXzBka25JaGR5OWgyQTFIc1BMbGRzMEFTUERQdE9kYkpzYWVMbkRiSXh1eFB0bU1CVGlhNU8zd3J1dWhBVEMzZmRNaDg3bjh1c00tREltcWtCRENCenI1VFhSaGpYMy1zTWtYSlhCdW1KWGtGRjF5OHk4Q09SM2l0STMzZmNhZl9r0gHAAUFVX3lxTE9rV3ZBcDk0Q1h3OEVYTV9mNmJMcjE5eE5sdnB4dC1zSF9PNUllZE9lMUlNcTVucFdUV1JDN09EMFFnaGpzbUJOcjN4dFMxOUFrSjlkUWhxOXJMY2E3b1p2ei1xZWZORkppOFBMZDNXTnRIbWRRLWJaczQ5MzBXYVBxeDJLOENTNXhMTU1tU1k2VUhtVzhEVEc4V3VEUjRxMjFLNm1SMVRKQmxpY0U2VERVb1ZDVUY4UV9pX1RNMEJfMA?oc=5",
-      "published": "2026-12-27T19:16+00:00",
+      "published": "2026-12-27T19:18+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 108.06
-    },
-    {
-      "category": "Sports",
-      "subregion": "World",
-      "source": "Al Jazeera Sports",
-      "title": "Manchester United vs Nottingham Forest LIVE: Premier League - Al Jazeera - Al Jazeera",
-      "description": "Manchester United vs Nottingham Forest LIVE: Premier League - Al Jazeera Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb2ZieVF5R2pJTkJJYVJpWEl1RVBRZ2dFMHRqWHZlQ0I2b0lzN1piSTVYMmlUU1p5MC03c3FaLTZGVGF3RTVETHJEXzNOak1Tc3c5UGhmMFU5QWNBbnFaWlR3MGRpbXcxNVhSZHMwM3g3SlVmTXVnM3B3M29qUHJVaGJtVTVqdk1kS3dUMEZpd25EVDU3MXNPbE8yNjhud1F3TUFpa0F2NkZUcnN5RjZVSEh6U1BmZHUtNGNNdjN6OFphZm9T?oc=5",
-      "published": "2026-12-27T15:01+00:00",
-      "image": "",
-      "tags": [
-        "World Sport"
-      ],
-      "also_covered_by": [],
-      "score": 102.1
+      "score": 94.33
     }
   ]
 }
