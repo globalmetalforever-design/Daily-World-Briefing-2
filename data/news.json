@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:00:12+00:00",
+  "updated_at": "2026-12-29T02:57:25+00:00",
   "edition_date": "2026-12-29",
   "feed_stats": {
     "total": 46,
@@ -20,6 +20,19 @@
     {
       "category": "India",
       "subregion": "Karnataka",
+      "source": "The Hindu: Karnataka",
+      "title": "Karnataka CM seeks appointment with PM Modi for all-party delegation on drought",
+      "description": "D.K. Shivakumar also invites Leader of the Opposition in the Legislative Assembly R. Ashok to join the delegation in the interest of the State",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-seeks-pm-modis-appointment-for-all-party-delegation-on-drought-invites-lop-ashok/article71864312.ece",
+      "published": "2026-12-28T20:00+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/ecoehc/article71864452.ece/alternates/LANDSCAPE_1200/PTI11_13_2026_000277B.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 130.27
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
       "source": "Times of India: Hubballi",
       "title": "Minister flags alleged Rs 4L job racket, demands statewide probe",
       "description": "Minister KS Basavanthappa claims pourakarmika job aspirants are being forced to pay hefty sums, while MLA Samarth Shamanur flags alleged irregularities in appointments from a single family",
@@ -28,7 +41,7 @@
       "image": "https://static.toiimg.com/photo/msid-137118104,imgsize-537571.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.62
+      "score": 127.48
     },
     {
       "category": "India",
@@ -41,98 +54,46 @@
       "image": "https://static.toiimg.com/photo/msid-137118034,imgsize-283460.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.55
+      "score": 127.41
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: National",
-      "title": "Tamil Nadu all-party meeting, chaired by CM Vijay, adopts resolution against Mekedatu",
-      "description": "Speaking at the meeting, DMK leader Udhayanidhi said: “Let us remain firm in our stand that there should be no talks with Karnataka.”",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-all-party-meeting-mekedatu-dam-cm-vijay-chennai/article71864177.ece",
-      "published": "2026-12-28T16:47+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/f2h8up/article71864219.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-28%20120745.png",
+      "source": "Times of India: Bengaluru",
+      "title": "Will new year bring good news for Bengaluru’s Ejipura flyover users?",
+      "description": "After Years Of Delays, Contractor Claims 95% Work Complete, With Finishing Works Pending",
+      "link": "https://timesofindia.indiatimes.com/city/bengaluru/will-new-year-bring-good-news-for-bengalurus-ejipura-flyover-users/articleshow/137120196.cms",
+      "published": "2026-12-29T00:17+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137120195,imgsize-574356.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.91
+      "score": 114.26
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "BMTC bus driver ends life at Dasanapura depot",
-      "description": "Preliminary suspicions suggest that Harish may have taken the extreme step allegedly due to harassment by senior officials",
-      "link": "https://www.thehindu.com/news/national/karnataka/bmtc-bus-driver-ends-life-at-dasanapura-depot/article71864871.ece",
-      "published": "2026-12-28T15:14+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/azqb5/article71865915.ece/alternates/LANDSCAPE_1200/ALL_4873.JPG",
+      "source": "Times of India: Bengaluru",
+      "title": "Hidden charges, false health claims in focus as Karnataka plans consumer watchdog",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/city/bengaluru/hidden-charges-false-health-claims-in-focus-as-karnataka-plans-consumer-watchdog/articleshow/137120356.cms",
+      "published": "2026-12-29T00:22+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137120354,imgsize-18423.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 112.74
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Bengaluru",
-      "title": "Bengaluru Business Corridor: Tenders for 78% of project invited; land acquisition remains a hurdle",
-      "description": "The tendering process is expected to be completed by the end of January, with work orders expected to be issued in the third week of February 2027",
-      "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-business-corridor-tenders-for-78-of-project-invited-land-acquisition-remains-a-hurdle/article71865139.ece",
-      "published": "2026-12-28T15:12+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/hxmr4v/article71865906.ece/alternates/LANDSCAPE_1200/_KMK0468.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 112.68
+      "score": 104.37
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Congress flags Madras HC judge’s remarks on reservation, seeks CJI’s intervention",
-      "description": "AICC general secretary K.C. Venugopal expresses hope that steps will be taken to curb such statements which he says could damage the credibility of the judicial system",
-      "link": "https://www.thehindu.com/news/national/congress-writes-to-cji-flags-madras-hc-judges-remarks-on-reservation/article71862608.ece",
-      "published": "2026-12-28T18:40+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/h2w9it/article71862755.ece/alternates/LANDSCAPE_1200/20261222771L.jpg",
+      "title": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
+      "description": "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a police investigation and the BJP to suspend him from the party’s primary membership. Leaders across the political aisle…",
+      "link": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece",
+      "published": "2026-12-28T22:59+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/867bs5/article71865667.ece/alternates/LANDSCAPE_1200/80693_28_12_2026_18_17_44_1_KJAYAKUMAR3.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.55
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "TVK, Congress MLAs submit petition to Speaker against Udhayanidhi Stalin",
-      "description": "The petition alleges breach of privilege by Udhayanidhi Stalin over his remarks against Tharahai Cuthbert",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/tvk-congress-mlas-submit-petition-to-speaker-against-udhayanidhi-stalin/article71866455.ece",
-      "published": "2026-12-28T18:31+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/fewz36/article71866491.ece/alternates/LANDSCAPE_1200/DSC_8676.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 139.34
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Winter Session of Parliament Day 5 LIVE: Rahul Gandhi accuses Modi government of attacking Adivasi rights; Rajya Sabha passes Railways (Amendment) Bill",
-      "description": "Speaking during the Lok Sabha discussion on tribal rights, Rahul Gandhi said the term 'Adivasi' recognised them as the original inhabitants of the country, while the use of 'Vanvasi' diminished that identity",
-      "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-      "published": "2026-12-28T18:11+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/pm3j4z/article71866412.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000544B.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 138.86
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Adivasis are angry throughout the country, say JMM and Bharat Adivasi Party in Lok Sabha",
-      "description": "No matter which government is in power, Scheduled Tribe communities across the country face one injustice after another, they say",
-      "link": "https://www.thehindu.com/news/national/adivasis-are-angry-throughout-the-country-say-jmm-and-bharat-adivasi-party-in-lok-sabha/article71866309.ece",
-      "published": "2026-12-28T18:10+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/wmmhr7/article71866468.ece/alternates/LANDSCAPE_1200/20261228755L.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 138.84
+      "score": 134.44
     },
     {
       "category": "India",
@@ -141,184 +102,223 @@
       "title": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
       "description": "Parliamentary Affairs Minister Kiren Rijiju accuses Congress of neglecting tribals during its 60 years in power; Opposition amplifies concerns of Chhattisgarh protesters, such as displacement, land rights",
       "link": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
-      "published": "2026-12-28T18:01+00:00",
+      "published": "2026-12-28T21:46+00:00",
       "image": "https://th-i.thgim.com/public/incoming/jhiwxj/article71864949.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000505B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.64
+      "score": 132.75
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Four soldiers feared dead in Kashmir avalanches",
+      "description": "Lieutenant Governor reviews situation and orders all possible assistance in Kupwara",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/soldiers-feared-dead-in-kashmir-avalanches/article71866177.ece",
+      "published": "2026-12-28T21:43+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/ylp3ub/article71866389.ece/alternates/LANDSCAPE_1200/TH27-Peerzada-KGBCH05R23.3.jpg.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 132.67
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Rahul Gandhi insulted tribals by calling them ‘vanvasi’, says Minister Jual Oram",
+      "description": "Taking a swipe at the leader of the opposition, Mr. Oram challenged him to disclose his ‘gotra‘ and caste, arguing that tribal communities had distinct customs and traditions, including the prohibition on marriage within the same ‘gotra’",
+      "link": "https://www.thehindu.com/news/national/rahul-gandhi-insulted-tribals-by-calling-them-vanvasi-says-minister-jual-oram/article71866560.ece",
+      "published": "2026-12-28T21:35+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/8dyxht/article71866536.ece/alternates/LANDSCAPE_1200/Screenshot%202491.png",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 132.48
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Bihar CM Samrat Choudhary to hold his first ever ‘Cabinet meeting’ out of Patna on December 30, 2026",
+      "description": "Mr. Choudhary will chair the meeting at the ‘Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex’ in Vaishali at 12:30 pm, a Cabinet Secretariat Department’s notification said.",
+      "link": "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-to-hold-his-first-ever-cabinet-meeting-out-of-patna-on-december-30-2026/article71865749.ece",
+      "published": "2026-12-28T20:11+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/7pmrmo/article71866550.ece/alternates/LANDSCAPE_1200/PTI12_27_2026_000175B.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 130.52
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+      "description": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+      "published": "2026-12-29T02:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/b3cfbc8850353cd6bf4cb839a88c2a9c2fd9c241/642_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=7184d171b1466168c1effee31f3f14c2",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.6
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Arizona couple's prenup barred alimony; court cancels $6,754 monthly payment order",
-      "description": "An Arizona appeals court has cancelled a $6,754 monthly spousal maintenance order against a man whose prenuptial agreement barred such payments. His former wife must now establish how much support she needs to avoid public assistance. The case has been sent back to the lower court for a fresh…",
-      "link": "https://timesofindia.indiatimes.com/world/us/an-arizona-couple-signed-a-prenup-that-ruled-out-spousal-support-when-they-split-14-years-later-a-judge-still-told-the-husband-to-pay-6754-a-month-and-appeals-judges-have-now-cancelled-that-temporary-order/articleshow/137081785.cms",
-      "published": "2026-12-28T18:28+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137082153,imgsize-129748.cms",
+      "title": "Massachusetts woman who stayed in foreclosed house loses fight against city's takeover",
+      "description": "The Massachusetts Appeals Court has upheld Marlborough's decision to take over Edythe Capestany's house over $117,411.33 in unpaid property taxes. Capestany continued living in the property after a bank bought it through foreclosure in 2012. However, the bank remained the registered owner. The…",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-massachusetts-woman-stayed-in-her-house-after-a-banks-foreclosure-sale-but-the-bank-that-held-the-title-left-the-property-taxes-unpaid-appeals-judges-have-now-upheld-the-citys-right-to-take-it-over-a-117411-bill/articleshow/137100662.cms",
+      "published": "2026-12-29T02:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137101150,imgsize-103894.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.25
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Pennsylvania man's estate denied company insurance claim after he died helping crash victim",
-      "description": "A court rejected Baclit’s estate’s request for additional insurance coverage after he died while helping another driver at a crash scene. He had received $415,000 from three insurers and sought benefits under his trucking company’s commercial auto policy. The court found the policy covered the…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-pennsylvania-man-stopped-to-help-a-driver-who-had-crashed-in-2021-and-died-after-falling-from-a-bridge-his-estate-received-415000-but-the-states-top-court-has-rejected-a-claim-on-his-companys-auto-insurance/articleshow/137119885.cms",
-      "published": "2026-12-28T18:23+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137119965,imgsize-1317247.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 117.14
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Quote of the day by Neil deGrasse Tyson: \"If you want to assert a truth, first make sure it's not just an opinion that…\"",
-      "description": "Neil deGrasse Tyson's quote urges readers to distinguish verifiable truths from opinions shaped by personal desires. The article explains confirmation bias, describing how people notice evidence supporting existing beliefs and overlook contradictory information. It offers examples from workplaces…",
-      "link": "https://timesofindia.indiatimes.com/science/quote-of-the-day-by-neil-degrasse-tyson-if-you-want-to-assert-a-truth-first-make-sure-its-not-just-an-opinion-that-a-lesson-in-questioning-our-own-beliefs/articleshow/137119781.cms",
-      "published": "2026-12-28T18:21+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137119914,imgsize-114204.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 117.09
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Minnesota man wins end to $5,500 monthly alimony and $500,000 life insurance obligation after income falls",
-      "description": "Minnesota’s appeals court upheld the end of Theodore Permuth’s spousal support payments to his former wife, Angelika. After Theodore’s income declined, the court found that both former spouses’ finances had changed. It confirmed payments would stop after 2024 and removed a $500,000 life insurance…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-minnesota-man-was-ordered-to-pay-his-ex-wife-5500-a-month-after-their-20-year-marriage-ended-in-2014-his-income-later-fell-and-judges-have-now-upheld-the-end-of-alimony-and-a-500000-life-insurance-obligation/articleshow/137116701.cms",
-      "published": "2026-12-28T18:16+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137119818,imgsize-1631574.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.97
+      "score": 117.38
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Le Monde (English)",
-      "title": "Anti-Kremlin activist Pavel Krisevitch (temporarily) moves his political performances to Paris",
-      "description": "Jailed in Russia for his protest stunts against Vladimir Putin's regime, the 26-year-old artist has found refuge in Paris and turned the French capital into his new stage.",
-      "link": "https://www.lemonde.fr/en/m-le-mag/article/2026/12/28/anti-kremlin-activist-pavel-krisevitch-temporarily-moves-his-political-performances-to-paris_6814876_117.html",
-      "published": "2026-12-28T18:00+00:00",
-      "image": "https://img.lemde.fr/2026/12/10/285/0/1000/500/644/322/60/0/a9d6554_ftp-1-gaiu6mfkvutn-455067-3559508.jpg",
+      "title": "In Baden-Württemberg, Chinese robots challenge German mechanical engineering",
+      "description": "Chinese company Estun has set up shop in the premises vacated by Bosch in Schwäbisch Gmünd, reflecting a major shift. In 2026, for the first time, Germany is set to import more industrial machinery from China than it exports, according to projections.",
+      "link": "https://www.lemonde.fr/en/economy/article/2026/12/29/in-baden-wurttemberg-chinese-robots-challenge-german-mechanical-engineering_6815107_19.html",
+      "published": "2026-12-29T01:53+00:00",
+      "image": "https://img.lemde.fr/2026/12/25/667/0/4000/2000/644/322/60/0/ae914c7_upload-1-sjmlah8r4ct4-abaca-944243-002.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.6
+      "score": 116.51
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Virginia zoo welcomes birth of baby pygmy hippo",
-      "description": "Male calf that has yet to be named was born on 21 December at the Metro Richmond zoo and weighed in at 13lb A baby pygmy hippo was born at the Metro Richmond zoo in Virginia just days before Christmas, the zoo announced. Revealing the birth just a few days ago, the zoo said the male calf was born…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
-      "published": "2026-12-28T17:52+00:00",
-      "image": "https://i.guim.co.uk/img/media/d3eafcfd6b1efc7b1a6d41537f3f00ad6c01c638/212_0_1117_894/master/1117.jpg?width=140&quality=85&auto=format&fit=max&s=874659b8407334094cac1ac8eb38c5a9",
+      "title": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
+      "description": "NSW police locate body of man believed to be 31-year-old player AFL working with club and relevant authorities to support family Warning: This article contains references to an Indigenous Australian who has died A man’s body has been found in the search for AFL player Jarman Impey, who had been…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "published": "2026-12-29T01:35+00:00",
+      "image": "https://i.guim.co.uk/img/media/93d708fee27cd65db11ca6642566fee0a27c4295/550_0_2784_2228/master/2784.jpg?width=140&quality=85&auto=format&fit=max&s=1a6fab5e45340022cf39a2ea4be4c9e0",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.43
+      "score": 116.09
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-      "description": "Notice to kick off process reportedly expected as early as Tuesday after efforts to find viable offer for retailer fail The budget retail chain Poundstretcher is said to be considering calling in administrators, in a move that would threaten more than 3,000 jobs. Directors of the retailer, which is…",
-      "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-      "published": "2026-12-28T17:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/3523308c7677b1792f54d2146bc1f1e8ab342db6/1341_0_6726_5381/master/6726.jpg?width=140&quality=85&auto=format&fit=max&s=4aa17544849c93cee46c81c8f2289e6f",
+      "title": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
+      "description": "Dallas man Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by an out-of-control jetski at Altona beach Get our breaking news email , free app or daily news podcast A 66-year-old man who was killed alongside a 16-year-old girl by an out-of-control jetski at a Melbourne…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+      "published": "2026-12-29T01:33+00:00",
+      "image": "https://i.guim.co.uk/img/media/781395062b01e74cb27b371445b1cb63b079fa3f/481_0_4794_3837/master/4794.jpg?width=140&quality=85&auto=format&fit=max&s=90a0f01b1c8ccc0187c9598026c51781",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.29
+      "score": 116.03
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
+      "description": "Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states Follow our Australia politics live blog for latest updates Victoria and South Australia are preparing for a day of catastrophic fire danger on…",
+      "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "published": "2026-12-29T00:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/26b7c32483f8d0bd8e2e12ab518e289469ab0907/824_74_3946_3159/master/3946.jpg?width=140&quality=85&auto=format&fit=max&s=53d54177472a31c0ff8bdfb69afbb38d",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 114.81
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Colorado woman’s 17-month marriage dispute returns to court after $150,000 asset allegations",
-      "description": "Colorado's appeals court has sent Safiye Turkmen's divorce case back to district court after overturning rulings on property division and maintenance following a 17-month marriage. Turkmen alleged her husband concealed or disposed of belongings worth more than $150,000, and raised concerns about…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-colorado-woman-ended-a-17-month-marriage-and-alleged-her-husband-had-given-away-more-than-150000-in-a-vehicle-and-luxury-goods-appeals-judges-have-now-overturned-the-property-division-and-alimony-rulings/articleshow/137118140.cms",
-      "published": "2026-12-28T17:33+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137118656,imgsize-1459064.cms",
+      "title": "Man's final Facebook post helps him find brother missing for over 50 years",
+      "description": "For decades, Allen Vasquez searched for his younger brother Tim Neumann, who was separated from the family when he was six months old. A final Christmas appeal on Facebook led to contact from Neumann's former foster sister. The brothers reunited in January and have now celebrated their first…",
+      "link": "https://timesofindia.indiatimes.com/world/us/nebraska-man-posted-the-same-christmas-wish-on-facebook-for-years-to-find-his-lost-brother-and-planned-to-give-up-after-one-last-try-then-a-message-led-to-him-and-they-have-now-shared-a-first-christmas-in-over-50-years/articleshow/137104281.cms",
+      "published": "2026-12-29T00:29+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137104670,imgsize-2288442.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.99
+      "score": 114.54
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Le Monde (English)",
+      "title": "In Côte d'Ivoire, the world's leading cocoa producer, climate change threatens the future of chocolate",
+      "description": "Facing increasingly unpredictable weather and viruses that devastate part of their plantations, cocoa farmers are struggling to adapt. But without concrete support from the government, they fear a drastic drop in harvests.",
+      "link": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/29/in-cote-d-ivoire-the-world-s-leading-cocoa-producer-climate-change-threatens-the-future-of-chocolate_6815041_124.html",
+      "published": "2026-12-29T00:14+00:00",
+      "image": "https://img.lemde.fr/2026/12/09/61/0/5500/2750/644/322/60/0/7ae965d_ftp-1-rqfr93ydqulp-2026-12-09t083814z-1052271909-rc2f6nahyusn-rtrmadp-3-cocoa-ivorycoast-forecast.JPG",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 114.19
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Trump Cuba strike: Everyone wants to know if JD Vance, who was in Ohio and not at Mar-a-Lago, backed overnight strikes; Trump says 'I don't want to talk about that'",
-      "description": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
-      "link": "https://timesofindia.indiatimes.com/world/us/trump-cuba-strike-everyone-wants-to-know-if-jd-vance-who-was-in-ohio-and-not-at-mar-a-lago-backed-overnight-strikes-trump-says-i-dont-want-to-talk-about-that/articleshow/137118775.cms",
-      "published": "2026-12-28T17:40+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137118850,imgsize-51358.cms",
+      "title": "California gurdwara shooting: One succumbs to injuries, five hurt; police rules out religious bias",
+      "description": "A shooting at Gurudwara Sri Guru Hargobind Sahibji in French Camp, California, left one man dead and five others injured on Sunday. Police said an altercation had occurred earlier, and the person detained in connection with the incident has since been released. Investigators reported finding no…",
+      "link": "https://timesofindia.indiatimes.com/world/us/california-gurdwara-shooting-one-succumbs-to-injuries-five-hurt-police-rules-out-religious-bias/articleshow/137124859.cms",
+      "published": "2026-12-29T00:49+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137124989,imgsize-67552.cms",
       "tags": [],
-      "also_covered_by": [
-        "Al Jazeera"
-      ],
-      "score": 106.13
+      "also_covered_by": [],
+      "score": 87.02
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "Euronews",
-      "title": "Crowds in Miami's Little Havana celebrate US military strikes on Cuba",
-      "description": "Hundreds in Miami’s Little Havana celebrated US strikes on Cuba, backing Donald Trump and calling for freedom as Havana condemned the attack.",
-      "link": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba",
-      "published": "2026-12-28T14:54+00:00",
-      "image": "",
+      "source": "Le Monde (English)",
+      "title": "US strikes on Cuba further disrupt global air traffic",
+      "description": "The world's leading aviation authorities barred commercial flights from Cuban airspace on Monday morning due to the risk of missile fire and anti-aircraft defenses. This disrupted air routes across the Caribbean and deepened the crisis facing Cuba's civil aviation sector.",
+      "link": "https://www.lemonde.fr/en/economy/article/2026/12/29/us-strikes-on-cuba-further-disrupt-global-air-traffic_6815074_19.html",
+      "published": "2026-12-29T00:46+00:00",
+      "image": "https://img.lemde.fr/2026/12/24/308/0/6851/3425/644/322/60/0/08545ba_ftp-1-rhosqs0um3ra-afp-e3db3qd.jpg",
       "tags": [],
-      "also_covered_by": [
-        "Al Jazeera"
-      ],
-      "score": 94.26
+      "also_covered_by": [],
+      "score": 86.96
     },
     {
       "category": "Business",
       "subregion": "India",
       "source": "The Hindu: Business",
-      "title": "Kandla port signs 30-year pact with Essar for ₹2,276-crore cargo terminal",
-      "description": "The project will be developed under the Public-Private Partnership (PPP) model on a Build-Operate-Transfer (BOT) basis, and is expected to augment the port’s cargo-handling capacity by 18.33 million metric tonnes per annum (MMTPA)",
-      "link": "https://www.thehindu.com/business/kandla-port-signs-30-year-pact-with-essar-for-2276-crore-cargo-terminal/article71865771.ece",
-      "published": "2026-12-28T17:59+00:00",
-      "image": "https://th-i.thgim.com/public/news/national/mmcrq1/article71866452.ece/alternates/LANDSCAPE_1200/iStock-1195466149.jpg",
+      "title": "SpiceJet will not shut down: CMD Ajay Singh",
+      "description": "He said the airline had received just ₹150 crore of ₹1,500 crore in announced government support, and urged employees to press for the balance",
+      "link": "https://www.thehindu.com/business/Industry/spicejet-cmd-rules-out-shutdown/article71865806.ece",
+      "published": "2026-12-29T00:59+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/wutnuk/article71866557.ece/alternates/LANDSCAPE_1200/2025-09-05T113733Z_978847399_RC2781A21AEG_RTRMADP_3_SPICEJET-RESULTS.JPG",
       "tags": [],
-      "also_covered_by": [],
-      "score": 116.59
-    },
-    {
-      "category": "Business",
-      "subregion": "Global",
-      "source": "The Guardian: Business",
-      "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
-      "description": "Moves follows Treasury decision to lift tax on free ‘innovative treatments’, as UK seeks pharma investment The drug company Bayer has said it will start accepting new patients again on a scheme to give free early access to medicines, after the government removed VAT charges following lobbying from…",
-      "link": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
-      "published": "2026-12-28T14:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/42977a9712a4be149140a8f88cbe7a9f132f8fce/993_446_4603_3682/master/4603.jpg?width=140&quality=85&auto=format&fit=max&s=d13a9216f679da2744b50ff6add97084",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 111.53
+      "also_covered_by": [
+        "Times of India: Business"
+      ],
+      "score": 133.25
     },
     {
       "category": "Business",
       "subregion": "India",
       "source": "Times of India: Business",
-      "title": "Divorced daughter denied father's pension; why High Court ruled in her favour",
-      "description": "A government servant retired as Principal of a college. His daughter got married in April 2008. The man died in January 2012, following which his wife began receiving the family pension. However, after her death in February 2014, their daughter was not granted the pension. Seeking to claim her late…",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/divorced-daughter-seeks-fathers-family-pension-after-both-parents-die-but-authorities-reject-her-claim-madhya-pradesh-high-court-rules-in-her-favour-saying-pension-rules-cannot-irrationally-exclude-divorced-daughters-from-definition-of-family-but-she-has-to-prove-dependency/articleshow/137100720.cms",
-      "published": "2026-12-28T11:27+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137101635,imgsize-586153.cms",
+      "title": "Industrial growth slows to 13-month low of 2.8%",
+      "description": "Some economists said that the shifting of the festive season calendar in 2026 as compared to 2025 resulted in high growth in October and low growth in November",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/industrial-growth-slows-to-13-month-low-of-2-8/articleshow/137123993.cms",
+      "published": "2026-12-28T22:41+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137124012,imgsize-85976.cms",
+      "tags": [],
+      "also_covered_by": [
+        "The Hindu: Business"
+      ],
+      "score": 130.03
+    },
+    {
+      "category": "Business",
+      "subregion": "Global",
+      "source": "The Guardian: Business",
+      "title": "New immigration rules are a threat to Britain’s economy | Letters",
+      "description": "Dr Andi Hoxhaj says deterring international talent will impact Andy Burnham’s 10-year plan for economic growth and innovation Andy Burnham cannot promise a 10-year plan for economic growth, AI sovereignty and industrial renewal while introducing immigration rules that risk undermining the talent…",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/28/new-immigration-rules-are-a-threat-to-britains-economy",
+      "published": "2026-12-28T17:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/99fd8ab94a8d91856f256db5f52c5ea0f98e7c0d/566_0_5859_4688/master/5859.jpg?width=140&quality=85&auto=format&fit=max&s=0694aa8af58c35a76cc041bee2b515d5",
       "tags": [],
       "also_covered_by": [],
-      "score": 107.43
+      "score": 104.17
     },
     {
       "category": "Business",
@@ -331,48 +331,46 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.76
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "The Hindu: Tech",
-      "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-      "description": "A Dutch court has ordered an immediate ban on the sale of Meta glasses in the Netherlands, citing privacy concerns",
-      "link": "https://www.thehindu.com/sci-tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/article71864387.ece",
-      "published": "2026-12-28T09:25+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/89kzj2/article71864404.ece/alternates/LANDSCAPE_1200/2026-10-02T145854Z_1782833753_RC26H3AWM0ZE_RTRMADP_3_NETHERLANDS-META-SMART-GLASSES.JPG",
-      "tags": [],
-      "also_covered_by": [
-        "The Register"
-      ],
-      "score": 122.58
+      "score": 92.63
     },
     {
       "category": "Technology",
       "subregion": "Global",
       "source": "The Register",
-      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-      "description": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg",
-      "link": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-      "published": "2026-12-28T14:01+00:00",
-      "image": "https://image.theregister.com/?imageId=5318372&width=800",
+      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+      "description": "How many ineligible services fit on the head of a pin?",
+      "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+      "published": "2026-12-29T01:28+00:00",
+      "image": "https://image.theregister.com/?imageId=5318539&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 111.02
+      "score": 115.93
     },
     {
       "category": "Technology",
       "subregion": "India",
       "source": "Times of India: Tech",
-      "title": "Unix launches Brio wireless earbuds with up to 48 hours of playback at Rs 999: All details - The Times of India",
-      "description": "Unix launches Brio wireless earbuds with up to 48 hours of playback at Rs 999: All details The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZDlrdkU5UzA3dWdnd1VfdVU3SGlibGJPTlFwQkpjbnVXSFJtQUpDWEdxRExRYlJSaWNKWGVqMlhlZmM1S1Y5cXlQQXpQbnMxbnV2Rkt2dVB5Yl92Xzg0UWxJeENYNzdWRUZZNDhDdEZyelJTTnFHeFNBR3JkMUUydVA1eTFnUDBFdUZUVTB6SUV2bWZ4SW0wT3hhNm5ERHRyQlNkbmw1ajZDLUFtMTJCcmJWU2JRUFN0dW1NZ0VsZlFIekZPa3NFVk9qMUk2UV9pQjh6Wm1ZV3BrYWNYblIwaGNZNThvcUowUFlsNk1QZWtKcUJBWWdfa01jOTbSAYICQVVfeXFMTndTSlVFUGdEMGZjTTFIemlsSHI3RHFITG1MR05VUDZJTFR0QmdlVWlWU0F5bDlaWmdpMFBDaU1lN2RjTFBtUkw1YjFVS0FWcjZjQ0loOGt1OXp0NnU2SkZ4SEZsRjhvTmlZdjRLb21XQTc4eHpZQ3hDMGNydlVwV1RJOU1sR0pyYnhzTGN6Wlg2YmlLOEJtS2VINzlSOXFTWnM3ZzhQbjhuZFVTcnVrVm52Y3BrRm9ER214UnJuTW1SdTFHYmV5bk1sN0RhemNUY0tSNXlGR0xMdW5xQXhESTU3Q0VmRFpEcDJpMktjamdpS3pfMzhoLWFucEJTM0hEdHhn?oc=5",
-      "published": "2026-12-28T18:21+00:00",
+      "title": "Google's former CEO Eric Schmidt says he got frightened by the 'non-stop answer' that a Chinese AI model - The Times of India",
+      "description": "Google's former CEO Eric Schmidt says he got frightened by the 'non-stop answer' that a Chinese AI model The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPX2ZTN2d4ODBsVGs0WlA1Z2lvd3prc2piTk01SHpwWnB2dEFlU00xLWhCTlVVck5XZnhBOXdxb0dyQUs5aHVGV0U4TllQWWdCS3FKMjNlZ2dnbU52RF9oMVlpeXMtUzJDU3FiQklzNWZQWGNscTFCeWFYSkE2UE50aTg1d01hSEtDMHVRX1VGTnlXMnVBcHAybHF4RWxwOERkNEVldlFRUk02LTNsYXU0OTI5RS1QSjIwLXhyLVl6TnItTF9ZMmM1ZUxqeXJLdzhhMFFydTg4UE1ISlg5VlI1aGt0WVFlRlA3WkRLNHhaMEVENEZoaG5EalRaZ3VYXzNLU3dncUVtZ09jN2t4SEkzRWZGV0h3YkRuVGJCYkdudGtPRnFYdmJvcXFxclJZY3htUHBNYzFGWFhYQjk3ODg0VXJWSGJ2QdIBywJBVV95cUxOTGlmZXEydkJDTDRzRDRqT0JJbTBrN2gySEYyNUxYRUdtc3lBRXpDaTZwaDBIX1U2Mm9KZlduSk1CbmVoSEhEcFpoT3Z0Ym9xZ2Z4MnZ1aHFoYlptMm50MlRoMlFtN1otVkNIT1A5OG9nel95MWdCQ0lPb0h3MW50eGFBRzR2ejlLRTVCdFJKN2lkbEllRkd2TElRM0U4VXQ4VVhwbUlBVFlzbkdGaTdzemVHNkI1Q2o1NGswajVOdDg4el8yTWZlLURaVWd5Y1puQ210dTI0M1l2OUhFYzhKWllLa0cwMk1oYl84Z0FpOGhMSjZWUHdfRnNXUHpUSVpERDhGRE9Oa1JNU2lYTFNGQUVFbnZYR0l2SWVXVjZTRkdmd2dJWjVoaFlSSm9Icl9NTEgtSi1DRHRXTjhLbzRMQmZ6Wld5UjhCbll3?oc=5",
+      "published": "2026-12-29T02:38+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.09
+      "score": 109.55
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "The Hindu: Tech",
+      "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+      "description": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific attack could have been prevented",
+      "link": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+      "published": "2026-12-28T15:02+00:00",
+      "image": "https://th-i.thgim.com/public/sci-tech/science/trud6i/article71851280.ece/alternates/LANDSCAPE_1200/rupixen-Q59HmzK38eQ-unsplash.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 101.31
     },
     {
       "category": "Technology",
@@ -385,33 +383,46 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 70.88
+      "score": 59.75
+    },
+    {
+      "category": "Science",
+      "subregion": "India",
+      "source": "Times of India: Science",
+      "title": "Charlie's Release: Turtle returns to ocean; rehabilitation aids recovery",
+      "description": "After months of treatment, Charlie returned to the Atlantic at Key West on December 21. Tumours had damaged the turtle’s eyesight and prevented him from diving after rescuers found him offshore. Surgery and six months of rehabilitation at a hospital helped prepare Charlie for release, with staff…",
+      "link": "https://timesofindia.indiatimes.com/science/wildlife/a-young-green-turtle-found-floating-off-the-florida-keys-in-june-could-not-dive-and-had-tumors-blocking-his-sight-six-months-of-treatment-later-he-returned-to-the-ocean-as-children-cheered-from-the-beach/articleshow/137021515.cms",
+      "published": "2026-12-29T02:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137021671,imgsize-195136.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.38
     },
     {
       "category": "Science",
       "subregion": "Global",
       "source": "Phys.org",
-      "title": "Color by numbers: A simple formula predicts how dyes absorb light",
-      "description": "From the green of leaves to the red of blood, color is everywhere in nature. Yet designing new dyes with exactly the right color still relies heavily on trial and error. Now, a researcher from Japan has developed a simple formula that predicts how a family of dyes absorbs light, which could make…",
-      "link": "https://phys.org/news/2026-12-simple-formula-dyes-absorb.html",
-      "published": "2026-12-28T18:40+00:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/color-by-numbers-a-sim.jpg",
+      "title": "AI models boost early warning of grasshopper plagues",
+      "description": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing early-warning models.",
+      "link": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "published": "2026-12-29T02:20+00:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-models-boost-early.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.53
+      "score": 117.13
     },
     {
       "category": "Science",
       "subregion": "India",
       "source": "The Hindu: Science",
-      "title": "Gaganyaan mission: ISRO conducts environ tests for Orbital Module",
-      "description": "These tests confirm the integrated functioning of all systems under the various environmental conditions encountered during the launch and on-orbit phases",
-      "link": "https://www.thehindu.com/sci-tech/science/gaganyaan-mission-isro-conducts-environ-tests-for-orbital-module/article71865354.ece",
-      "published": "2026-12-28T13:46+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/a0bqrt/article71865395.ece/alternates/LANDSCAPE_1200/PTI12_16_2026_000245B.jpg",
+      "title": "A rooftop sunbath opens a window into the secret life of light",
+      "description": "The nature of light was one of the biggest puzzles of physics as scientists went back and forth between the wave and particle pictures before ending up with the wave-particle duality; now, scientists are playing with the quantum properties of photons in one of the frontiers of modern-day physics",
+      "link": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
+      "published": "2026-12-28T17:24+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/yqoflk/article71866088.ece/alternates/LANDSCAPE_1200/iStock-1296359207.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 110.69
+      "score": 104.64
     },
     {
       "category": "Science",
@@ -424,61 +435,61 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 107.05
-    },
-    {
-      "category": "Science",
-      "subregion": "India",
-      "source": "Times of India: Science",
-      "title": "Bear cub Valkyrie recovers from severe burns after rescue in British Columbia",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/science/wildlife/a-black-bear-cub-named-valkyrie-survived-severe-burns-and-frostbite-after-being-found-buried-in-snow-in-british-columbia-she-was-recovering-at-a-wildlife-shelter-and-was-expected-to-return-to-the-wild-in-june-2026/articleshow/137103927.cms",
-      "published": "2026-12-28T15:00+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137104108,imgsize-263001.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 102.4
+      "score": 95.92
     },
     {
       "category": "Music",
       "subregion": "Trending",
       "source": "Billboard",
-      "title": "Greg Roberts, Founding Drummer For Mick Jones’ Post-Clash Band Big Audio Dynamite Dies at 70",
-      "description": "Roberts' other band, Dreadzone, announced that he'd died following a \"brief illness.\"",
-      "link": "https://www.billboard.com/music/rock/greg-roberts-death-founding-drummer-big-audio-dynamite-dies-1236413729",
-      "published": "2026-12-28T15:29+00:00",
-      "image": "https://www.nme.com/wp-content/uploads/2026/12/greg_roberts_rip.jpg",
+      "title": "How to Make a Vision Board for 2027: The Best Pictures, Quotes & Books to Manifest Your Goals for the New Year",
+      "description": "Whether you need ideas, inspiration or a list of supplies, consider this your guide to creating a vision board worthy of displaying.",
+      "link": "https://www.billboard.com/culture/product-recommendations/how-to-make-a-vision-board-1235575874",
+      "published": "2026-12-29T01:59+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2024/01/2027-vision-board-book.jpg?w=942&h=623&crop=1",
       "tags": [],
-      "also_covered_by": [
-        "NME Music"
+      "also_covered_by": [],
+      "score": 124.65
+    },
+    {
+      "category": "Music",
+      "subregion": "Trending",
+      "source": "Billboard",
+      "title": "Miley Cyrus Spends Christmas With Maxx Morando, Billy Ray Cyrus & Elizabeth Hurley",
+      "description": "Hurley shared pictures from the family's holiday celebrations on Instagram.",
+      "link": "https://www.billboard.com/music/pop/miley-cyrus-christmas-billy-ray-cyrus-elizabeth-hurley-1236414223",
+      "published": "2026-12-28T23:11+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/2268065928-e1796755534658.jpg?w=237&h=147&crop=1",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 120.73
+    },
+    {
+      "category": "Music",
+      "subregion": "Trending",
+      "source": "Billboard",
+      "title": "Billboard’s Music Industry Events Calendar",
+      "description": "A complete rundown of the most important events across the music business.",
+      "link": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences",
+      "published": "2026-12-28T22:55+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2021/09/London-Skyline-2020-billboard-1548-1631033399.jpg?w=237&h=147&crop=1",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 120.34
+    },
+    {
+      "category": "Music",
+      "subregion": "Power Metal",
+      "source": "Power Metal Bands",
+      "title": "SABATON Live At Wacken Open Air 2026; Pro-Shot \"Great War\" Video Footage Released - BraveWords",
+      "description": "SABATON Live At Wacken Open Air 2026; Pro-Shot \"Great War\" Video Footage Released BraveWords",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGNWUmN2bHZtOGJrUnlOT1psajdPMzk3Y0htTkJDSm5ZQUgyeDZQSmZianFWVzJuaXp1NC1YVjFNbmJrMEkyMGMzelloUXZHX0N3T0RJRmxVRkZrejBRNE9WZzNOSVlVVGFfYUFfRVRILWw1VV9STU54bmEwdFV6S2FRMzZLM2tiWnpzdU1CemtBMS1HRUNqTGlsOGJEQjZ0VDdiNlNoYllOMms?oc=5",
+      "published": "2026-12-28T19:11+00:00",
+      "image": "",
+      "tags": [
+        "Concert / Tour"
       ],
-      "score": 139.08
-    },
-    {
-      "category": "Music",
-      "subregion": "Trending",
-      "source": "Billboard",
-      "title": "Mariah Carey’s ‘Christmas’ Is No. 1 on Hot 100 for 26th Week Amid Record Blizzard of Holiday Hits",
-      "description": "Led by “All I Want for Christmas Is You,” carols claim the chart's top 49 spots.",
-      "link": "https://www.billboard.com/lists/mariah-carey-all-i-want-for-christmas-tops-hot-100-26-weeks",
-      "published": "2026-12-28T17:50+00:00",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/11/olivia-rodrigo-take-me-home-4-christmas-behind-the-scenes-billboard-1800.jpg?w=237&h=147&crop=1",
-      "tags": [],
       "also_covered_by": [],
-      "score": 124.38
-    },
-    {
-      "category": "Music",
-      "subregion": "Trending",
-      "source": "XXL Magazine",
-      "title": "50 Cent Announces New Floyd Mayweather Documentary",
-      "description": "The announcement arrives just weeks after the boxer filed a lawsuit against 50. Continue reading…",
-      "link": "https://www.xxlmag.com/50-cent-floyd-mayweather-documentary",
-      "published": "2026-12-28T17:43+00:00",
-      "image": "https://townsquare.media/site/812/files/2026/12/attachment-50-cent-mayweather-doc.jpg?format=natural",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 124.21
+      "score": 99.12
     },
     {
       "category": "Music",
@@ -491,22 +502,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 73.69
-    },
-    {
-      "category": "Music",
-      "subregion": "Power Metal",
-      "source": "Power Metal Bands",
-      "title": "Helloween’s Kai Hansen Takes A Mustang Through Hell In “Welcome To Life” Lyric Video - That Eric Alper",
-      "description": "Helloween’s Kai Hansen Takes A Mustang Through Hell In “Welcome To Life” Lyric Video That Eric Alper",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT2tEYkliazdzWWM3N2Vab2ItTUV5amZ4alB0clJhNFg0UWtmVHdWYm0tako5NElWeXN0VW1hSjRabHFlbVdEYkdFNzVmWmFXXzBGLW5KbHpOVmNMNm9JVmdYVEFIdGxiZ2pDZnZKWHhiWXpQSEdDLWh1bm5rQXV3VFY3VTJJODF3VXltVXEta1NEWml2d0d2YXRlNXNGWlE2YWxTenNwRGRzYnprVGRLdXpEckNiOGV0MW95Rkw3dm4?oc=5",
-      "published": "2026-12-26T22:15+00:00",
-      "image": "",
-      "tags": [
-        "New Release / Video"
-      ],
-      "also_covered_by": [],
-      "score": 57.36
+      "score": 62.55
     },
     {
       "category": "Sports",
@@ -521,24 +517,24 @@
         "Cricket"
       ],
       "also_covered_by": [
-        "Times of India: Sports"
+        "Times of India: Cricket"
       ],
-      "score": 133.57
+      "score": 122.43
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "Times of India: Sports",
-      "title": "'The dream continues...': Yashasvi shares heartfelt B'day post with throwback pics",
-      "description": "On his 25th birthday, Yashasvi Jaiswal looked back on a cricketing journey that has taken him from junior matches to the international stage. A photo montage captured his progress through state cricket and the IPL, while he thanked supporters for the new chapter. The BCCI celebrated his 2024 T20…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/the-dream-continues-yashasvi-jaiswal-shares-heartfelt-birthday-post-with-career-throwback-pictures/articleshow/137116342.cms",
-      "published": "2026-12-28T16:21+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137116433,imgsize-378340.cms",
+      "source": "Times of India: Cricket",
+      "title": "'I was collateral damage': Bhogle on Gambhir's 'never ever held a bat' dig",
+      "description": "Speaking on the RCB Podcast, Bhogle said he was surprised to see himself being portrayed on social media as someone who was against Gambhir, with whom he has shared a relationship for nearly two decades.",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-collateral-damage-harsha-bhogle-responds-to-gautam-gambhirs-indirect-never-ever-held-a-bat-dig/articleshow/137117217.cms",
+      "published": "2026-12-29T01:30+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137117521,imgsize-116032.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 114.29
+      "score": 115.96
     },
     {
       "category": "Sports",
@@ -553,7 +549,7 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 115.97
+      "score": 104.84
     },
     {
       "category": "Sports",
@@ -568,37 +564,37 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 115.6
+      "score": 104.47
     },
     {
       "category": "Sports",
       "subregion": "World",
       "source": "Al Jazeera Sports",
-      "title": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia - Al Jazeera",
-      "description": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPanZCRFBZdENUeVlPeFppS1Q3ZEJyUlhHekFmX1dKNkNkSk9YODZTcWd5QXo1SXJNU0lLQWNOa0FfZ3V5Z3Rpajg1ZFRDNklJQVFrUUdoRWFxdTg0M1VlZFNfZDl6YjVEbkVFVVBSaTJSQ21iS0tBcGlIRjJab0ZObHY3N2xXUUM1TWt5WmFlQWxBVkY3bFRkdWVRaXl3R2tWMG94eTU2YWR4ZmVpQVpOU2dueURvTDhlRmZKMNIBwgFBVV95cUxOMHNKUzFXYU9OdDcxZGw3MHpDb0ZPUVkwMXBzTVl0Wk9IUFlhTmhhU3ZnbHJPT2gyUEY0emQwVnRiTEY4UVdFYTJDOGNLR1NncW1iLS1yUGJBb2E1ODloRy12aTF3Uy1NN0FGS0NDUnVXb01hZ0FHTkRXX01jWG9sT0dFUG1rZTlhblVUdENfUUVjWUJGd2RGWkh3cEpoTFRmZXMxa04wZjhaWExkemJweHhVMUpHMUFrZ2RTUHhQaVUwdw?oc=5",
-      "published": "2026-12-28T13:21+00:00",
+      "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford? - Al Jazeera",
+      "description": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford? Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTNwdVA2QWFvd3pRUnFlZVVJU1FGMzNUZzhRaW1faDNmVjNDdTV1Q1I5Z0hYYmRHb1lMTTRmdHczMDhMM3A1Zy1YUFYwZUtGSzdBQWNwMk1xM2xDQkUxbW5QV29aZ09lOUJTc19FX2xrV2pXWnJvWkhCOV92UkZlOThqa1FUWmVqRjhROG5VSHF0dDdzUTYxeGpaSDItblo4bW5nd1c1NkV5VUFkV3pEatIBtgFBVV95cUxQeGpZZTZ2aXp6MEwxWXVFQ21sNVhfUkszRXhOalYyTGFYbWF0T2E3bEFVQkx3dlZfbkpTbTJSLXZCTjU3NWhZaFE3TjdrcnprT3NYTy01YlktOUthT2djTVNlRHkza0JBcnI1bVNiWXZ5NHpGZDZfZmhyM3JtYVZYWnowODFmYWdYWjVPeVdwejJocExvOGI2ZjU5YjBMZ0tjNDBXcVY1d3FZWS04V0FhdDhyTlg2dw?oc=5",
+      "published": "2026-12-28T20:43+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 102.09
+      "score": 101.29
     },
     {
       "category": "Sports",
       "subregion": "World",
       "source": "Al Jazeera Sports",
-      "title": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers - Al Jazeera",
-      "description": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmh4b1RzRnRpQ2NELXBrcFJ6U0RCSE4zLVREUXgzN0NFZ1YxT25YUHpQaGM4QXFwWWhEVUlham5nTlFWaHhuenNCR3ZGeHQ1aUY0ZUMtdm1BdWlMNWI1c2NoMWIxeHhnc1JReks2Z2NhcXBsNkpLS2xIZW5ZdzVmbURISDl6S1RhZ1RlRkJKOGk1WEhpYkpRYzB1VFU1WjR1elFSTTdETDctSTZEc1hUZU5rck9LSk3SAbwBQVVfeXFMTXhUSGgyVW1WcDNINHNIOF9PZ1p5RGZzUFpWb1JIS0pMV2RuODRWTjVJcjhhYzZ5blR5VVAwSkVtenJBX0ZsTXhUZkpzeXBpVzRLVUpaRFdqU1hDOGZHSExReGFEN1NFWDV4QTloQ0Y5clVPRldhbjJIUkRwOTdSYjNFeWhIb1ptMUZCODJENi0wQWxQLVB2NGFWamFvZmdfMW4teG00aHRqZHJrQzVCb2t5SVZoTlN2d1JRTkg?oc=5",
-      "published": "2026-12-28T11:37+00:00",
+      "title": "- Al Jazeera",
+      "description": "Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcm9abFNkVUZuQ2tHOEEyUjdHcU5VeUp5WVZkNjVLVElsdm1VYXpORFdGOTdLMDdCdTBNZUw4cDZTaU5hRlNVeGFKbkstNDNZQmFFc016S2hsMUhKZ1BtWU1IZ3ZETHFLbWRqeHllU29aQlBDVWRXZUQ3WXljU0RqZmVFNkVCUWhsS0ZUcG9oZXM2NW00Wlozd0kzNUstOGM3ci1KdTBVT3RoQU1XRjZIcS1sQnk2aTFqaE9tRGVDb2pSdm9KZFpGQURB?oc=5",
+      "published": "2026-12-28T21:10+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 99.67
+      "score": 91.91
     }
   ]
 }
