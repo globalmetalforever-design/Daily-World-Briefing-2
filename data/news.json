@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:57:25+00:00",
+  "updated_at": "2026-12-29T07:33:24+00:00",
   "edition_date": "2026-12-29",
   "feed_stats": {
     "total": 46,
@@ -21,6 +21,32 @@
       "category": "India",
       "subregion": "Karnataka",
       "source": "The Hindu: Karnataka",
+      "title": "Karnataka scraps nearly 18,000 vehicles; over 13,000 privately owned and 4,821 government vehicles",
+      "description": "Karnataka has scrapped 17,932 vehicles since 2023-24, including 13,111 private and 4,821 government vehicles. However, the State has only three operational Registered Vehicle Scrapping Facilities and three Automated Testing Stations, according to a Union government reply in the Rajya Sabha",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-scraps-nearly-18000-vehicles-over-13000-privately-owned-and-4821-government-vehicles/article71865810.ece",
+      "published": "2026-12-29T03:55+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/mx16su/article71866123.ece/alternates/LANDSCAPE_1200/Old_Vehicle_02.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 134.91
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: Karnataka",
+      "title": "Karnataka Chief Minister rules out release of water for irrigation",
+      "description": "He said the government was also concerned about conserving groundwater and would not permit the drilling of new borewells except for drinking water purposes",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
+      "published": "2026-12-29T03:46+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/vwksaz/article71865399.ece/alternates/LANDSCAPE_1200/TH27-PTI-CongreGDDH07P2N.3.jpg.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 134.72
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: Karnataka",
       "title": "Karnataka CM seeks appointment with PM Modi for all-party delegation on drought",
       "description": "D.K. Shivakumar also invites Leader of the Opposition in the Legislative Assembly R. Ashok to join the delegation in the interest of the State",
       "link": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-seeks-pm-modis-appointment-for-all-party-delegation-on-drought-invites-lop-ashok/article71864312.ece",
@@ -28,269 +54,230 @@
       "image": "https://th-i.thgim.com/public/incoming/ecoehc/article71864452.ece/alternates/LANDSCAPE_1200/PTI11_13_2026_000277B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 130.27
+      "score": 123.83
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "Times of India: Hubballi",
-      "title": "Minister flags alleged Rs 4L job racket, demands statewide probe",
-      "description": "Minister KS Basavanthappa claims pourakarmika job aspirants are being forced to pay hefty sums, while MLA Samarth Shamanur flags alleged irregularities in appointments from a single family",
-      "link": "https://timesofindia.indiatimes.com/city/hubballi/minister-flags-alleged-rs-4l-job-racket-demands-statewide-probe/articleshow/137118107.cms",
-      "published": "2026-12-28T18:01+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137118104,imgsize-537571.cms",
+      "source": "Citizen Matters Bengaluru",
+      "title": "Why Karnataka’s new apartment law cannot legally convert housing societies",
+      "description": "Fabricated shares, legalised illegal floors, bypassed dissolution: the three flaws that make KAOMA's conversion unconstitutional.",
+      "link": "https://citizenmatters.in/karnataka-new-apartment-law-kaoma-kcsa-ksra-housing-societies",
+      "published": "2026-12-29T06:29+00:00",
+      "image": "https://images-citizenmatters.sgp1.digitaloceanspaces.com/wp-content/uploads-new/2026/12/bengaluru-apartment-KAOMA-conversion-DEC2026.avif",
       "tags": [],
       "also_covered_by": [],
-      "score": 127.48
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "Times of India: Hubballi",
-      "title": "Minister Satish Jarkiholi appreciates students’ science models at state-level conference",
-      "description": "Minister Satish Jarkiholi visited the exhibition of science models and research projects in Belagavi on Monday evening",
-      "link": "https://timesofindia.indiatimes.com/city/hubballi/minister-satish-jarkiholi-appreciates-students-science-models-at-state-level-conference/articleshow/137118036.cms",
-      "published": "2026-12-28T17:58+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137118034,imgsize-283460.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 127.41
+      "score": 116.5
     },
     {
       "category": "India",
       "subregion": "Karnataka",
       "source": "Times of India: Bengaluru",
-      "title": "Will new year bring good news for Bengaluru’s Ejipura flyover users?",
-      "description": "After Years Of Delays, Contractor Claims 95% Work Complete, With Finishing Works Pending",
-      "link": "https://timesofindia.indiatimes.com/city/bengaluru/will-new-year-bring-good-news-for-bengalurus-ejipura-flyover-users/articleshow/137120196.cms",
-      "published": "2026-12-29T00:17+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137120195,imgsize-574356.cms",
+      "title": "RL Jalappa’s daughter-in-law arrested in Bengaluru after months on the run following conviction in Rs 45-lakh MBBS seat fraud involving promise of management-quota admission",
+      "description": "Bengaluru police arrested Nagaveni after she remained absconding following her conviction in a cheating case involving an MBBS seat. A Bengaluru special court sentenced her to five years in prison in July for criminal conspiracy and cheating. The case concerned a Rs 45-lakh management-quota seat…",
+      "link": "https://timesofindia.indiatimes.com/city/bengaluru/rl-jalappas-daughter-in-law-arrested-in-bengaluru-after-months-on-the-run-following-conviction-in-rs-45-lakh-mbbs-seat-fraud-involving-promise-of-management-quota-admission/articleshow/137128417.cms",
+      "published": "2026-12-29T05:17+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137128461,imgsize-654271.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.26
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "Times of India: Bengaluru",
-      "title": "Hidden charges, false health claims in focus as Karnataka plans consumer watchdog",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/city/bengaluru/hidden-charges-false-health-claims-in-focus-as-karnataka-plans-consumer-watchdog/articleshow/137120356.cms",
-      "published": "2026-12-29T00:22+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137120354,imgsize-18423.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 104.37
+      "score": 114.84
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
-      "description": "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a police investigation and the BJP to suspend him from the party’s primary membership. Leaders across the political aisle…",
-      "link": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece",
-      "published": "2026-12-28T22:59+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/867bs5/article71865667.ece/alternates/LANDSCAPE_1200/80693_28_12_2026_18_17_44_1_KJAYAKUMAR3.JPG",
+      "title": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
+      "description": "Deaths due to cyclones had dropped by 98%, while fatalities from heatwaves had declined from 2,040 in 2015 to 20 in 2025, Minister Nityanand Rai informed Parliament",
+      "link": "https://www.thehindu.com/news/national/disaster-preparedness-measures-led-to-sharp-decline-in-deaths-nityanand-rai/article71867735.ece",
+      "published": "2026-12-29T07:23+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/4uzyen/article71867833.ece/alternates/LANDSCAPE_1200/PTI12_29_2026_000080B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 134.44
+      "score": 139.78
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
-      "description": "Parliamentary Affairs Minister Kiren Rijiju accuses Congress of neglecting tribals during its 60 years in power; Opposition amplifies concerns of Chhattisgarh protesters, such as displacement, land rights",
-      "link": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
-      "published": "2026-12-28T21:46+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/jhiwxj/article71864949.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000505B.jpg",
+      "title": "Clashes erupt at CITU transport strike called to protest encounter of truck driver",
+      "description": "Protests witnessed across multiple districts of West Bengal; several injured in Left BJP clashes in Rampurhat",
+      "link": "https://www.thehindu.com/news/national/west-bengal/transport-services-begin-going-back-to-normal-in-west-bengal/article71867743.ece",
+      "published": "2026-12-29T07:17+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/38ko6h/article71867840.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000464B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 132.75
+      "score": 139.63
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Four soldiers feared dead in Kashmir avalanches",
-      "description": "Lieutenant Governor reviews situation and orders all possible assistance in Kupwara",
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/soldiers-feared-dead-in-kashmir-avalanches/article71866177.ece",
-      "published": "2026-12-28T21:43+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/ylp3ub/article71866389.ece/alternates/LANDSCAPE_1200/TH27-Peerzada-KGBCH05R23.3.jpg.jpg",
+      "title": "What is the points-based system for road violations proposed by Nitin Gadkari? | Explained",
+      "description": "Why the point based system and graded penalties? What are the fines proposed? What are some of the other key proposals of the Bill?",
+      "link": "https://www.thehindu.com/news/national/what-is-the-points-based-system-for-road-violations-proposed-by-nitin-gadkari-explained/article71867670.ece",
+      "published": "2026-12-29T07:10+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/mnk85n/article71867682.ece/alternates/LANDSCAPE_1200/Centre-moves-a-GT9H09BND.4.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 132.67
+      "score": 139.46
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Rahul Gandhi insulted tribals by calling them ‘vanvasi’, says Minister Jual Oram",
-      "description": "Taking a swipe at the leader of the opposition, Mr. Oram challenged him to disclose his ‘gotra‘ and caste, arguing that tribal communities had distinct customs and traditions, including the prohibition on marriage within the same ‘gotra’",
-      "link": "https://www.thehindu.com/news/national/rahul-gandhi-insulted-tribals-by-calling-them-vanvasi-says-minister-jual-oram/article71866560.ece",
-      "published": "2026-12-28T21:35+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/8dyxht/article71866536.ece/alternates/LANDSCAPE_1200/Screenshot%202491.png",
+      "title": "10 Bhopal Metro pillars to be rebuilt over alignment errors; Congress demands probe",
+      "description": "The pillars, found to be two to three inches off the designated alignment, were being demolished and rebuilt behind barricades erected around the construction sites, a metro official said",
+      "link": "https://www.thehindu.com/news/national/madhya-pradesh/10-bhopal-metro-pillars-to-be-rebuilt-over-alignment-errors-congress-demands-probe/article71867790.ece",
+      "published": "2026-12-29T07:02+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/sj72ut/article71867804.ece/alternates/LANDSCAPE_1200/20251219359L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 132.48
+      "score": 139.29
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Bihar CM Samrat Choudhary to hold his first ever ‘Cabinet meeting’ out of Patna on December 30, 2026",
-      "description": "Mr. Choudhary will chair the meeting at the ‘Buddha Samyak Darshan Museum-cum-Memorial Stupa Complex’ in Vaishali at 12:30 pm, a Cabinet Secretariat Department’s notification said.",
-      "link": "https://www.thehindu.com/news/national/bihar/bihar-cm-samrat-choudhary-to-hold-his-first-ever-cabinet-meeting-out-of-patna-on-december-30-2026/article71865749.ece",
-      "published": "2026-12-28T20:11+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/7pmrmo/article71866550.ece/alternates/LANDSCAPE_1200/PTI12_27_2026_000175B.jpg",
+      "title": "An Assembly siege: What triggered the protest by tribal groups in Chhattisgarh | Explained",
+      "description": "Sarva Adivasi Samaj alleged that according to information provided on the Mineral Department’s website, nearly all mines—including those for iron ore, bauxite, tin, and coal—have been handed over to private companies",
+      "link": "https://www.thehindu.com/news/national/chhattisgarh/an-assembly-siege-what-triggered-the-protest-by-tribal-groups-in-chhattisgarh-explained/article71856334.ece",
+      "published": "2026-12-29T06:46+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/mfdufu/article71856412.ece/alternates/LANDSCAPE_1200/20261215522L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 130.52
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
-      "description": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-      "published": "2026-12-29T02:40+00:00",
-      "image": "https://i.guim.co.uk/img/media/b3cfbc8850353cd6bf4cb839a88c2a9c2fd9c241/642_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=7184d171b1466168c1effee31f3f14c2",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 117.6
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Massachusetts woman who stayed in foreclosed house loses fight against city's takeover",
-      "description": "The Massachusetts Appeals Court has upheld Marlborough's decision to take over Edythe Capestany's house over $117,411.33 in unpaid property taxes. Capestany continued living in the property after a bank bought it through foreclosure in 2012. However, the bank remained the registered owner. The…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-massachusetts-woman-stayed-in-her-house-after-a-banks-foreclosure-sale-but-the-bank-that-held-the-title-left-the-property-taxes-unpaid-appeals-judges-have-now-upheld-the-citys-right-to-take-it-over-a-117411-bill/articleshow/137100662.cms",
-      "published": "2026-12-29T02:31+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137101150,imgsize-103894.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 117.38
+      "score": 138.9
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Le Monde (English)",
-      "title": "In Baden-Württemberg, Chinese robots challenge German mechanical engineering",
-      "description": "Chinese company Estun has set up shop in the premises vacated by Bosch in Schwäbisch Gmünd, reflecting a major shift. In 2026, for the first time, Germany is set to import more industrial machinery from China than it exports, according to projections.",
-      "link": "https://www.lemonde.fr/en/economy/article/2026/12/29/in-baden-wurttemberg-chinese-robots-challenge-german-mechanical-engineering_6815107_19.html",
-      "published": "2026-12-29T01:53+00:00",
-      "image": "https://img.lemde.fr/2026/12/25/667/0/4000/2000/644/322/60/0/ae914c7_upload-1-sjmlah8r4ct4-abaca-944243-002.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.51
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
-      "description": "NSW police locate body of man believed to be 31-year-old player AFL working with club and relevant authorities to support family Warning: This article contains references to an Indigenous Australian who has died A man’s body has been found in the search for AFL player Jarman Impey, who had been…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-      "published": "2026-12-29T01:35+00:00",
-      "image": "https://i.guim.co.uk/img/media/93d708fee27cd65db11ca6642566fee0a27c4295/550_0_2784_2228/master/2784.jpg?width=140&quality=85&auto=format&fit=max&s=1a6fab5e45340022cf39a2ea4be4c9e0",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.09
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
-      "description": "Dallas man Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by an out-of-control jetski at Altona beach Get our breaking news email , free app or daily news podcast A 66-year-old man who was killed alongside a 16-year-old girl by an out-of-control jetski at a Melbourne…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-      "published": "2026-12-29T01:33+00:00",
-      "image": "https://i.guim.co.uk/img/media/781395062b01e74cb27b371445b1cb63b079fa3f/481_0_4794_3837/master/4794.jpg?width=140&quality=85&auto=format&fit=max&s=90a0f01b1c8ccc0187c9598026c51781",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.03
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
-      "description": "Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states Follow our Australia politics live blog for latest updates Victoria and South Australia are preparing for a day of catastrophic fire danger on…",
-      "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-      "published": "2026-12-29T00:40+00:00",
-      "image": "https://i.guim.co.uk/img/media/26b7c32483f8d0bd8e2e12ab518e289469ab0907/824_74_3946_3159/master/3946.jpg?width=140&quality=85&auto=format&fit=max&s=53d54177472a31c0ff8bdfb69afbb38d",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 114.81
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Man's final Facebook post helps him find brother missing for over 50 years",
-      "description": "For decades, Allen Vasquez searched for his younger brother Tim Neumann, who was separated from the family when he was six months old. A final Christmas appeal on Facebook led to contact from Neumann's former foster sister. The brothers reunited in January and have now celebrated their first…",
-      "link": "https://timesofindia.indiatimes.com/world/us/nebraska-man-posted-the-same-christmas-wish-on-facebook-for-years-to-find-his-lost-brother-and-planned-to-give-up-after-one-last-try-then-a-message-led-to-him-and-they-have-now-shared-a-first-christmas-in-over-50-years/articleshow/137104281.cms",
-      "published": "2026-12-29T00:29+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137104670,imgsize-2288442.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 114.54
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Le Monde (English)",
-      "title": "In Côte d'Ivoire, the world's leading cocoa producer, climate change threatens the future of chocolate",
-      "description": "Facing increasingly unpredictable weather and viruses that devastate part of their plantations, cocoa farmers are struggling to adapt. But without concrete support from the government, they fear a drastic drop in harvests.",
-      "link": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/29/in-cote-d-ivoire-the-world-s-leading-cocoa-producer-climate-change-threatens-the-future-of-chocolate_6815041_124.html",
-      "published": "2026-12-29T00:14+00:00",
-      "image": "https://img.lemde.fr/2026/12/09/61/0/5500/2750/644/322/60/0/7ae965d_ftp-1-rqfr93ydqulp-2026-12-09t083814z-1052271909-rc2f6nahyusn-rtrmadp-3-cocoa-ivorycoast-forecast.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 114.19
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "California gurdwara shooting: One succumbs to injuries, five hurt; police rules out religious bias",
-      "description": "A shooting at Gurudwara Sri Guru Hargobind Sahibji in French Camp, California, left one man dead and five others injured on Sunday. Police said an altercation had occurred earlier, and the person detained in connection with the incident has since been released. Investigators reported finding no…",
-      "link": "https://timesofindia.indiatimes.com/world/us/california-gurdwara-shooting-one-succumbs-to-injuries-five-hurt-police-rules-out-religious-bias/articleshow/137124859.cms",
-      "published": "2026-12-29T00:49+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137124989,imgsize-67552.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 87.02
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Le Monde (English)",
-      "title": "US strikes on Cuba further disrupt global air traffic",
-      "description": "The world's leading aviation authorities barred commercial flights from Cuban airspace on Monday morning due to the risk of missile fire and anti-aircraft defenses. This disrupted air routes across the Caribbean and deepened the crisis facing Cuba's civil aviation sector.",
-      "link": "https://www.lemonde.fr/en/economy/article/2026/12/29/us-strikes-on-cuba-further-disrupt-global-air-traffic_6815074_19.html",
-      "published": "2026-12-29T00:46+00:00",
-      "image": "https://img.lemde.fr/2026/12/24/308/0/6851/3425/644/322/60/0/08545ba_ftp-1-rhosqs0um3ra-afp-e3db3qd.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 86.96
-    },
-    {
-      "category": "Business",
-      "subregion": "India",
-      "source": "The Hindu: Business",
-      "title": "SpiceJet will not shut down: CMD Ajay Singh",
-      "description": "He said the airline had received just ₹150 crore of ₹1,500 crore in announced government support, and urged employees to press for the balance",
-      "link": "https://www.thehindu.com/business/Industry/spicejet-cmd-rules-out-shutdown/article71865806.ece",
-      "published": "2026-12-29T00:59+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/wutnuk/article71866557.ece/alternates/LANDSCAPE_1200/2025-09-05T113733Z_978847399_RC2781A21AEG_RTRMADP_3_SPICEJET-RESULTS.JPG",
+      "title": "Barred at the border, Sheikh Hasina vows to try again to return to Bangladesh",
+      "description": "Ousted prime minister Sheikh Hasina, who faces a death sentence for crimes against humanity in Bangladesh, was turned back at the border on Monday after over two years in Indian exile. Hasina said, 'No one can stop me from returning to my motherland.'",
+      "link": "https://www.lemonde.fr/en/international/article/2026/12/29/barred-at-the-border-sheikh-hasina-vows-to-try-again-to-return-to-bangladesh_6815140_4.html",
+      "published": "2026-12-29T02:55+00:00",
+      "image": "https://img.lemde.fr/2026/12/28/65/0/6558/3279/644/322/60/0/6015be1_ftp-1-drtc8lky4wkp-a2a0908bbb30413aadc25f177cd7b869-0-b0d27328363f48cda68cb832fa432d27.jpg",
       "tags": [],
       "also_covered_by": [
-        "Times of India: Business"
+        "The Guardian"
       ],
-      "score": 133.25
+      "score": 129.51
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test",
+      "description": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over…",
+      "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "published": "2026-12-29T07:13+00:00",
+      "image": "https://i.guim.co.uk/img/media/6ebe161151ddcc2df69e5b47e66677e0958817e6/0_0_1850_1480/master/1850.jpg?width=140&quality=85&auto=format&fit=max&s=98c06cf2935045f023f6c756ee52a25d",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.53
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Cotswolds home football pitch wins appeal after council rejected planning permission",
+      "description": "An inspector allowed an appeal for a football pitch and garden extension at Glebe House in Naunton, Gloucestershire. Cotswold District Council had refused permission over concerns about development in the Cotswolds National Landscape. After visiting, Inspector D Marley found slopes and planting…",
+      "link": "https://timesofindia.indiatimes.com/world/uk/an-english-homes-football-pitch-beside-a-cotswolds-village-was-refused-permission-by-the-council-an-inspector-visited-found-the-valley-and-planting-largely-hid-it-from-public-view-and-ruled-that-the-pitch-can-stay/articleshow/137105577.cms",
+      "published": "2026-12-29T06:30+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137106502,imgsize-241784.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.52
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "A 29-year-old art specialist spotted two paintings in an online catalogue",
+      "description": "Christie's specialist Oliver Rordorf spotted two paintings in an online Augsburg auction catalogue and matched them to photographs in Bernard Berenson's archive. Research tied them to Harry Fuld Jr., whose family collection the Nazis seized after he fled. Christie's restitution staff traced the…",
+      "link": "https://timesofindia.indiatimes.com/world/europe/a-29-year-old-art-specialist-spotted-two-paintings-in-an-online-catalogue-with-a-starting-bid-of-200-for-the-pair-he-traced-them-to-a-family-whose-art-was-seized-by-the-nazis-and-they-could-fetch-1-2-million/articleshow/137038824.cms",
+      "published": "2026-12-29T06:26+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137039037,imgsize-56566.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.43
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "These five Indian communities are taking nature conservation into their own hands",
+      "description": "Across India, local communities draw on knowledge and collective action to safeguard forests, wildlife, rivers, and livelihoods. Dongria Kondh elders opposed mining in Niyamgiri; Khasi communities preserve forests and living root bridges. Nyishi track hornbill nests, while Apatani farmers integrate…",
+      "link": "https://timesofindia.indiatimes.com/science/wildlife/these-five-indian-communities-are-taking-nature-conservation-into-their-own-hands-the-inspiring-ways-they-are-protecting-forests-wildlife-and-ecosystems/articleshow/137068755.cms",
+      "published": "2026-12-29T06:22+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137105861,imgsize-144226.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.33
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Cincinnati Ninth-Grader Elliot Broweleit Among 30 Global Finalists in 2026 Breakthrough Junior Challenge for His Science Video on Hypercentric Lenses",
+      "description": "A 15-year-old student from Ohio, Elliot Broweleit, has earned global recognition after his science video, Reversing Perspective, was selected among the top 30 entries in the 2026 Breakthrough Junior Challenge. Chosen from more than 3,900 submissions, the video uses playing cards and a specially…",
+      "link": "https://timesofindia.indiatimes.com/world/us/in-cincinnati-ohio-ninth-grader-elliot-broweleit-became-one-of-just-30-worldwide-finalists-in-the-2026-breakthrough-junior-challenge-his-science-video-explained-hypercentric-lenses-and-inverse-perspective-selected-from-more-than-3900-entries/articleshow/137129279.cms",
+      "published": "2026-12-29T06:18+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137129801,imgsize-46869.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.25
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Ukraine on track to connect most renewable energy in almost five years",
+      "description": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures. The war-torn country…",
+      "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+      "published": "2026-12-29T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/579cfd43e1451f955bcf0f6d4753433180f76fc8/161_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=a5f9785f8ccdc402e028ad6478e5ca6b",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.84
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Britons urged to look out for heart attack and cardiac arrest symptoms amid seasonal surge",
+      "description": "NHS data from previous years shows rises in hospital admissions for heart issues on 30 and 31 December Millions of Britons have been urged to look out for symptoms of heart attacks and cardiac arrests, as figures show a surge in cases in the last 48 hours of the year. On average, there were 275…",
+      "link": "https://www.theguardian.com/society/2026/dec/29/nhs-heart-attack-cardiac-arrest-symptoms-seasonal-surge",
+      "published": "2026-12-29T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/226c8041da016718543b7a5e20784f234008bd64/0_783_3599_2877/master/3599.jpg?width=140&quality=85&auto=format&fit=max&s=63b601712db3f8f21f14a9e5a4ae9922",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.84
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Trump claims ‘we’re not finished’ after Cuba strikes; UN security council to hold emergency talks – live",
+      "description": "Some world leaders frame strikes a violation of international law as attacks trigger celebrations in Miami and protests in other cities Full report: Cuba’s leader says country will not surrender Explainer: what next for Cuba’s government? Analysis: Trump doubles down on aggressive foreign policy…",
+      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "published": "2026-12-29T07:20+00:00",
+      "image": "https://i.guim.co.uk/img/media/f6a8f13f6609f4ef05a9c3f13a147916b2cf6c02/170_0_3151_2521/master/3151.jpg?width=140&quality=85&auto=format&fit=max&s=5ac4268990fe459a975ca4efab81305b",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 89.71
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
+      "description": "In today’s newsletter: After US air strikes on Cuba’s capital, international leaders are calling for restraint, while President Trump side steps questions about the lawfulness of the attack Good morning. Across the world, thousands of people have been out on the streets to protest against, once…",
+      "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
+      "published": "2026-12-29T06:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/cc5359251a9ae2d924e476ba1429dd9d8af20446/28_0_4359_3490/master/4359.jpg?width=140&quality=85&auto=format&fit=max&s=a6aaf9938a95737cd5d04065337a5ebf",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 88.77
     },
     {
       "category": "Business",
@@ -305,33 +292,59 @@
       "also_covered_by": [
         "The Hindu: Business"
       ],
-      "score": 130.03
+      "score": 123.59
+    },
+    {
+      "category": "Business",
+      "subregion": "India",
+      "source": "The Hindu: Business",
+      "title": "SBI digital services restored after overnight outage; shares slip over 1%",
+      "description": "Following an outage owing to technical error, SBI said its digital banking services had resumed again early Tuesday",
+      "link": "https://www.thehindu.com/business/Industry/sbi-digital-services-restored-after-overnight-outage-shares-slip-over-1/article71867774.ece",
+      "published": "2026-12-29T07:13+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/u9gw9j/article71867822.ece/alternates/LANDSCAPE_1200/2026-02-09T051403Z_61520111_RC2XG0ARUMZB_RTRMADP_3_SBI-STOCKS.JPG",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.55
     },
     {
       "category": "Business",
       "subregion": "Global",
       "source": "The Guardian: Business",
-      "title": "New immigration rules are a threat to Britain’s economy | Letters",
-      "description": "Dr Andi Hoxhaj says deterring international talent will impact Andy Burnham’s 10-year plan for economic growth and innovation Andy Burnham cannot promise a 10-year plan for economic growth, AI sovereignty and industrial renewal while introducing immigration rules that risk undermining the talent…",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/28/new-immigration-rules-are-a-threat-to-britains-economy",
-      "published": "2026-12-28T17:04+00:00",
-      "image": "https://i.guim.co.uk/img/media/99fd8ab94a8d91856f256db5f52c5ea0f98e7c0d/566_0_5859_4688/master/5859.jpg?width=140&quality=85&auto=format&fit=max&s=0694aa8af58c35a76cc041bee2b515d5",
+      "title": "How our throwaway society is creating a ‘mounting wave’ of toxic battery waste",
+      "description": "UN report says the world is struggling to cope with the consequences of an ‘unprecedented boom’ in batteries Rachel Speakman was filling up her car near her home in Widnes when she saw it. “A massive plume of thick, black smoke started filling the sky, and I could just smell burning,” she said. “We…",
+      "link": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste",
+      "published": "2026-12-29T05:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/f8fbfba2bf8252a7390b75b8cc3810b20ae67ae0/472_0_4275_3420/master/4275.jpg?width=140&quality=85&auto=format&fit=max&s=bc84b75fd02e69e17aa6e545f3289274",
       "tags": [],
       "also_covered_by": [],
-      "score": 104.17
+      "score": 114.44
     },
     {
       "category": "Business",
       "subregion": "India",
       "source": "Republic World: Business",
-      "title": "Transline Technologies IPO: Operating Cash Flow Turns Positive in June Quarter, Setting the Stage for a Promising Market Debuts - Republic World",
-      "description": "Transline Technologies IPO: Operating Cash Flow Turns Positive in June Quarter, Setting the Stage for a Promising Market Debuts Republic World",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNOEdval9TTmEyaDBEeUhVbHd0c0dGYnMzdENvc1YwYVFnU204VVNwRlN1Vm5DYk1yeFZKekpHUWdaTTQtRHl4eVI0MW91Wk1jV2U4aVlKNC1xdFRoOF9tWEpHa0FqOTRVek10R3Y5bk9TMDhPVUE1TXlmVG1vVnVtdTlWUmxkRzBDenQ1SzNOQ0x0UnZMZDdXVjlXVFVYY0lzSnhFWGxiVk5Lel9BcDJsWjY5dlNPMGxmbktMcEh1eFh6bmFySkhfRGxfSktMWUZ1cERDYjdQUEctRnNUUWppZTh5ckN2Q1VVdWoxaUJvVjNKRDBTY2tvLTh6enJ0OWpGVEkyakpMVGhRaEh2RW1Z0gGUAkFVX3lxTFB5bGRod1ctc3hHU0gxVXRNVy1FaHRsZkVUTV9GdmJwakkxT2pDTlVkM25wTDNWUEpTYTNNWmUxYWRCcHdlMUwtRXhacHVxV3VfNm1hLXk4RkFKZTFTUmYwVmhRRHJoYTIzamJVM012aWstS3hiYjgtMmFmMVJndlpBZy1rbHhOUDJ6U0xtWUJrbmk4U0VlYWE2MjRaTnZkZDRJb24zZGJISUgyT0Z0WDFvWnZfc2ZrTW45YWNLNkstNnRMSEVGT3B3b2EyS0xaajk4bjRMa1czNFFZRjZsa1JPb3drRHdaX0k5R1Q0ZUtaNHRyT1diR016Z3VzZG1DWTZRMVByRk5pczN1WExURDVEODdjZA?oc=5",
-      "published": "2026-12-28T14:32+00:00",
+      "title": "Sensex, Nifty Open Flat Amid Geopolitical Crisis; FII Buying Supports Market Sentiment - Republic World",
+      "description": "Sensex, Nifty Open Flat Amid Geopolitical Crisis; FII Buying Supports Market Sentiment Republic World",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb2FUSElldWxQOFVsd3ZXTnFhUUItSTBsZzFXc0cyd0dqZ1RjR0lTWThkOUg4ZzQ1amVrc0dPQ040Rm96RzFhSnZWUVpudGZ1WDB5WENQNnJNd1lZM2dVYVUybUo4UnZuMzhEeDhJa0M0bzZGTlFiTy1zdlJsX3VGVjBPekFyM2dtRjhHS0dacXVReE8tN0xjX1pyblE4NmVwSklCamItR0NBcW9XakotZ0NzOFJvbmJRY2N3bVpmYkF0VWlrek5DSzZuTVFLRVJpTlNla1lKR1nSAd4BQVVfeXFMT0g5VnAtVDVwWlVHOUI3SUlxX25XaW5HY1NNRHlJZ0xsRC1kaFFLWnMzTlJVOVp1MUVFdDFoSGtBMnZPeks3aHFnOWR6YVcxMVZPeFVRQ3VURnQ5OXlxT3poZy1iRHZlc2poWXRpTG9leUU2NDM4eThyeWlwbzhnZ2QwaXNmRlJpa2pxaUJNWkpLWFRrbnVDanhneTU4ZUtjY002bmhDNGRTaU1WUTEwTkZ6U0ZLRW1TbGl2Y2VYX3djTXYzcmExNnM4bEN6UVVZdV9xUDNqeXJlRFJkbGpR?oc=5",
+      "published": "2026-12-29T05:15+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 92.63
+      "score": 106.78
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "The Hindu: Tech",
+      "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+      "description": "A coalition of state attorneys general publicly filed a collection of sworn declarations that offered significantly more detail about some of the most serious safety ‌issues within major AI companies, including OpenAI, Anthropic and Meta",
+      "link": "https://www.thehindu.com/sci-tech/technology/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/article71867349.ece",
+      "published": "2026-12-29T04:26+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/cgcgrv/article71867354.ece/alternates/LANDSCAPE_1200/2026-12-28T170008Z_1586779826_RC2EQGAUXQEE_RTRMADP_3_AI-SAFETY.JPG",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 113.64
     },
     {
       "category": "Technology",
@@ -344,46 +357,33 @@
       "image": "https://image.theregister.com/?imageId=5318539&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.93
+      "score": 109.49
     },
     {
       "category": "Technology",
       "subregion": "India",
       "source": "Times of India: Tech",
-      "title": "Google's former CEO Eric Schmidt says he got frightened by the 'non-stop answer' that a Chinese AI model - The Times of India",
-      "description": "Google's former CEO Eric Schmidt says he got frightened by the 'non-stop answer' that a Chinese AI model The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPX2ZTN2d4ODBsVGs0WlA1Z2lvd3prc2piTk01SHpwWnB2dEFlU00xLWhCTlVVck5XZnhBOXdxb0dyQUs5aHVGV0U4TllQWWdCS3FKMjNlZ2dnbU52RF9oMVlpeXMtUzJDU3FiQklzNWZQWGNscTFCeWFYSkE2UE50aTg1d01hSEtDMHVRX1VGTnlXMnVBcHAybHF4RWxwOERkNEVldlFRUk02LTNsYXU0OTI5RS1QSjIwLXhyLVl6TnItTF9ZMmM1ZUxqeXJLdzhhMFFydTg4UE1ISlg5VlI1aGt0WVFlRlA3WkRLNHhaMEVENEZoaG5EalRaZ3VYXzNLU3dncUVtZ09jN2t4SEkzRWZGV0h3YkRuVGJCYkdudGtPRnFYdmJvcXFxclJZY3htUHBNYzFGWFhYQjk3ODg0VXJWSGJ2QdIBywJBVV95cUxOTGlmZXEydkJDTDRzRDRqT0JJbTBrN2gySEYyNUxYRUdtc3lBRXpDaTZwaDBIX1U2Mm9KZlduSk1CbmVoSEhEcFpoT3Z0Ym9xZ2Z4MnZ1aHFoYlptMm50MlRoMlFtN1otVkNIT1A5OG9nel95MWdCQ0lPb0h3MW50eGFBRzR2ejlLRTVCdFJKN2lkbEllRkd2TElRM0U4VXQ4VVhwbUlBVFlzbkdGaTdzemVHNkI1Q2o1NGswajVOdDg4el8yTWZlLURaVWd5Y1puQ210dTI0M1l2OUhFYzhKWllLa0cwMk1oYl84Z0FpOGhMSjZWUHdfRnNXUHpUSVpERDhGRE9Oa1JNU2lYTFNGQUVFbnZYR0l2SWVXVjZTRkdmd2dJWjVoaFlSSm9Icl9NTEgtSi1DRHRXTjhLbzRMQmZ6Wld5UjhCbll3?oc=5",
-      "published": "2026-12-29T02:38+00:00",
+      "title": "Canada Deposit Insurance Corporation's explanation on social media that set off panic and led to some ATM - The Times of India",
+      "description": "Canada Deposit Insurance Corporation's explanation on social media that set off panic and led to some ATM The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQYlVCSm52dUpzWU5LclZaZGZfalBEUEZ0TkNHOFZieFFCOUNUdk9pWXVhUHFJLXJGZWpyUWZSQ3dpZnF0WV8tbUx1dk84SjRqSFBhLUJIQi1NbW0yRW9ZTDJLeElsc254NHB3cEpDVFdfNGFDT2w0NE9xdWZsQTVScHZ4Y0hCZ1FKVjBWWmhIZThpNVNJU3pPOU1EZExTY1pqZkhmTGFsRTdFYkllVHdZbDhTWHB3X0MtSklhT1VaaTcwalUyTzFNUjhpYzhJYjRKOEZqeUJUbW1WZmtrTlRfQkVyRjRaRmYyY3YtR1lGQ1BDOVE0VXcwREpwTjNTbXd6MVRQNFZKTmdfc21lTmMtQ1JXWjJ0NEQyX1A0bjdCbmFaVWNwZExfX0pCa3dSR1lmb3RFdVdGVVNTRnF5cUVMX1hKdTVwbDNya0HSAc8CQVVfeXFMT3RZLVM3NEt4VkdDY1B5Tmc3UmNianlsTE5kN0EwQjZULTVZTEN3aEVTOHhuRktBeDA5UllTMjBxOXdndzl4Ujhob0I5MDQtdVo1QzNyUzN4bVlxd0JvM0dOeWNjTXZIVlB4RE5MOWMxNlVTTTNRZVdoY202U3ppV0RvSkZUV1pOZ0dQTHdBdFZUbDZjWVpzSk5OdzJ4OGtrby1tMXhQc0l4eldPRXdBUnRZRzdaZXQxWE0zSHY5X2dWZGQzallXdWVrT0RaV2liakpNT0ZWLU1OemFfbXNDbnVTVmNQQVlmXzFhT3pEVll0TlNOT1F1eVRieHc5NUdZSzRXUDY1ak1tZnd4dllnNjdRY2xVc0VkSEZLTlp5U3psSHFPaTBnZEU4SnZoZXBCMWdPbUxyN3hER2ZNLVBHSWZ4SkIyWW15Wkt4dUhIZTg?oc=5",
+      "published": "2026-12-29T06:31+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.55
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "The Hindu: Tech",
-      "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
-      "description": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific attack could have been prevented",
-      "link": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
-      "published": "2026-12-28T15:02+00:00",
-      "image": "https://th-i.thgim.com/public/sci-tech/science/trud6i/article71851280.ece/alternates/LANDSCAPE_1200/rupixen-Q59HmzK38eQ-unsplash.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 101.31
+      "score": 108.54
     },
     {
       "category": "Technology",
       "subregion": "Europe",
       "source": "Euronews Next",
-      "title": "Two astronauts carry out second spacewalk to repair ISS cooling system",
-      "description": "The pair had already undertaken a 6-hour and 20-minute spacewalk on 24 December in an attempt to make the repairs but were unable to finish them.",
-      "link": "https://www.euronews.com/2026/12/27/two-astronauts-carry-out-second-spacewalk-to-repair-iss-cooling-system",
-      "published": "2026-12-27T15:03+00:00",
+      "title": "Could holograms replace video calls? What is already possible and what is still in the lab",
+      "description": "Meta’s new AI avatars are the latest attempt to make video calls more lifelike. Businesses in Europe can already buy 3D video calling systems, and researchers in South Korea are testing ways to make holograms more realistic.",
+      "link": "https://www.euronews.com/2026/12/28/could-holograms-replace-video-calls-what-is-already-possible-and-what-is-still-in-the-lab",
+      "published": "2026-12-28T07:00+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 59.75
+      "score": 75.63
     },
     {
       "category": "Science",
@@ -396,7 +396,7 @@
       "image": "https://static.toiimg.com/photo/msid-137021671,imgsize-195136.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.38
+      "score": 110.94
     },
     {
       "category": "Science",
@@ -409,20 +409,20 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-models-boost-early.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.13
+      "score": 110.69
     },
     {
       "category": "Science",
       "subregion": "India",
       "source": "The Hindu: Science",
-      "title": "A rooftop sunbath opens a window into the secret life of light",
-      "description": "The nature of light was one of the biggest puzzles of physics as scientists went back and forth between the wave and particle pictures before ending up with the wave-particle duality; now, scientists are playing with the quantum properties of photons in one of the frontiers of modern-day physics",
-      "link": "https://www.thehindu.com/sci-tech/science/a-rooftop-sunbath-opens-a-window-into-the-secret-life-of-light/article71865133.ece",
-      "published": "2026-12-28T17:24+00:00",
-      "image": "https://th-i.thgim.com/public/news/national/yqoflk/article71866088.ece/alternates/LANDSCAPE_1200/iStock-1296359207.jpg",
+      "title": "A common insecticide makes a pest eat even more pepper, tomatoes",
+      "description": "The culprit was found to be a bacterium in the cotton bollworms’ gut that, instead of being damaged by the insecticide, used it as a nutrition source",
+      "link": "https://www.thehindu.com/sci-tech/science/a-common-insecticide-makes-a-pest-eat-even-more-pepper-tomatoes/article71867287.ece",
+      "published": "2026-12-29T01:47+00:00",
+      "image": "https://th-i.thgim.com/public/sci-tech/science/g1pteb/article71867283.ece/alternates/LANDSCAPE_1200/dibakar-roy--8-qIgNi67A-unsplash.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 104.64
+      "score": 109.93
     },
     {
       "category": "Science",
@@ -435,7 +435,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 95.92
+      "score": 89.48
     },
     {
       "category": "Music",
@@ -448,7 +448,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2024/01/2027-vision-board-book.jpg?w=942&h=623&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 124.65
+      "score": 118.21
     },
     {
       "category": "Music",
@@ -461,7 +461,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/2268065928-e1796755534658.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 120.73
+      "score": 114.29
     },
     {
       "category": "Music",
@@ -474,7 +474,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2021/09/London-Skyline-2020-billboard-1548-1631033399.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 120.34
+      "score": 113.9
     },
     {
       "category": "Music",
@@ -489,7 +489,7 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 99.12
+      "score": 92.69
     },
     {
       "category": "Music",
@@ -502,7 +502,22 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 62.55
+      "score": 56.11
+    },
+    {
+      "category": "Sports",
+      "subregion": "Cricket",
+      "source": "Times of India: Cricket",
+      "title": "A painful setback before India tour as Australia's spin plans face uncertainty",
+      "description": "Australian spinner Corey Rocchiccioli is set to miss the first two Tests against India as he recovers from finger surgery. The 29-year-old, who recently made his Test debut, hopes to return for the third Test in Guwahati in February. His recovery is progressing ahead of schedule, with a scan on…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/a-painful-setback-before-india-tour-as-australias-spin-plans-face-uncertainty/articleshow/137130615.cms",
+      "published": "2026-12-29T07:02+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137131223,imgsize-79605.cms",
+      "tags": [
+        "Cricket"
+      ],
+      "also_covered_by": [],
+      "score": 117.29
     },
     {
       "category": "Sports",
@@ -519,52 +534,37 @@
       "also_covered_by": [
         "Times of India: Cricket"
       ],
-      "score": 122.43
-    },
-    {
-      "category": "Sports",
-      "subregion": "Cricket",
-      "source": "Times of India: Cricket",
-      "title": "'I was collateral damage': Bhogle on Gambhir's 'never ever held a bat' dig",
-      "description": "Speaking on the RCB Podcast, Bhogle said he was surprised to see himself being portrayed on social media as someone who was against Gambhir, with whom he has shared a relationship for nearly two decades.",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/i-was-collateral-damage-harsha-bhogle-responds-to-gautam-gambhirs-indirect-never-ever-held-a-bat-dig/articleshow/137117217.cms",
-      "published": "2026-12-29T01:30+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137117521,imgsize-116032.cms",
-      "tags": [
-        "Cricket"
-      ],
-      "also_covered_by": [],
-      "score": 115.96
+      "score": 115.99
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Odisha athletes Sabita Toppo, Astik Pradhan eye bigger goals after successful 2026",
-      "description": "After A Year Where Duo Achieved BIMSTEC Success But Endured Loss Of Close Friend",
-      "link": "https://timesofindia.indiatimes.com/sports/more-sports/athletics/odisha-athletes-sabita-toppo-astik-pradhan-eye-bigger-goals-after-successful-2026/articleshow/137118459.cms",
-      "published": "2026-12-28T17:33+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137118564,imgsize-109122.cms",
+      "title": "'Coach Irwansyah and I will not be continuing': PV Sindhu pens farewell message",
+      "description": "PV Sindhu shared an emotional message for Irwansyah on social media, thanking him for his support and guidance. She said she would always remember the hard work they put in together and her return to the world's top five.",
+      "link": "https://timesofindia.indiatimes.com/sports/badminton/coach-irwansyah-adi-pratama-and-i-will-not-be-continuing-pv-sindhu-pens-farewell-message/articleshow/137130550.cms",
+      "published": "2026-12-29T06:48+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137130819,imgsize-41760.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 104.84
+      "score": 116.96
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Girl, 11, writes to Lionel Messi for flood aid and gets a personal call back",
-      "description": "Lionel Messi has contacted the family of an 11-year-old girl in northern Argentina after her Christmas Eve letter asking for flood relief went viral. Rather than requesting a signed shirt, Antonia Garcia asked for mattresses, food, and water for Paso de la Patria, prompting Messi's team to request…",
-      "link": "https://timesofindia.indiatimes.com/sports/football/top-stories/11-year-old-girl-writes-to-lionel-messi-for-help-after-floods-hit-her-argentine-town-and-her-family-gets-personal-call-back/articleshow/137116189.cms",
-      "published": "2026-12-28T17:17+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137118002,imgsize-1585950.cms",
+      "title": "How much did Pranav earn in prize money after winning World Rapid C'ship?",
+      "description": "India's Pranav V pocketed €70,000 (approximately Rs 70 lakh) after winning the Open title at the World Rapid Chess Championship. The 20-year-old defeated R Praggnanandhaa in the final round to finish unbeaten with 10 points from 13 rounds. He became the first Indian after Viswanathan Anand to win…",
+      "link": "https://timesofindia.indiatimes.com/sports/chess/how-much-did-pranav-v-earn-in-prize-money-after-winning-2026-world-rapid-chess-championship/articleshow/137128019.cms",
+      "published": "2026-12-29T05:36+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137128700,imgsize-74461.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 104.47
+      "score": 115.28
     },
     {
       "category": "Sports",
@@ -579,7 +579,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 101.29
+      "score": 94.85
     },
     {
       "category": "Sports",
@@ -594,7 +594,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 91.91
+      "score": 85.47
     }
   ]
 }
