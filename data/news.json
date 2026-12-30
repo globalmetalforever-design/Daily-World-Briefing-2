@@ -1,20 +1,14 @@
 {
-  "updated_at": "2026-12-30T06:24:21+00:00",
+  "updated_at": "2026-12-30T06:59:46+00:00",
   "edition_date": "2026-12-30",
   "feed_stats": {
     "total": 46,
-    "ok": 37,
-    "failed": 9
+    "ok": 43,
+    "failed": 3
   },
   "feeds_with_errors": [
     "DW Sports (Sports): feed returned 0 matching stories",
     "Republic World: Business (Business): feed returned 0 matching stories",
-    "The Indian Express (India): HTTP Error 403: Forbidden",
-    "The Indian Express: Business (Business): HTTP Error 403: Forbidden",
-    "The Indian Express: Cricket (Sports): HTTP Error 403: Forbidden",
-    "The Indian Express: Science (Science): HTTP Error 403: Forbidden",
-    "The Indian Express: Sports (Sports): HTTP Error 403: Forbidden",
-    "The Indian Express: Tech (Technology): HTTP Error 403: Forbidden",
     "The New Indian Express: Bengaluru (India): HTTP Error 404: Not Found"
   ],
   "items": [
@@ -29,7 +23,7 @@
       "image": "https://th-i.thgim.com/public/incoming/42z8uw/article71871344.ece/alternates/LANDSCAPE_1200/We-have-to-focuG61GV0TL5.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.05
+      "score": 137.22
     },
     {
       "category": "India",
@@ -42,7 +36,7 @@
       "image": "https://th-i.thgim.com/public/incoming/yzioc6/article71870000.ece/alternates/LANDSCAPE_1200/_JAI7007.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 120.6
+      "score": 119.78
     },
     {
       "category": "India",
@@ -55,7 +49,7 @@
       "image": "https://th-i.thgim.com/public/incoming/qn6xg9/article71869680.ece/alternates/LANDSCAPE_1200/9727_29_12_2026_19_28_44_1_30BGMREDDYSAMAJ1.JPEG",
       "tags": [],
       "also_covered_by": [],
-      "score": 118.78
+      "score": 117.95
     },
     {
       "category": "India",
@@ -68,7 +62,7 @@
       "image": "https://th-i.thgim.com/public/incoming/c5mk69/article71870021.ece/alternates/LANDSCAPE_1200/0846hymdy_25_counting.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.77
+      "score": 135.94
     },
     {
       "category": "India",
@@ -81,7 +75,22 @@
       "image": "https://static.toiimg.com/photo/msid-137147295,imgsize-69382.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 121.51
+      "score": 120.69
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "Times of India: India",
+      "title": "PM Modi reacts to high-voltage Parliament debate on tribal welfare, says BJP MPs exposed 'opposition's lies'",
+      "description": "Prime Minister Modi praised Parliament's debates on tribal welfare, saying they reflected a commitment to inclusive progress. He said BJP lawmakers outlined government initiatives and rebutted opposition claims. Modi shared speeches by Jual Oram, Kiren Rijiju, Faggan Singh Kulaste and Durgadas…",
+      "link": "https://timesofindia.indiatimes.com/india/oppositions-lies-exposed-pm-modi-reacts-to-high-voltage-parliament-debate-on-tribal-welfare/articleshow/137158937.cms",
+      "published": "2026-12-30T05:10+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137159053,imgsize-55484.cms",
+      "tags": [],
+      "also_covered_by": [
+        "The Indian Express"
+      ],
+      "score": 155.45
     },
     {
       "category": "India",
@@ -94,20 +103,7 @@
       "image": "https://th-i.thgim.com/public/incoming/g1s8xm/article71871457.ece/alternates/LANDSCAPE_1200/Telangana-AssemGQ9GVQMG6.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.4
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "Times of India: India",
-      "title": "PM Modi reacts to high-voltage Parliament debate on tribal welfare, says BJP MPs exposed 'opposition's lies'",
-      "description": "Prime Minister Modi praised Parliament's debates on tribal welfare, saying they reflected a commitment to inclusive progress. He said BJP lawmakers outlined government initiatives and rebutted opposition claims. Modi shared speeches by Jual Oram, Kiren Rijiju, Faggan Singh Kulaste and Durgadas…",
-      "link": "https://timesofindia.indiatimes.com/india/oppositions-lies-exposed-pm-modi-reacts-to-high-voltage-parliament-debate-on-tribal-welfare/articleshow/137158937.cms",
-      "published": "2026-12-30T05:10+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137159053,imgsize-55484.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 138.28
+      "score": 138.57
     },
     {
       "category": "India",
@@ -120,7 +116,7 @@
       "image": "https://th-i.thgim.com/public/incoming/qllp3a/article71868367.ece/alternates/LANDSCAPE_1200/PTI12_29_2026_000253B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 137.58
+      "score": 136.76
     },
     {
       "category": "India",
@@ -133,7 +129,7 @@
       "image": "https://th-i.thgim.com/public/incoming/aaztaj/article71868346.ece/alternates/LANDSCAPE_1200/20261229199L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 137.58
+      "score": 136.75
     },
     {
       "category": "India",
@@ -146,7 +142,7 @@
       "image": "https://th-i.thgim.com/public/incoming/8gly51/article71871123.ece/alternates/LANDSCAPE_1200/BJP%20CELEBRATION%20%208.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 137.43
+      "score": 136.6
     },
     {
       "category": "World",
@@ -161,7 +157,7 @@
       "also_covered_by": [
         "The Guardian"
       ],
-      "score": 127.0
+      "score": 126.17
     },
     {
       "category": "World",
@@ -174,7 +170,7 @@
       "image": "https://i.guim.co.uk/img/media/c074a8d72827feb5482c5602a2db954809d6054a/678_0_6781_5425/master/6781.jpg?width=140&quality=85&auto=format&fit=max&s=a163ba0b8263ef8cd61920c392145ad6",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.98
+      "score": 116.16
     },
     {
       "category": "World",
@@ -187,7 +183,7 @@
       "image": "https://static.toiimg.com/photo/msid-137135925,imgsize-91439.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.85
+      "score": 116.02
     },
     {
       "category": "World",
@@ -200,7 +196,7 @@
       "image": "https://i.guim.co.uk/img/media/7eeb7aa1467f942aad7368bd092809d6ba9d8491/131_0_1041_833/master/1041.jpg?width=140&quality=85&auto=format&fit=max&s=342417aa46f1d329e59f03092eea7c02",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.04
+      "score": 115.21
     },
     {
       "category": "World",
@@ -213,7 +209,7 @@
       "image": "https://img.lemde.fr/2026/12/29/699/0/6000/3000/644/322/60/0/987a20d_ftp-1-ed8gaef6nvpy-374bb45f91d541d1a9400bee5fede9fb-1-634e29af77ef429ea553a55c73518129.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.62
+      "score": 114.79
     },
     {
       "category": "World",
@@ -226,7 +222,7 @@
       "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=968fbcb410edca7b324be0ed99e7c34b",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.49
+      "score": 114.66
     },
     {
       "category": "World",
@@ -239,7 +235,7 @@
       "image": "https://static.toiimg.com/photo/msid-137131136,imgsize-1112139.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.42
+      "score": 114.59
     },
     {
       "category": "World",
@@ -252,7 +248,7 @@
       "image": "https://img.lemde.fr/2026/12/29/627/0/6058/3029/644/322/60/0/522c292_upload-1-g8u1hvwxu0dg-afp-20261223-e3b33t4-v1-highres-filesbrazileuclimatedeforestationagriculturecat.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.67
+      "score": 113.84
     },
     {
       "category": "World",
@@ -265,7 +261,7 @@
       "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.55
+      "score": 88.72
     },
     {
       "category": "World",
@@ -278,7 +274,7 @@
       "image": "https://static.toiimg.com/photo/msid-137141466,imgsize-190788.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 88.86
+      "score": 88.03
     },
     {
       "category": "Business",
@@ -291,7 +287,7 @@
       "image": "https://i.guim.co.uk/img/media/ec63cb16f445d0edfab5627224295056e3e39a62/1300_0_6501_5203/master/6501.jpg?width=140&quality=85&auto=format&fit=max&s=88c88d9ab85239519a320cf045b1217d",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.44
+      "score": 116.61
     },
     {
       "category": "Business",
@@ -304,7 +300,7 @@
       "image": "https://static.toiimg.com/photo/msid-137159056,imgsize-45248.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.2
+      "score": 116.37
     },
     {
       "category": "Business",
@@ -317,20 +313,20 @@
       "image": "https://th-i.thgim.com/public/incoming/22a7uf/article71871463.ece/alternates/LANDSCAPE_1200/2026-09-18T042918Z_84061057_RC2Z6LAW3730_RTRMADP_3_TATA-INDIA.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.16
+      "score": 116.33
     },
     {
       "category": "Business",
-      "subregion": "Global",
-      "source": "The Guardian: Business",
-      "title": "How an AI ‘nowcast’ could make our flights less turbulent",
-      "description": "A breakthrough with the Navier-Stokes problem is a big advance in our understanding of airflow Complete understanding of airflow would be a huge boost to meteorology. In 2026, AI made a breakthrough with the Navier-Stokes problem , mathematical tools to model smooth and turbulent airflow…",
-      "link": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes",
-      "published": "2026-12-30T06:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/46fd9b007e809f78055571d11282977eadc0c109/1578_0_4133_3307/master/4133.jpg?width=140&quality=85&auto=format&fit=max&s=e250e4e696523fa1687111f9b5ebeb07",
+      "subregion": "India",
+      "source": "The Indian Express: Business",
+      "title": "Small Batteries, Big Responsibility: How Panasonic Is Putting Child Safety First",
+      "description": "article_banner_01x2_001.jpg_27695f",
+      "link": "https://indianexpress.com/article/business/sponsored-business/small-batteries-big-responsibility-how-panasonic-is-putting-child-safety-first-11026527",
+      "published": "2026-12-30T05:34+00:00",
+      "image": "https://images.indianexpress.com/2026/12/article_banner_01x2_001.jpg_27695f.jpeg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.44
+      "score": 106.01
     },
     {
       "category": "Technology",
@@ -345,7 +341,7 @@
       "also_covered_by": [
         "Times of India: Tech"
       ],
-      "score": 135.29
+      "score": 134.47
     },
     {
       "category": "Technology",
@@ -358,7 +354,20 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.59
+      "score": 108.77
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "The Indian Express: Tech",
+      "title": "Hackers break into Google Gemini’s AI testing environment: Here’s what they stole",
+      "description": "Google Gemini",
+      "link": "https://indianexpress.com/article/technology/tech-news-technology/google-breach-gemini-ai-models-what-hackers-stole-11026557",
+      "published": "2026-12-30T05:52+00:00",
+      "image": "https://images.indianexpress.com/2026/11/Tech-featured-image51.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 106.42
     },
     {
       "category": "Technology",
@@ -371,20 +380,7 @@
       "image": "https://image.theregister.com/?imageId=5318576&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.41
-    },
-    {
-      "category": "Technology",
-      "subregion": "Europe",
-      "source": "Euronews Next",
-      "title": "Italy's Iride constellation adds six radar satellites launched from Kourou",
-      "description": "The launch took place from French Guiana, and two other satellite constellations are already positioned in orbit around Earth.",
-      "link": "https://www.euronews.com/2026/12/28/italys-iride-constellation-adds-six-radar-satellites-launched-from-kourou",
-      "published": "2026-12-28T10:16+00:00",
-      "image": "",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 48.22
+      "score": 102.58
     },
     {
       "category": "Science",
@@ -397,7 +393,7 @@
       "image": "https://static.toiimg.com/photo/msid-137134953,imgsize-134980.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.87
+      "score": 116.05
     },
     {
       "category": "Science",
@@ -410,7 +406,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/artists-depiction-of-e.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.7
+      "score": 112.87
     },
     {
       "category": "Science",
@@ -423,7 +419,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 90.48
+      "score": 89.66
     },
     {
       "category": "Science",
@@ -436,7 +432,7 @@
       "image": "https://th-i.thgim.com/public/incoming/5v4ama/article71867264.ece/alternates/LANDSCAPE_1200/AFP_69YQ3W7.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 81.21
+      "score": 80.38
     },
     {
       "category": "Music",
@@ -451,7 +447,7 @@
       "also_covered_by": [
         "Billboard"
       ],
-      "score": 127.42
+      "score": 126.6
     },
     {
       "category": "Music",
@@ -466,7 +462,7 @@
         "New Release / Video"
       ],
       "also_covered_by": [],
-      "score": 123.28
+      "score": 122.45
     },
     {
       "category": "Music",
@@ -479,7 +475,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/Heres-Where-to-Buy-J.Los-NSFW-Cunty-Socks-Online.jpg?w=942&h=623&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 119.6
+      "score": 118.78
     },
     {
       "category": "Music",
@@ -494,7 +490,7 @@
         "Concert / Tour"
       ],
       "also_covered_by": [],
-      "score": 96.81
+      "score": 95.98
     },
     {
       "category": "Music",
@@ -507,84 +503,87 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 88.24
+      "score": 87.41
+    },
+    {
+      "category": "Sports",
+      "subregion": "Cricket",
+      "source": "Times of India: Sports",
+      "title": "Smith, with another fifer, overtakes Pakistan's Abbas in 2026 Test wicket race",
+      "description": "New Zealand pacer Nathan Smith claimed 6/77 against Australia in the Melbourne Test, taking his 2026 tally to 42 wickets in nine matches at 23.33. He overtook Pakistan's Mohammad Abbas (39 wickets) to become the year's leading Test wicket-taker. Smith has also registered four five-wicket hauls this…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/nathan-smith-with-another-fifer-overtakes-pakistans-mohammad-abbas-in-2026-test-wicket-race/articleshow/137158678.cms",
+      "published": "2026-12-30T05:05+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137158965,imgsize-64074.cms",
+      "tags": [
+        "Cricket"
+      ],
+      "also_covered_by": [],
+      "score": 115.33
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
       "source": "Times of India: Cricket",
+      "title": "'Yashasvi Jaiswal should surely be picked in India’s squad for 2027 WC': Vengsarkar",
+      "description": "It will be an injustice to Jaiswal, and won't help Indian cricket, if he is overlooked in this kind of form, says Dilip Vengsarkar, after the opener slams his fourth century in the Vijay Hazare Trophy.",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/yashasvi-jaiswal-should-surely-be-picked-in-indias-squad-for-the-2027-world-cup-dilip-vengsarkar/articleshow/137158078.cms",
+      "published": "2026-12-30T04:37+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137158323,imgsize-360279.cms",
+      "tags": [
+        "Cricket"
+      ],
+      "also_covered_by": [],
+      "score": 114.68
+    },
+    {
+      "category": "Sports",
+      "subregion": "India",
+      "source": "Times of India: Sports",
       "title": "Former international umpire Shyam Kumar Bansal dies at 86",
       "description": "During his international career, Shyam Bansal officiated in six Test matches and 30 One-Day Internationals. He was among India's experienced umpires and worked alongside several well-known international officials, including Dickie Bird, George Sharp and Merwyn Kitchen.",
       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/former-international-umpire-shyam-kumar-bansal-dies-at-86/articleshow/137158628.cms",
       "published": "2026-12-30T04:54+00:00",
       "image": "https://static.toiimg.com/photo/msid-137158688,imgsize-29798.cms",
       "tags": [
+        "Local / India",
         "Cricket"
       ],
       "also_covered_by": [
         "ESPNcricinfo India"
       ],
-      "score": 133.89
-    },
-    {
-      "category": "Sports",
-      "subregion": "Cricket",
-      "source": "Times of India: Cricket",
-      "title": "Sexual assault, drink-spiking allegations: Ex-cricketer faces possible charges",
-      "description": "England cricketer may face charges after police sent evidence to prosecutors over alleged sexual offences. Police investigated a May 2025 Chelsea pub incident involving two women, one allegedly sexually assaulted. The man was interviewed under caution in June while prosecutors consider whether to…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/sexual-assault-drink-spiking-allegations-former-england-cricketer-faces-possible-charges/articleshow/137159771.cms",
-      "published": "2026-12-30T05:48+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137159883,imgsize-15444.cms",
-      "tags": [
-        "Cricket"
-      ],
-      "also_covered_by": [],
-      "score": 117.15
+      "score": 133.07
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "'Pranav has been training on his own': Father Venkatesh after world rapid chess crown",
-      "description": "Pranav V's father Venkatesh said the family was thrilled by his unexpected World Rapid title triumph, having nurtured his world champion dream for years. The 20-year-old, who has largely trained on his own over the past two years, receives mentorship from Viswanathan Anand at the WestBridge-Anand…",
-      "link": "https://timesofindia.indiatimes.com/sports/chess/pranav-has-been-training-on-his-own-father-venkatesh-reveals-after-world-rapid-chess-crown/articleshow/137156974.cms",
-      "published": "2026-12-30T03:28+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137157162,imgsize-104226.cms",
+      "title": "'He swore quite loudly': Hans Niemann accuses Magnus Carlsen during blitz game",
+      "description": "Magnus Carlsen and Hans Niemann were involved in another dramatic moment at the World Rapid and Blitz Chess Championship in Istanbul. This time, Niemann accused the Norwegian of swearing loudly during their game. The two players faced each other in the 13th round of the blitz competition on…",
+      "link": "https://timesofindia.indiatimes.com/sports/chess/he-swore-quite-loudly-hans-niemann-accuses-magnus-carlsen-of-breaking-rules-during-world-rapid-and-blitz-chess-championship/articleshow/137155567.cms",
+      "published": "2026-12-30T01:49+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137155677,imgsize-33488.cms",
       "tags": [
         "Local / India"
       ],
-      "also_covered_by": [],
-      "score": 113.89
-    },
-    {
-      "category": "Sports",
-      "subregion": "India",
-      "source": "Times of India: Sports",
-      "title": "‘Would have got to play Carlsen twice’: Pranav rues missed chance to face World No. 1",
-      "description": "Pranav V scripted a remarkable comeback to win his maiden senior world rapid title in Istanbul, climbing from 39th after seven rounds with five wins in the final six. The 20-year-old, whose family sold their car to fund his chess career, admitted he would have welcomed a playoff against Magnus…",
-      "link": "https://timesofindia.indiatimes.com/sports/chess/would-have-got-to-play-magnus-carlsen-twice-pranav-v-rues-missed-chance-to-face-world-no-1-despite-winning-world-rapid-title/articleshow/137156816.cms",
-      "published": "2026-12-30T03:03+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137156903,imgsize-103786.cms",
-      "tags": [
-        "Local / India"
+      "also_covered_by": [
+        "The Indian Express: Sports"
       ],
-      "also_covered_by": [],
-      "score": 113.31
+      "score": 128.75
     },
     {
       "category": "Sports",
       "subregion": "World",
       "source": "Al Jazeera Sports",
-      "title": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports - Al Jazeera",
-      "description": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVRRSjZVREloUTVuQjMwNnBvcDB2NUNvUHAtRkVTeGZ5Z0Vma1BfWmVNT0hxeUt0OTMwREh6T3c2UXptTmZpZnNSU1VINnpsb2ZkRUJCdWFKeHdaWGRZcTh6a3FFdGg2akZyQ1NmUEZCelBqa2tCckxZVEdMOTlxSno3eG9jNnQ5Y0o1Zm1JX2lIdVBHTkRGYkJESFFqbGkxZjJ1X2N5YlRKbTBs0gGyAUFVX3lxTE9rRTRVWEVLZlBPUHdJak5XQUE1eE1JbUNJUDdLaTZJUWRHR1Z2UzRaZURzVU1pUkowaUYyaE9JdjN2cVVMX0tNYS1MbkNJblh0YXFCMHdEcjFfQTA2bm5lMFFwOXJ1SDhCSEhjT2RzbW8yVG9fSnZ1dEthOWFDTjFKVlpRZWI2UmF2Ulk3Tm4tTnRTV3N1c2VNbDdOZU93VFBfelFMV0ptOTlUVFNGVmc0VFE?oc=5",
-      "published": "2026-12-30T05:37+00:00",
+      "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf - Al Jazeera",
+      "description": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTXRJdVZUTzBRY0xNWkUxOC1FcGw2V2pqa1VUZ3ZwY1lmQ28yWWt3ekZFOERkcERMR1JrWGFOUlAtYVFJMHhOVHVLNzdsODdfQUM2UXlfb3o0RXpIWm5CS1NKZnFJN1NMa09DVmE4VUxZdE9ROTJlLW1BaUk2aUc0VjFjRUhEazNKYXNWa01lTk0yajdVOXpQWm5PUU9nQU4yZTlJVnFvR2RfcmJUWlBUMFZB0gG3AUFVX3lxTFBYQlFLa0JPemtLcGJzYWhTOXVobDNwZk1vV1Fyd2htRUtNR1JMcWVQWmRMN2Y1cTczRDFDcWMtanBaT0hRUE5pelQ0b2twX2R3U1UzeWVHb19zZFlQd3daNFlVTk9HQnpMZkJXdFpsNm1FT0JpWVRMVVhBOW5TdzdEYWlZR1MyaGN6bkkwNy1iaU9QYXNQZXR6X2QzZGFubUVDRUJORE1Ybk1GSlVURV9jbGp4RU5zUQ?oc=5",
+      "published": "2026-12-30T06:44+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 108.89
+      "score": 109.65
     },
     {
       "category": "Sports",
@@ -599,7 +598,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 101.03
+      "score": 100.2
     }
   ]
 }
