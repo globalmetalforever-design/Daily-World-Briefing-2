@@ -1,13 +1,12 @@
 {
-  "updated_at": "2026-12-30T22:05:14+00:00",
+  "updated_at": "2026-12-31T06:20:02+00:00",
   "edition_date": "2026-12-31",
   "feed_stats": {
     "total": 46,
-    "ok": 37,
-    "failed": 9
+    "ok": 38,
+    "failed": 8
   },
   "feeds_with_errors": [
-    "Republic World: Business (Business): feed returned 0 matching stories",
     "Scroll.in (India): junk after document element: line 1020, column 0",
     "The Indian Express (India): HTTP Error 403: Forbidden",
     "The Indian Express: Business (Business): HTTP Error 403: Forbidden",
@@ -22,6 +21,34 @@
       "category": "India",
       "subregion": "Karnataka",
       "source": "The Hindu: Karnataka",
+      "title": "Parents stage protest against school closure under KPS-MAGNET scheme in Hubballi",
+      "description": "They see a conspiracy to hand over public schools to corporates",
+      "link": "https://www.thehindu.com/news/national/karnataka/parents-stage-protest-against-school-closure-under-kps-magnet-scheme-in-hubballi/article71872821.ece",
+      "published": "2026-12-31T04:25+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/aayztm/article71873773.ece/alternates/LANDSCAPE_1200/9727_30_12_2026_18_16_24_1_31BGMKPSPROTEST1.JPG",
+      "tags": [],
+      "also_covered_by": [
+        "Times of India: Hubballi"
+      ],
+      "score": 133.33
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: Karnataka",
+      "title": "Congress coordination panel: Managing power equations, preparing for 2028 polls",
+      "description": "Congress forms a five-member Karnataka coordination panel to institutionalise decision-making, bridge party-government gaps, and sharpen 2028 electoral preparation",
+      "link": "https://www.thehindu.com/news/national/karnataka/congress-coordination-panel-managing-power-equations-preparing-for-2028-polls/article71872474.ece",
+      "published": "2026-12-30T22:45+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/5h6z30/article71873003.ece/alternates/LANDSCAPE_1200/Congress_02.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 129.38
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: Karnataka",
       "title": "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
       "description": "The three associations that have been on a strike for two weeks now announced that they will continue the strike till their demands are met.",
       "link": "https://www.thehindu.com/news/national/karnataka/quarry-and-crusher-plant-owners-meet-with-karnataka-chief-minister-remains-inconclusive-strike-to-continue/article71873917.ece",
@@ -29,312 +56,308 @@
       "image": "https://th-i.thgim.com/public/incoming/9hedr5/article71874019.ece/alternates/LANDSCAPE_1200/DJI_0659.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.07
+      "score": 124.53
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Centre likely to release ₹4,000 crore drought relief to Karnataka in two days, says H.D. Kumaraswamy",
-      "description": "Union Minister accuses State government of politicising the issue; questions utilisation of rural employment funds",
-      "link": "https://www.thehindu.com/news/national/karnataka/centre-likely-to-release-4000-crore-drought-relief-to-karnataka-in-two-days-says-hd-kumaraswamy/article71873126.ece",
-      "published": "2026-12-30T15:06+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/5tkah1/article71873520.ece/alternates/LANDSCAPE_1200/Challenge-accepGRAGVUSO8.3.jpg.jpg",
+      "source": "Times of India: Bengaluru",
+      "title": "She was 'ghar ki only beti' but wanted a Rs 10-12 lakh wedding instead of the Rs 45 lakh celebration her parents planned; Bengaluru CA's LinkedIn post sparks debate on lavish…",
+      "description": "A chartered accountant in Bengaluru shared her friend's disagreement with her parents over a Rs 45-lakh wedding budget. The bride-to-be preferred a wedding costing Rs 10-12 lakh, saying money could support travel, investments or security. Her parents had planned functions, a venue and a guest list…",
+      "link": "https://timesofindia.indiatimes.com/city/bengaluru/she-was-the-ghar-ki-only-beti-but-wanted-a-rs-10-12-lakh-wedding-instead-of-the-rs-45-lakh-celebration-her-parents-planned-bengaluru-cas-linkedin-post-sparks-debate-on-lavish-indian-weddings-and-financial-freedom/articleshow/137189025.cms",
+      "published": "2026-12-31T05:51+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137189633,imgsize-1601233.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 130.23
+      "score": 139.33
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "Times of India: Mysuru",
-      "title": "Mandya police tighten security ahead of New Year celebrations",
-      "description": "Traffic restrictions will come into effect from 5 p.m. on December 31, barring vehicles from the beachfront stretch; parking will also be prohibited between Sea Queen Junction and Gandhi Road Junction; vehicles parked illegally or found obstructing traffic will be towed away, with owners required…",
-      "link": "https://timesofindia.indiatimes.com/city/mysuru/mandya-police-tighten-security-ahead-of-new-year-celebrations/articleshow/137178116.cms",
-      "published": "2026-12-30T17:17+00:00",
-      "image": "https://static.toiimg.com/photo/msid-47529300.cms",
+      "source": "Times of India: Bengaluru",
+      "title": "43 tourists from Karnataka stranded in Jammu & Kashmir’s snowfall and avalanche-hit Gurez resume long journey back home via New Delhi after authorities reassess situation",
+      "description": "Speaking to The Hindu, KSDMA Commissioner S. Honnamba said that the tourists had travelled to Jammu and Kashmir as part of a group tour arranged through a travel agency",
+      "link": "https://timesofindia.indiatimes.com/city/bengaluru/43-tourists-from-karnataka-stranded-in-jammu-kashmirs-snowfall-and-avalanche-hit-gurez-resume-long-journey-back-home-via-new-delhi-after-authorities-reassess-situation/articleshow/137181403.cms",
+      "published": "2026-12-31T00:27+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137181402,imgsize-2620467.cms",
       "tags": [],
       "also_covered_by": [
-        "The Hindu: National"
+        "The Hindu: Bengaluru"
       ],
-      "score": 129.27
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Karnataka Chief Minister D.K. Shivakumar chairs meeting on Harohalli as fourth site for Bengaluru’s second airport",
-      "description": "The State government had decided on three sites: Choodahalli and Somanahalli, off Kanakapura Road, and a third site off Nelamangala–Kunigal Road.",
-      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-dk-shivakumar-chairs-meeting-on-harohalli-as-fourth-site-for-bengalurus-second-airport/article71873984.ece",
-      "published": "2026-12-30T19:16+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/g9gqc1/article71874117.ece/alternates/LANDSCAPE_1200/TH27-PTI-CongreGDDH07P2N.3.jpg.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 136.07
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Yaduveer seeks crash barriers on Bengaluru-Mysuru highway",
-      "description": "Urges Union Minister Nitin Gadkari to expedite Peripheral Ring Road project in Mysuru",
-      "link": "https://www.thehindu.com/news/national/karnataka/yaduveer-seeks-crash-barriers-on-bengaluru-mysuru-highway/article71873165.ece",
-      "published": "2026-12-30T14:24+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/ochx5k/article71873298.ece/alternates/LANDSCAPE_1200/2303_7_10_2026_17_55_17_3_MPYADUVEERPC.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 129.26
+      "score": 127.76
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Tejashwi Yadav accuses Samrat Choudhary govt of abolishing women reservation in Bihar",
-      "description": "Mr. Yadav has reacted over the today’s cabinet decision in which proposal to fill the vacant posts by male candidates if eligible female candidates are not available under the 35% horizontal reservation provided to them (women).",
-      "link": "https://www.thehindu.com/news/national/bihar/tejashwi-yadav-accuses-samrat-choudhary-govt-of-abolishing-women-reservation-in-bihar/article71873313.ece",
-      "published": "2026-12-30T21:15+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/k4v50t/article71874186.ece/alternates/LANDSCAPE_1200/20261202130L_AjikdLr.jpg",
+      "title": "Indian Presidential election to Assembly polls: Major upcoming events in 2027",
+      "description": "Major national and global events in 2027: While India will witness Presidential election and Assembly polls in seven States, United Nations will see a new Secretary-General at its helm next year",
+      "link": "https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece",
+      "published": "2026-12-31T05:28+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/k3jny9/article71826521.ece/alternates/LANDSCAPE_1200/murmu-aap-punjab%20polls.jpeg",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.84
+      "score": 138.8
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Trinamool demands manual ballot for Zero Hour notices, calls Winter Session ‘farce’",
-      "description": "Derek O’Brien says computer-based system lacks transparency, accuses government of curtailing parliamentary scrutiny; eight Trinamool Congress MPs write to Rajya Sabha Chairman",
-      "link": "https://www.thehindu.com/news/national/trinamool-demands-manual-ballot-for-zero-hour-notices-calls-winter-session-farce/article71872845.ece",
-      "published": "2026-12-30T20:01+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/t2us3r/article71873076.ece/alternates/LANDSCAPE_1200/20261230283L.jpg",
+      "title": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
+      "description": "The government constituted the Delimitation Commission to redraw Lok Sabha and Assembly constituencies, within a month of Parliament approving the historic legislation to implement a 33% women's quota in legislatures by 2029",
+      "link": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
+      "published": "2026-12-31T04:39+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/8bu78/article71875337.ece/alternates/LANDSCAPE_1200/TH16-Sobhana-InGNMGUKVTC.4.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 137.12
+      "score": 137.66
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
-      "description": "Five Lok Sabha members and five MLAs from each State will be nominated as associate members to assist the Commission; they will not have voting rights or the authority to sign its decisions",
-      "link": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
-      "published": "2026-12-30T19:35+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/ca74jo/article71874133.ece/alternates/LANDSCAPE_1200/20261201550L.jpg",
+      "title": "Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran",
+      "description": "Nainar Nagenthran demanded the resignation of Chief Minister C. Joseph Vijay and Nirmal Kumar for having “failed” to uphold the rule of law and ensure public safety",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/madurai-central-prison-riots-expose-tvk-led-governments-administrative-failure-nainar-nagenthran/article71875244.ece",
+      "published": "2026-12-31T04:08+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/zfild5/article71875278.ece/alternates/LANDSCAPE_1200/PTI12_30_2026_000446B.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.5
+      "score": 136.94
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "Times of India: India",
-      "title": "Pavan Kapoor takes over as foreign secretary",
-      "description": "Pavan Kapoor Assumes Charge as Foreign Secretary, to Serve until December 2028 Republic World",
-      "link": "https://timesofindia.indiatimes.com/india/pavan-kapoor-takes-over-as-foreign-secretary/articleshow/137181994.cms",
-      "published": "2026-12-30T20:24+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137181999,imgsize-63596.cms",
+      "title": "'Will redraw electoral map': Congress questions ex-SC judge SC Sharma, CEC Gyanesh Kumar's appointment to delimitation panel",
+      "description": "The Centre has constituted a delimitation commission led by retired Supreme Court judge S C Sharma. Congress raised concerns over possible conflicts linked to his son’s Election Commission role and cases involving the poll body. It also pointed to Sharma’s order shielding Gyanesh Kumar’s daughter…",
+      "link": "https://timesofindia.indiatimes.com/india/will-redraw-electoral-map-congress-questions-ex-sc-judge-sc-sharma-cec-gyanesh-kumars-appointment-to-delimitation-panel/articleshow/137186579.cms",
+      "published": "2026-12-31T03:51+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137187214,imgsize-100576.cms",
       "tags": [],
-      "also_covered_by": [
-        "Republic World"
-      ],
-      "score": 133.65
+      "also_covered_by": [],
+      "score": 136.54
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Chief Minister Vijay allocates Municipal Administration portfolio to Aadhav Arjuna",
-      "description": "Aadhav Arjuna will be redesignated as Minister for Municipal Administration, Public Works and Sports Development",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/chief-minister-vijay-allocates-municipal-administration-portfolio-to-aadhav-arjuna/article71874022.ece",
-      "published": "2026-12-30T17:27+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/3xh3m2/article71874024.ece/alternates/LANDSCAPE_1200/4871_8_10_2026_21_34_36_1_DSC_2856.JPG",
+      "title": "Five more held in Chhattisgarh Assembly vandalism case; total arrests rise to 26",
+      "description": "The five accused were produced before a local court, which sent four of them to judicial custody and remanded a woman accused in police custody for three days, officlas said",
+      "link": "https://www.thehindu.com/news/national/chhattisgarh/five-more-held-in-chhattisgarh-assembly-vandalism-case-total-arrests-rise-to-26/article71875204.ece",
+      "published": "2026-12-31T03:26+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/qi7i4w/article71875206.ece/alternates/LANDSCAPE_1200/4col_Lead_StoryGDDGVMT8F.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 133.52
+      "score": 135.95
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "Le Monde (English)",
-      "title": "French police launch new unit to target migrant boats",
-      "description": "Britain in April signed a three-year deal worth about £660 million ($762 million) with France to fund extra law enforcement personnel and help stop migrant crossings.",
-      "link": "https://www.lemonde.fr/en/france/article/2026/12/30/french-police-launch-new-unit-to-target-migrant-boats_6816361_7.html",
-      "published": "2026-12-30T12:43+00:00",
-      "image": "https://img.lemde.fr/2025/12/08/625/0/7505/3752/644/322/60/0/1115178_ftp-1-wfbdoea1uhir-b2cc5096387749b7aa55ae6666d05fcd-0-5f33d40c258a4a0c9d32c747090bc9ff.jpg",
+      "source": "The Guardian",
+      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "description": "Failure to improve people’s lives and persistent corruption allegations cost the party dearly in recent elections As the dust settled on November’s local elections, South Africans faced a familiar sight: the once mighty African National Congress in decline. As the party prepares to choose a new…",
+      "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "published": "2026-12-31T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a398f743118718363a10f34ab3d8e",
       "tags": [],
-      "also_covered_by": [
-        "Euronews"
-      ],
-      "score": 122.9
+      "also_covered_by": [],
+      "score": 117.55
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
+      "description": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months…",
+      "link": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+      "published": "2026-12-31T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/08811976d751965d867860adadbe0e04e1787078/461_0_3768_3016/master/3768.jpg?width=140&quality=85&auto=format&fit=max&s=3da5f63146221fd0e495e2f7973dfe7b",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.55
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "‘Everything was smashed and broken’: the aftermath of June’s racist attacks in Belfast",
+      "description": "Many who were forced to flee as masked men set their homes alight are still living in temporary accommodation “They broke out all the windows and the door, and then they started coming inside our house,” Ladislav Jakab said. “I had to leave it the moment it was attacked.” Jakab lived with his wife…",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/31/belfast-racist-attacks-june-2026-victims-aftermath",
+      "published": "2026-12-31T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/fba16d8e1aa353006a58ca9399dfc7a80100a52c/52_0_2895_2317/master/2895.jpg?width=140&quality=85&auto=format&fit=max&s=e314c2b302d2d3542dbab24d09e94927",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.55
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+      "description": "Customers of credit checking company, Equifax, also receive email about potentially fraudulent activity Get our breaking news email , free app or daily news podcast Woolworths says its two recent cyber-attacks have cost the company about $1bn in sales between 8 and 30 December. The Woolworths…",
+      "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+      "published": "2026-12-31T05:37+00:00",
+      "image": "https://i.guim.co.uk/img/media/7feb6a68604e7250d7959a890a9b280ad394cddd/429_0_6463_5173/master/6463.jpg?width=140&quality=85&auto=format&fit=max&s=810da9bf5075c2b39fcb82d45fd6dadf",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.0
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Connecticut man inherited a $1.225m property, hid it in a trust during divorce, and lost it to wife",
-      "description": "A dispute over inherited real estate shaped the Palazzo divorce: Connecticut’s Appellate Court upheld the award of Mark Palazzo’s four-acre Greenwich property to Andrea. Mark inherited it in 2011, but Andrea said she discovered his ownership in 2019. The couple kept separate finances, and rental…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-connecticut-man-inherited-his-neighbours-property-now-valued-at-1-225-million-but-his-wife-said-he-told-her-he-only-managed-it-he-put-it-in-a-trust-during-their-divorce-and-judges-have-upheld-giving-it-to-her/articleshow/137134472.cms",
-      "published": "2026-12-30T21:29+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137134623,imgsize-1418705.cms",
+      "title": "A couple clearing brush in their Kent, Ohio, backyard found a 6.5-inch stone spear",
+      "description": "While clearing brush in Kent, Ohio, David and Katy Swank uncovered a Flint Ridge spear point dating back roughly 9,000 years, to the Early Archaic period. Researchers identified it as a St. Charles dovetail and found no edge wear. Surface marks suggest it traveled in a sheath or bag, perhaps…",
+      "link": "https://timesofindia.indiatimes.com/science/archaeology/a-couple-clearing-brush-in-their-kent-ohio-backyard-found-a-6-5-inch-stone-spear-point-that-archaeologists-dated-to-about-9000-years-ago-researchers-say-it-is-among-the-largest-examples-of-its-type-and-may-have-been-a-prestige-object/articleshow/137170775.cms",
+      "published": "2026-12-31T05:35+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137171314,imgsize-186216.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.15
+      "score": 116.95
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Chinese engines are powering new wave of Russian drones, experts say",
+      "description": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack drone can reach…",
+      "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+      "published": "2026-12-31T05:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/3a3ca0a6e8e047c963d9ec4f00441a38d8a4029b/330_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=045ed3fa2f8fe0633b2c2de5b2fa8a30",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.15
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+      "description": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the…",
+      "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "published": "2026-12-31T05:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/e5a02bbd981efb3341f5118a2a28c6c0ebc7fe54/531_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=ddec56efea9053165e814176b1e55e29",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.15
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "New South Wales father dies at 100, leaving A$2.12m estate to three sons as youngest's claim fails",
-      "description": "A court dismissed Graeme MacKenzie’s inheritance claim, citing his assets and estrangement. John MacKenzie’s 2019 will left his estate to three sons, excluding Graeme and his children. Their relationship broke down after Graeme left the marine engineering business and pursued a dispute settled in…",
-      "link": "https://timesofindia.indiatimes.com/world/australia/a-new-south-wales-father-died-at-100-and-left-his-a2-12-million-net-estate-to-three-of-his-four-sons-his-youngest-had-been-estranged-for-about-18-years-and-a-judge-has-now-rejected-his-inheritance-claim/articleshow/137129596.cms",
-      "published": "2026-12-30T20:32+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137129897,imgsize-1531029.cms",
+      "title": "English couple fears losing home's lower floor over £50 water tank deal",
+      "description": "Howard Smith and Julie's Drayton home was built around a disused water tank and faces a pipeline. Southern Water plans a tunnel at least fifteen metres beneath it for the Havant water recycling project. Smith worries a £50 payment for underground rights could affect ownership, insurance and resale…",
+      "link": "https://timesofindia.indiatimes.com/world/uk/an-english-couples-2-million-home-is-built-around-an-old-water-tank-a-water-company-offered-50-for-the-ground-below-and-they-fear-losing-the-lower-floor/articleshow/137132516.cms",
+      "published": "2026-12-31T04:33+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137132597,imgsize-755977.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.82
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-      "description": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society. The 29-year-old, who was speaking…",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
-      "published": "2026-12-30T19:53+00:00",
-      "image": "https://i.guim.co.uk/img/media/6c87a0eb83c3faa99eb0131a84931d0e79984580/503_0_5028_4023/master/5028.jpg?width=140&quality=85&auto=format&fit=max&s=de2fb723cd667afc4e4bbe0ebecd92e3",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 114.93
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-      "description": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific Global temperatures have returned to more than 2C above preindustrial levels as the latest, record-breaking El Niño shows no sign of fading. Worst hit is the Pacific region, which enters the new year…",
-      "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-      "published": "2026-12-30T19:50+00:00",
-      "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 114.85
+      "score": 115.52
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "An Alberta man used a mountain road for 20 years; a mining company later gated it, and a judge rejected his claim it was public",
-      "description": "An Alberta court dismissed Vern Emard’s bid to declare Grassy Mountain Road public or secure access rights. Emard used the route since 1993, but landowners installed a locked gate and claimed ownership. The judge found agreements and usage evidence showed owners retained control; public use did not…",
-      "link": "https://timesofindia.indiatimes.com/world/canada/an-alberta-man-used-a-mountain-road-to-reach-his-land-for-more-than-20-years-then-a-mining-company-bought-land-along-it-and-put-up-a-locked-gate-and-a-judge-rejected-his-claim-that-the-road-was-public/articleshow/137133084.cms",
-      "published": "2026-12-30T19:29+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137133197,imgsize-2032913.cms",
+      "title": "'Wants to cause us harm': Maldives President Muizzu takes veiled swipe at a 'neighbour'",
+      "description": "President Mohamed Muizzu accused a neighbouring country of trying to dictate the Maldives’ affairs after reports said his aide, Mohamed Ikram Abdul Latheef, was denied entry into India. New Delhi said it was investigating the matter, while sources suggested Latheef tried to enter India on a wrong…",
+      "link": "https://timesofindia.indiatimes.com/world/south-asia/wants-to-cause-us-harm-maldives-president-muizzu-takes-veiled-swipe-at-a-neighbour/articleshow/137187643.cms",
+      "published": "2026-12-31T05:21+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137188955,imgsize-96754.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.35
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Community Builds Massey New Home: Volunteers build her a house; old door and swing preserved",
-      "description": "After 38 years as secretary at Pocola Elementary School, Onie Massey had supported generations of students. When her father's deteriorating home was condemned, police officers planned repairs but soon realized it could not be saved. Local businesses and volunteers built Massey a new home in 33…",
-      "link": "https://timesofindia.indiatimes.com/world/us/an-oklahoma-school-secretary-served-students-for-38-years-before-facing-a-condemned-home-built-by-her-father-local-police-officers-businesses-and-volunteers-built-her-a-new-house-at-no-cost-in-just-33-days/articleshow/137159780.cms",
-      "published": "2026-12-30T19:27+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137159992,imgsize-68892.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 114.31
+      "score": 88.62
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Hogmanay set for snow as Met Office issues yellow weather warning across Scotland",
-      "description": "Snowfall in England and Wales is predicted to be ‘patchy’, but flurries have already begun to land in Edinburgh It may not have been a white Christmas, with high temperatures making it one of the balmiest on record , but the arrival of nippier weather means Hogmanay revellers in Scotland could see…",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve",
-      "published": "2026-12-30T19:05+00:00",
-      "image": "https://i.guim.co.uk/img/media/49db003e9c0c589d53018763893d6db079e3edaa/1365_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=7860add686b98312d52ed1412df8d660",
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "description": "Lawmakers and automotive giants had sounded ​the alarm over national security and job concerns President Donald Trump has signed legislation to ban Chinese ⁠cars sales in the US until at least 2042 after ⁠lawmakers sounded ​the alarm on national security and job concerns, a White House official…",
+      "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "published": "2026-12-31T05:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.82
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
-      "description": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to US in Miami When Crystyan Hernandez fled Cuba for Miami in 2015, he aspired to return one…",
-      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "published": "2026-12-30T21:43+00:00",
-      "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 89.49
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-      "description": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a Cuban military base on Monday, the secretary of state, Marco Rubio, got on the phone to Raúl…",
-      "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-      "published": "2026-12-30T19:58+00:00",
-      "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&quality=85&auto=format&fit=max&s=3c590e5eb664b3a0de22336f949abdcb",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 87.04
+      "score": 88.5
     },
     {
       "category": "Business",
       "subregion": "India",
       "source": "The Hindu: Business",
-      "title": "Adani rejects Congress claim of 1.5 lakh acres of Adivasi land gift, says 42,455 acres in list linked to projects it has no role in",
-      "description": "In a detailed rebuttal, the group said the Congress annexure neither establishes that the entire acreage belongs to the Adani Group nor provides evidence that the land in question is Adivasi-owned",
-      "link": "https://www.thehindu.com/business/Industry/adani-rejects-congress-claim-of-15-lakh-acres-of-adivasi-land-gift-says-42455-acres-in-list-linked-to-projects-it-has-no-role-in/article71874049.ece",
-      "published": "2026-12-30T18:02+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/oni81/article71874053.ece/alternates/LANDSCAPE_1200/2026-10-28T090231Z_336130509_RC2H9BA6VGL7_RTRMADP_3_ADANI-ENTR-RESULTS.JPG",
+      "title": "Zoho reports data breach, says customer passwords not exposed",
+      "description": "The notification added that “Data stored in applications remain unaffected”",
+      "link": "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece",
+      "published": "2026-12-31T05:48+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/69vgo8/article71875446.ece/alternates/LANDSCAPE_1200/2025-05-01T103446Z_403336557_RC2TXU9E908X_RTRMADP_3_ZOHO-SEMICONDUCTOR.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 112.33
+      "score": 117.27
     },
     {
       "category": "Business",
       "subregion": "India",
       "source": "Times of India: Business",
-      "title": "AI may displace 15-20 lakh tech jobs in India by 2031, create up to 40 lakh new roles",
-      "description": "AI may displace 15–20 lakh technology jobs by 2031, while creating up to 40 lakh opportunities. Niti Aayog’s report says automation may affect tasks, while AI could augment work and reshape roles. Government cited labour protections, including notice, compensation, re-employment preference and a…",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/ai-may-replace-up-to-20-lakh-indian-tech-jobs-but-generate-40-lakh-new-opportunities-by-2031/articleshow/137178358.cms",
-      "published": "2026-12-30T17:39+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137178717,imgsize-207098.cms",
+      "title": "Which are the top stocks to buy on December 31, 2026?",
+      "description": "Top stock market recommendations: Meesho, Kalyan Jewellers, and Krishna Institute Of Medical Sciences are the top stocks to buy on December 31, 2026 as recommended by Aakash K Hindocha, Vice President - Research, Nuvama Professional Clients Group/Nuvama Wealth.",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-31-2026-meesho-kalyan-jewellers-krishna-institute-of-medical-sciences-best-stocks-to-buy-today/articleshow/137189524.cms",
+      "published": "2026-12-31T05:46+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137189565,imgsize-716773.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 111.81
+      "score": 117.22
     },
     {
       "category": "Business",
       "subregion": "Global",
       "source": "The Guardian: Business",
-      "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
-      "description": "The funds may be used for crisis and suicide lifelines, youth mental health programs, and youth-focused initiatives Snap agreed on Wednesday to pay up to $500m to settle a lawsuit brought by dozens of states that claimed the social media company violated child privacy laws and was designed to be…",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
-      "published": "2026-12-30T16:26+00:00",
-      "image": "https://i.guim.co.uk/img/media/e8a578d89c3d333db6d84fe7baf65980ebc54b3a/921_488_4491_3593/master/4491.jpg?width=140&quality=85&auto=format&fit=max&s=2c12398dbca1d540f277c42cf0a01b81",
+      "title": "Gucci boss apologises after saying top customers ‘milked like cows’ – video",
+      "description": "A leaked video filmed at a recent employee meeting shows Luca de Meo, CEO of Gucci’s owner, Kering, describing its top customers as ‘crazies’ whom the company has chosen to ‘milk like cows’. He also said its most valuable clients, who spend tens of thousands of euros annually, ‘must have some kind…",
+      "link": "https://www.theguardian.com/business/video/2026/dec/31/gucci-boss-luca-de-meo-apologises-after-saying-top-customers-milked-like-cows-kering-video",
+      "published": "2026-12-30T23:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/315_742_6247_4997/master/6247.jpg?width=140&quality=85&auto=format&fit=max&s=b9d028248efe270cc226b70737cf58fc",
       "tags": [],
       "also_covered_by": [],
-      "score": 110.09
+      "score": 108.68
     },
     {
       "category": "Business",
       "subregion": "India",
-      "source": "The Hindu: Business",
-      "title": "Tata Trusts dispute: Charity Commissioner asks SRTT to expand board to six, drop two perpetual members",
-      "description": "The current three perpetual Trustees of SRTT are Noel Tata, Jimmy Tata and Jehangir H.C. Jehangir — two of them have to now shed that status",
-      "link": "https://www.thehindu.com/business/Industry/tata-trusts-dispute-charity-commissioner-asks-srtt-to-expand-board-to-six-drop-two-perpetual-members/article71871403.ece",
-      "published": "2026-12-30T16:14+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/22a7uf/article71871463.ece/alternates/LANDSCAPE_1200/2026-09-18T042918Z_84061057_RC2Z6LAW3730_RTRMADP_3_TATA-INDIA.JPG",
+      "source": "Republic World: Business",
+      "title": "Sensex, Nifty Open Flat in Final Trading Session of 2026; Volatility, Global Cues Keep Investors Cautious - Republic World",
+      "description": "Sensex, Nifty Open Flat in Final Trading Session of 2026; Volatility, Global Cues Keep Investors Cautious Republic World",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbUdrVzkwTURfWm5pLTF3YUV3V3RMZmFQM1QwZ0luYzY4LVRPbW82Sk11Q2lsUnVaQVlhbHhQQm5ITlRBM0pUeW9LVWNCMGgtTGVZb3p3eFI0T3JTUkwtVzVRS0IwYzEyYmExZXdqMkRlSHllZnRaWHI1bm9xamV6eHdWMUxlRUVJZTBYajFzRnNLbUpQeUsyaEsyb2hrWEVIMnZDbmZudFBoc1hLTzdTZVlHTVdfdUd0LUhTd1dyeVQtdEdka290RzhRZGxZc3c1aDFRbWQzSnBVRW9JWFRSR3Z6dzB6M05xTHlieUlrSVXSAfYBQVVfeXFMUEk1SVdRWE5wWTl1MV9XN1llcXJFYXlOcWxmMFlGS0laMnM2R2ktNEVGVFg2TTlieWV0TVN3eDZxc1pDWm9pU1lkQmduUms0akNkM1NCSjF1QU0tRWFWZUVna3BxaWpQM3RCbmNnQmtXaVpkbVB3ZXJGSndkS1pZU2ZnNF9hZFk2TFpZdlFDazdqbEYwSi05OTR6V280NEtCV3R3dVdsUkJrekN5VENreWktWDVfYUtYSG16MHplRVZ0SkhtR0R2T2s4T3dPTDJCTElXMzRlT2dpSlNPbVppVGhKbmN1UXZOMEJHNjZGUVNqVFRnMzFR?oc=5",
+      "published": "2026-12-31T04:12+00:00",
+      "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.81
+      "score": 107.02
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "The Hindu: Tech",
+      "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
+      "description": "\"Some microscopic number of Anthropic coding examples is irrelevant,\" compared with the roughly 130 trillion tokens that are used to train Grok, the SpaceX and Tesla CEO wrote on X",
+      "link": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece",
+      "published": "2026-12-31T05:13+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/v218ih/article71875166.ece/alternates/LANDSCAPE_1200/2026-12-11T234106Z_612188576_RC2Y5PA9KQKL_RTRMADP_3_PEOPLE-ELON-MUSK.JPG",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.45
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "Times of India: Tech",
+      "title": "Went hands-on with Apple's new (RED) collection, and the fun is in the little details - The Times of India",
+      "description": "Went hands-on with Apple's new (RED) collection, and the fun is in the little details The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMzljczA0Y0VPM3RFdFZ3QVd5RC0yYWszNl9FQ2R5ZlZnQ2hqRzNVUXlWTjFIbWctNlpXaVBPc2Y0d1MxaU03bzJ5M3NUalN0Y0VoRnJFTjJPX0x2VVIxaEIyUXloeGVIWVJRYm5JRkJLOTZMRWRvOUcyRF8xLWc3bmp3WUFDcVBSaFAwWGZsXzFvZFZOUjBrSU54cEM0LVlRN1dVcWoxUDBFdUpPd0p4anFYa3FfZjZWWXEyUjlLM1lGNnpfMVJldGIxdmFPNmdOTzdqYzRFOUJIQjhWV05ZajZ0Wi00bDRQZWtpR1d3U0JJVW9TYTRr0gH8AUFVX3lxTFAtMlhqOFJROEtYXzVGWFFtNl9sWnpYQjhKQTQxNk9GRXZUOHAteGRveUxjWE5XZFNXaG44YjExYVJtZHRQRlhEaVJUVVYycjFmSHRHSkhIY0JuZDJoOEY3dmdjZEoxcXI4akx0M3hPS1hwNTlydTNZdnNXVUMwQlQ0Mmo2dF8wU0dIS3JmYlJOU1Q4MmhWcWExRGZnOFl4Wk9IWTY1SmRCZDRnWUNlZkpOTmhGVzhVd1VUVjNSakhhTXFtZUhnTkVRLXY4S1hKb3pwc1JIc1UzTGVraFBDeWVxS09RampGYXMxczhTSWhzRFZHZEVlMmh4c24zVQ?oc=5",
+      "published": "2026-12-31T05:51+00:00",
+      "image": "",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 109.32
     },
     {
       "category": "Technology",
@@ -347,35 +370,7 @@
       "image": "https://image.theregister.com/?imageId=5318640&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.12
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "The Hindu: Tech",
-      "title": "Google says hacker accessed code from two AI models",
-      "description": "Google did not address whether the underlying model weights were copied",
-      "link": "https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece",
-      "published": "2026-12-30T05:54+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/f6pp09/article71871466.ece/alternates/LANDSCAPE_1200/2026-12-16T191547Z_1776924375_RC25QKAAAP0G_RTRMADP_3_GOOGLE-PARENTS-LAWSUIT.JPG",
-      "tags": [],
-      "also_covered_by": [
-        "Times of India: Tech"
-      ],
-      "score": 113.34
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "Times of India: Tech",
-      "title": "As Snap joins Meta in 'historic' social media settlement, Meta communications head Andy Stone again 'mess - The Times of India",
-      "description": "As Snap joins Meta in 'historic' social media settlement, Meta communications head Andy Stone again 'mess The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxONlVWR0dPem95NHJxNXFSaTJaRmlnT2NSNzQwVkI0ZHpBRktJSWVubTF1TUd4Tl85aDdPbS16WXN3M2V4NlBfXzB6bUstby0zN3NnZDUwblp6LW9TbDl2ZEs0R2ItM1V1ZGRlcGVZOFRqLXVkclRzVG5aZUE5eG9Ec1ZTSG91TDlzdXZQbDF1dk1hVjhFTVBoUFpWYURyRF9ZR1loZHAtMGh1YkhSNjM1c200Z3dyUjFuVzlvdFdJTjFWa2Z2YzByUkp6aFdvT09Tc0VzWWdLTE0tejNlQUxOZFFSamUzdm9OVVM2NjZRaTNIZjJ2WmtxaGladGhQWmtUcG1pX1JTLXVVSHh2YVNiQ2tZS0pkV0gzZUhHOEhzSFI0TVVKdGhjTEJwYlVuVzlmN3F1ZG8tMW1DVTYwcTBURUNRVF9JMlkxRU1hXzRxTzhrR1Y0VzRvQkp3OE5yZkh5eFJCeHhJajZCUdIB7wJBVV95cUxPZ01PdmlRR1hLeVAtZ2pkTVUwMVk3N2xDUlpKUFJfWWVBSU1wM19DbXczcGpUQlpwak5fNWZnQTVKWHVBdTZ5MXlMZUlYVk13bVF3OUQxMnVqQXMxM3ZxcnlWYThQS1hKUXBCMU1Pc21JXzNwWDNpWkN5THQ3NzduSFZYRFBKOWU0WWRlZGhNV3Q0b2xtTXdZUmVrbUsyVjJqR0lJa2txT3hCczFnS1FYY1FSa3B5V3J0QmlNYlVhNzhJeVlMN3dveTBTeFpnT1kycDhselA1SU96YkVfOWlvUmxOTm1xMk1VMjJOVk9WVVgwdVJpZFFrR1liRWVBSzg4cHpPb0FoR0NxSUwxMzgtSmt1ZXJoS0FWazdCVW96N3BoTy1haVJUaFNsd3BEa0NGYk5jS28wVDdPc1ZZbUh6b1kyNW1VSEZJT2hiOWdXd1hEbkRIdFItY25VYmhMNld6RnlveVdqNVdIYzRCNDAw?oc=5",
-      "published": "2026-12-30T19:28+00:00",
-      "image": "",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 106.33
+      "score": 103.58
     },
     {
       "category": "Technology",
@@ -388,20 +383,20 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 64.7
+      "score": 53.16
     },
     {
       "category": "Science",
       "subregion": "Global",
       "source": "Phys.org",
-      "title": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
-      "description": "Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at microscopic pits and scratches reveals it often ate leaves and shrubs instead.",
-      "link": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
-      "published": "2026-12-30T20:00+00:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/microscopic-tooth-mark.jpg",
+      "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+      "description": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire…",
+      "link": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+      "published": "2026-12-31T01:20+00:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-identifies-invas.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.08
+      "score": 111.0
     },
     {
       "category": "Science",
@@ -414,7 +409,7 @@
       "image": "https://static.toiimg.com/photo/msid-137130065,imgsize-110548.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 106.04
+      "score": 94.49
     },
     {
       "category": "Science",
@@ -427,7 +422,7 @@
       "image": "https://th-i.thgim.com/public/incoming/bdr3fm/article71872360.ece/alternates/LANDSCAPE_1200/20261230127L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.02
+      "score": 91.47
     },
     {
       "category": "Science",
@@ -440,7 +435,35 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 101.23
+      "score": 89.68
+    },
+    {
+      "category": "Music",
+      "subregion": "Trending",
+      "source": "Billboard",
+      "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting",
+      "description": "The rapper faces three felony charges following his Tuesday (Dec. 29) arrest.",
+      "link": "https://www.billboard.com/music/music-news/rapper-lil-tony-arrested-murder-charge-fatal-shooting-1236415380",
+      "published": "2026-12-31T01:25+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/2308165933-e1798567183418.jpg?w=237&h=147&crop=1",
+      "tags": [],
+      "also_covered_by": [
+        "XXL Magazine"
+      ],
+      "score": 137.13
+    },
+    {
+      "category": "Music",
+      "subregion": "Trending",
+      "source": "Billboard",
+      "title": "Miley Cyrus Reveals Secret to Sculpted Arms After Grammys Performance Had Everyone Talking: Shop Equipment Here",
+      "description": "As many of us map out our fitness goals for the new year, Miley Cyrus is letting us in on one of her go-to workouts.",
+      "link": "https://www.billboard.com/culture/product-recommendations/miley-cyrus-workout-secret-shop-fitness-equipment-online-1236415330",
+      "published": "2026-12-31T03:20+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Miley-Cyrus-Favorite-Workout-ViPR-PRO-4KG-Online.jpg?w=942&h=623&crop=1",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 121.82
     },
     {
       "category": "Music",
@@ -453,33 +476,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/Question-mark-with-headphones-1800.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 124.95
-    },
-    {
-      "category": "Music",
-      "subregion": "Trending",
-      "source": "Billboard",
-      "title": "ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, Including ‘Strangers Showing Up at Our House’",
-      "description": "The rising star also described the ways she's felt \"dehumanized\" by pop stardom in a new essay.",
-      "link": "https://www.billboard.com/music/music-news/adela-invasive-fan-behavior-family-1236415091",
-      "published": "2026-12-30T20:01+00:00",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/12/adela-billboard-2026-bb-14-luisa-opalesky-1200.jpg?crop=0px%2C272px%2C1200px%2C745px&resize=237%2C147",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 123.1
-    },
-    {
-      "category": "Music",
-      "subregion": "Trending",
-      "source": "Billboard",
-      "title": "Future Sued by Ex-Girlfriend for Rape and Domestic Abuse: Read the Full Lawsuit",
-      "description": "Brittni Mealy claims the rapper abused her for years. Billboard has now obtained a public copy of the legal filing.",
-      "link": "https://www.billboard.com/pro/future-sued-rape-domestic-abuse-read-full-lawsuit",
-      "published": "2026-12-30T20:00+00:00",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/06/2268079269-e1780506028550.jpg?w=237&h=147&crop=1",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 123.09
+      "score": 113.41
     },
     {
       "category": "Music",
@@ -492,7 +489,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 98.61
+      "score": 87.06
     },
     {
       "category": "Music",
@@ -505,100 +502,97 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 93.18
+      "score": 81.64
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
       "source": "Times of India: Cricket",
-      "title": "Most wickets in 2026: Arshdeep, Axar in top 10 as Lamichhane finishes at the top",
-      "description": "Arshdeep Singh led India’s international wicket-takers in 2026, collecting 59 wickets in 44 matches across formats. Axar Patel placed eighth with 51 from 42 games, making them India’s only bowlers past 50. Nepal’s Sandeep Lamichhane topped the overall list with 63, while Arshdeep shared fourth with…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/most-wickets-in-2026-arshdeep-singh-axar-patel-in-top-10-as-sandeep-lamichhane-finishes-as-the-leading-wicket-taker/articleshow/137176292.cms",
-      "published": "2026-12-30T16:35+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137176718,imgsize-1324594.cms",
+      "title": "Zimbabwe arrive for three-match ODI series - Full schedule",
+      "description": "Zimbabwe, led by Sikandar Raza, landed in Kolkata for the opening match at Eden Gardens on Sunday. The second ODI will be played in Hyderabad on January 6, while Mumbai will host the third and final match on January 9.",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/india-vs-zimbabwe-sikandar-raza-led-team-arrives-for-three-match-odi-series-full-schedule-venues-and-match-timings/articleshow/137189297.cms",
+      "published": "2026-12-31T05:41+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137189436,imgsize-68634.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 110.3
+      "score": 117.1
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "Times of India: Sports",
-      "title": "‘He couldn't even look after his own wife & child’: Hasin Jahan takes swipe at Shami",
-      "description": "After retiring from Test cricket, Mohammed Shami joined the Rashtriya Lok Dal as its national general secretary. His estranged wife, Hasin Jahan, questioned his record of helping vulnerable people, alleging he entered politics to avoid controversy and make money rather than serve the country. The…",
-      "link": "https://timesofindia.indiatimes.com/sports/off-the-field/he-couldnt-even-look-after-his-own-wife-and-child-hasin-jahan-takes-swipe-at-mohammed-shami-over-political-move/articleshow/137176035.cms",
-      "published": "2026-12-30T15:47+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137176159,imgsize-440316.cms",
+      "source": "Times of India: Cricket",
+      "title": "'India don't have team to win the final': Ex-CSK batter's bold prediction for 27 WC",
+      "description": "Subramaniam Badrinath forecasts a semi-final appearance for India at the 2027 World Cup, but says the title may go to teams better adapted to South African conditions. He warns of coach-player friction and unease in India’s dressing room. India meet Australia in Cape Town on October 7 and Pakistan…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/india-dont-have-the-team-to-win-the-final-former-csk-batters-bold-prediction-for-2027-world-cup/articleshow/137188251.cms",
+      "published": "2026-12-31T04:53+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137188331,imgsize-165916.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 109.2
+      "score": 115.98
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "World Blitz: No medal for India as Carlsen extends his own record with 10th title",
-      "description": "Magnus Carlsen won his record-extending 10th World Blitz Championship title, defeating Turkey’s Ediz Gurel in the final and taking his total world titles to 22. India’s players missed the semifinals, with Arjun Erigaisi finishing sixth and Praggnanandhaa ninth. In the women’s event, China’s Zhu…",
-      "link": "https://timesofindia.indiatimes.com/sports/chess/world-blitz-chess-championship-no-medal-for-india-as-magnus-carlsen-extends-his-own-record-with-10th-title/articleshow/137181044.cms",
-      "published": "2026-12-30T19:13+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137181419,imgsize-101212.cms",
+      "title": "Robbed? How Bodhana's World Blitz C'ship dream derailed after arbiter's error",
+      "description": "At just 11, British chess prodigy Bodhana Sivanandan stunned the field at the World Blitz Championship, reaching the final after defeating three former world champions. But a controversial arbitration decision in Game 3, later admitted as a mistake, denied her a crucial advantage. With the appeal…",
+      "link": "https://timesofindia.indiatimes.com/sports/chess/robbed-how-11-year-old-chess-prodigy-bodhana-sivanandans-world-blitz-championship-dream-derailed-after-arbiters-error/articleshow/137186258.cms",
+      "published": "2026-12-31T02:44+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137186322,imgsize-107133.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 114.0
+      "score": 112.98
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Drama at World Blitz! Controversial draw between Chinese GMs impacts semi-final fates",
-      "description": "Zhu Jiner and Tan Zhongyi drew in the final preliminary round of the Women’s World Blitz Championship. Zhu had held a winning position but accepted Tan’s offer, finishing first with twelve points. Tan qualified for the knockout stage with eleven, edging Stavroula Tsolakidou on Buchholz after…",
-      "link": "https://timesofindia.indiatimes.com/sports/chess/chess-drama-at-world-blitz-controversial-draw-between-chinese-gms-secures-semi-final-spot/articleshow/137176349.cms",
-      "published": "2026-12-30T16:06+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137176457,imgsize-134926.cms",
+      "title": "'Don't want to jinx it': Avani Lekhara on chasing third straight Paralympic gold at LA 2028",
+      "description": "Avani Lekhara is aiming for a third consecutive Paralympic gold at the Los Angeles 2028 Games. Already qualified after winning 10-metre air rifle gold in Tokyo and Paris, she is refining her equipment and training for the coming season. Inspired by Abhinav Bindra, she moved from archery to…",
+      "link": "https://timesofindia.indiatimes.com/sports/more-sports/shooting/dont-want-to-jinx-it-avani-lekhara-on-chasing-third-straight-paralympic-gold-at-la-2028/articleshow/137177267.cms",
+      "published": "2026-12-31T00:28+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137177514,imgsize-340024.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 109.63
+      "score": 109.79
     },
     {
       "category": "Sports",
       "subregion": "World",
       "source": "Al Jazeera Sports",
-      "title": "New Zealand denied historic Test series win over Australia by rain - Al Jazeera",
-      "description": "New Zealand denied historic Test series win over Australia by rain Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdFZfU2V0V3JaZlhXVDI4M2xoMDlveW91QzNmVXNDVGNfVkhMblM4NHlSejhyU0VtWUhidUpEaDVZZXdSNVZUTDNIVUtTc3JiYlBoY2U0NVlsSW9veXBhQ0p6cXhpN3hXMkpuTVhnNklPNEtyaDZHT1RjREpxODBGWnRKQzE0b29fNTgtTlpaeHpWVHlEVFd2TzQtZnVEckp4eVRHZEttUHbSAa4BQVVfeXFMTlNSYmVCTE5MRlVJelhuMG9ob1RmdFFVMjU3bEI2Tjl4TjhiaUdTOHE5VUdCWUJJa2pDYzdRT3hJYW4wVTBGMV9xclM5ZmtqRnJnX0J3eUZxRE9wVTNDQUhNWmNjQWlaODRCeW85NjNzU2R6RGJOSFZBNnlVejA1ZGhyanBNYzZ2WXMwZ2Jzd3lEcGdMVktfUklZZ0NKZzlvQjI1ZVdHRmNGWVNyb0tn?oc=5",
-      "published": "2026-12-30T07:23+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137161665,imgsize-49567.cms",
-      "tags": [
-        "World Sport",
-        "Cricket"
-      ],
-      "also_covered_by": [
-        "Times of India: Cricket"
-      ],
-      "score": 115.44
-    },
-    {
-      "category": "Sports",
-      "subregion": "World",
-      "source": "Al Jazeera Sports",
-      "title": "Aston Villa vs Liverpool LIVE: Premier League - Al Jazeera - Al Jazeera",
-      "description": "Aston Villa vs Liverpool LIVE: Premier League - Al Jazeera Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXQ5OGVyT0ticllfTzVtbzNTYm9yUHRZWVRPeEY4QzIzcEVMbVNobmp2bUhrLVpBcUxtRHVIRTIxbGl6a2FMR3FRcVBTYTk4QVV3SDNJVHdBMjh4VEY0QVlya1hXLXZwUHZUNmxvTHZoSHBRT1lUN3lreFlYM21CZDNSZ0lOb0I5Y1M5YlRHbkJkNE1NbFNQcHp3bzlLV1dTOXRUOEhqd0o1cDFRU1luSUlR?oc=5",
-      "published": "2026-12-30T19:10+00:00",
+      "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list - Al Jazeera",
+      "description": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3ZjaXJBeGE3T181cERpaGx1bWR6azUwV1BSVFhqaXRtM2JLeHFMWDF6UTJZbUM3cHpSRXRnRHhyMzNiQVhWaEMxNzJQYlFKZndCekZ1RU0tMlg0MXNiS3VIZklOZjkxa2xaS1A5c0lEa0t5eWRhVkk5b3N6TTJHd294c1ZHZFVEZkVLbDY0WktjeGxRTVREV0Rmdk5SaGZFSEUyaVNIUGnSAa4BQVVfeXFMTl83SFNieXpfaTBXZjRkSmFSR0xTM0lzWWFvdkhLZ3o2amd6S1BpanhjZDBqdXJjTUoyNGJwbmtkZTVhOTNOa1hHV1NTa1FGVWFMNEZIa3JsSG5kYmVDb0FxclVCaENRdnFYek1tSVNXRXFGa09wTDBYU0tsNXFfRnlSNlY5RGUzeWJYSnRwNjhFejV0dkpCX0FGcWxoclZlU1paOTlNOXFlUklkTG1R?oc=5",
+      "published": "2026-12-31T06:01+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 105.91
+      "score": 109.58
+    },
+    {
+      "category": "Sports",
+      "subregion": "World",
+      "source": "Al Jazeera Sports",
+      "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil - Al Jazeera",
+      "description": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa2Rkcjlvc29mOFVBaFFZYVREUFd2blNoa2k2SWo4Y3Z5ODJjVWdsX0EzMXNYSWk4azBwbFE0bmUxUktmZExzM3otQ2ZQVWlTc0RhbEtoY2lFeUkwTE1fYVNheTVjUjRzRXNNb0F4bjN2emZVRlA0QXRaYU5HR0dCMVV2VFhpVU1Ebm9oWnQ1YmZVSUJKb2xTalI1ME56M1lyTUhN0gGoAUFVX3lxTE5VTjQxRHJwbHYtc2pScXhvT0JscHZXM1dhMWZEc1Bwa1VTcEtRRXRZZWFMY1RYOVhtX05wVmoxZHpxVlZBaXhQMFlPWEY0czZvek9FM1dFUVFFaHNKa09XTnpUUjNydVhTa1YtQ0Z4ajl1bDZFblRfRlFQeXFRVmwxaExfZ1R6c0kwWlByRDZNMkxyeVpXTXNDbzBGSHFZXzh1SEFmd01qbQ?oc=5",
+      "published": "2026-12-30T12:42+00:00",
+      "image": "",
+      "tags": [
+        "World Sport"
+      ],
+      "also_covered_by": [],
+      "score": 85.33
     }
   ]
 }
