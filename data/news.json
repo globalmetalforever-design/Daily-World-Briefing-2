@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:20:02+00:00",
+  "updated_at": "2026-12-31T07:04:33+00:00",
   "edition_date": "2026-12-31",
   "feed_stats": {
     "total": 46,
@@ -20,7 +20,20 @@
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
+      "source": "The Hindu: National",
+      "title": "Karnataka bioenergy board proposes co-ordinated development with Andhra Pradesh",
+      "description": "Board Chairperson S. E. Sudheendra meets AP Deputy Chief Minister Pawan Kalyan in Mangaluru for an elaborate discussion",
+      "link": "https://www.thehindu.com/news/cities/Mangalore/karnataka-bioenergy-board-proposes-co-ordinated-development-with-andhra-pradesh/article71875520.ece",
+      "published": "2026-12-31T06:58+00:00",
+      "image": "https://th-i.thgim.com/public/news/cities/Mangalore/n7wpwo/article71875526.ece/alternates/LANDSCAPE_1200/IMG-20261230-WA0239.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.86
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: National",
       "title": "Parents stage protest against school closure under KPS-MAGNET scheme in Hubballi",
       "description": "They see a conspiracy to hand over public schools to corporates",
       "link": "https://www.thehindu.com/news/national/karnataka/parents-stage-protest-against-school-closure-under-kps-magnet-scheme-in-hubballi/article71872821.ece",
@@ -30,7 +43,7 @@
       "also_covered_by": [
         "Times of India: Hubballi"
       ],
-      "score": 133.33
+      "score": 132.29
     },
     {
       "category": "India",
@@ -43,20 +56,7 @@
       "image": "https://th-i.thgim.com/public/incoming/5h6z30/article71873003.ece/alternates/LANDSCAPE_1200/Congress_02.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 129.38
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
-      "description": "The three associations that have been on a strike for two weeks now announced that they will continue the strike till their demands are met.",
-      "link": "https://www.thehindu.com/news/national/karnataka/quarry-and-crusher-plant-owners-meet-with-karnataka-chief-minister-remains-inconclusive-strike-to-continue/article71873917.ece",
-      "published": "2026-12-30T19:16+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/9hedr5/article71874019.ece/alternates/LANDSCAPE_1200/DJI_0659.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 124.53
+      "score": 128.34
     },
     {
       "category": "India",
@@ -69,7 +69,7 @@
       "image": "https://static.toiimg.com/photo/msid-137189633,imgsize-1601233.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.33
+      "score": 138.29
     },
     {
       "category": "India",
@@ -84,7 +84,59 @@
       "also_covered_by": [
         "The Hindu: Bengaluru"
       ],
-      "score": 127.76
+      "score": 126.72
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Serving CEC on delimitation panel has been norm since Independence, say government sources",
+      "description": "According to an official notification, retired Supreme Court judge Satish Chandra Sharma will be the chairperson of the panel, which will have CEC Gyanesh Kumar as its ex-officio member",
+      "link": "https://www.thehindu.com/news/national/serving-cec-on-delimitation-panel-has-been-norm-since-independence-say-government-sources/article71875653.ece",
+      "published": "2026-12-31T06:53+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/lzrmrz/article71875669.ece/alternates/LANDSCAPE_1200/PTI12_30_2026_000266B.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.74
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran",
+      "description": "Nainar Nagenthran demanded the resignation of Chief Minister C. Joseph Vijay and Nirmal Kumar for having “failed” to uphold the rule of law and ensure public safety",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/madurai-central-prison-riots-expose-tvk-led-governments-administrative-failure-nainar-nagenthran/article71875244.ece",
+      "published": "2026-12-31T06:49+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/flz9a5/article71875663.ece/alternates/LANDSCAPE_1200/DSC_7701.JPG",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.65
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
+      "description": "The government constituted the Delimitation Commission to redraw Lok Sabha and Assembly constituencies, within a month of Parliament approving the historic legislation to implement a 33% women's quota in legislatures by 2029",
+      "link": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
+      "published": "2026-12-31T06:47+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/8bu78/article71875337.ece/alternates/LANDSCAPE_1200/TH16-Sobhana-InGNMGUKVTC.4.jpg.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.61
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "Times of India: India",
+      "title": "Delimitation, inflation, paper leaks: Kharge tears into Centre in year-end recap",
+      "description": "Kharge's sharpest criticism was directed at Wednesday's notification constituting the delimitation commission, with retired Supreme Court judge Justice Satish Chandra Sharma as its chairperson and CEC Gyanesh Kumar as an ex-officio member.",
+      "link": "https://timesofindia.indiatimes.com/india/delimitation-inflation-paper-leaks-kharge-tears-into-centre-in-year-end-recap/articleshow/137189692.cms",
+      "published": "2026-12-31T06:20+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137190362,imgsize-76426.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 138.97
     },
     {
       "category": "India",
@@ -97,59 +149,20 @@
       "image": "https://th-i.thgim.com/public/incoming/k3jny9/article71826521.ece/alternates/LANDSCAPE_1200/murmu-aap-punjab%20polls.jpeg",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.8
+      "score": 137.77
     },
     {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
-      "description": "The government constituted the Delimitation Commission to redraw Lok Sabha and Assembly constituencies, within a month of Parliament approving the historic legislation to implement a 33% women's quota in legislatures by 2029",
-      "link": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
-      "published": "2026-12-31T04:39+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/8bu78/article71875337.ece/alternates/LANDSCAPE_1200/TH16-Sobhana-InGNMGUKVTC.4.jpg.jpg",
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Princess Diana's revenge dress fetches $7.2m, T rex $50.1m at Sotheby's",
+      "description": "At a London event in 1994, Diana wore a striking black Stambolian dress on the same evening Prince Charles publicly acknowledged infidelity. The look became known as the “Revenge Dress,” a symbol of her independence. Commissioned in 1991 and long left unworn, it later sold at Sotheby’s in 2026 for…",
+      "link": "https://timesofindia.indiatimes.com/world/us/princess-dianas-revenge-dress-sold-for-7-2-million-24-times-its-high-estimate-and-a-t-rex-named-gus-fetched-50-1-million-as-sothebys-named-the-most-thrilling-auction-records-of-2026-in-a-record-9-7-billion-year/articleshow/137189762.cms",
+      "published": "2026-12-31T06:35+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137190250,imgsize-107880.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 137.66
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Madurai Central Prison riots expose TVK-led government’s administrative failure: Nainar Nagenthran",
-      "description": "Nainar Nagenthran demanded the resignation of Chief Minister C. Joseph Vijay and Nirmal Kumar for having “failed” to uphold the rule of law and ensure public safety",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/madurai-central-prison-riots-expose-tvk-led-governments-administrative-failure-nainar-nagenthran/article71875244.ece",
-      "published": "2026-12-31T04:08+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/zfild5/article71875278.ece/alternates/LANDSCAPE_1200/PTI12_30_2026_000446B.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 136.94
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "Times of India: India",
-      "title": "'Will redraw electoral map': Congress questions ex-SC judge SC Sharma, CEC Gyanesh Kumar's appointment to delimitation panel",
-      "description": "The Centre has constituted a delimitation commission led by retired Supreme Court judge S C Sharma. Congress raised concerns over possible conflicts linked to his son’s Election Commission role and cases involving the poll body. It also pointed to Sharma’s order shielding Gyanesh Kumar’s daughter…",
-      "link": "https://timesofindia.indiatimes.com/india/will-redraw-electoral-map-congress-questions-ex-sc-judge-sc-sharma-cec-gyanesh-kumars-appointment-to-delimitation-panel/articleshow/137186579.cms",
-      "published": "2026-12-31T03:51+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137187214,imgsize-100576.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 136.54
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Five more held in Chhattisgarh Assembly vandalism case; total arrests rise to 26",
-      "description": "The five accused were produced before a local court, which sent four of them to judicial custody and remanded a woman accused in police custody for three days, officlas said",
-      "link": "https://www.thehindu.com/news/national/chhattisgarh/five-more-held-in-chhattisgarh-assembly-vandalism-case-total-arrests-rise-to-26/article71875204.ece",
-      "published": "2026-12-31T03:26+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/qi7i4w/article71875206.ece/alternates/LANDSCAPE_1200/4col_Lead_StoryGDDGVMT8F.3.jpg.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 135.95
+      "score": 117.31
     },
     {
       "category": "World",
@@ -162,7 +175,7 @@
       "image": "https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a398f743118718363a10f34ab3d8e",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.55
+      "score": 116.51
     },
     {
       "category": "World",
@@ -175,7 +188,7 @@
       "image": "https://i.guim.co.uk/img/media/08811976d751965d867860adadbe0e04e1787078/461_0_3768_3016/master/3768.jpg?width=140&quality=85&auto=format&fit=max&s=3da5f63146221fd0e495e2f7973dfe7b",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.55
+      "score": 116.51
     },
     {
       "category": "World",
@@ -188,7 +201,7 @@
       "image": "https://i.guim.co.uk/img/media/fba16d8e1aa353006a58ca9399dfc7a80100a52c/52_0_2895_2317/master/2895.jpg?width=140&quality=85&auto=format&fit=max&s=e314c2b302d2d3542dbab24d09e94927",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.55
+      "score": 116.51
     },
     {
       "category": "World",
@@ -201,7 +214,7 @@
       "image": "https://i.guim.co.uk/img/media/7feb6a68604e7250d7959a890a9b280ad394cddd/429_0_6463_5173/master/6463.jpg?width=140&quality=85&auto=format&fit=max&s=810da9bf5075c2b39fcb82d45fd6dadf",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.0
+      "score": 115.96
     },
     {
       "category": "World",
@@ -214,72 +227,72 @@
       "image": "https://static.toiimg.com/photo/msid-137171314,imgsize-186216.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.95
+      "score": 115.91
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "The Guardian",
-      "title": "Chinese engines are powering new wave of Russian drones, experts say",
-      "description": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack drone can reach…",
-      "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-      "published": "2026-12-31T05:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/3a3ca0a6e8e047c963d9ec4f00441a38d8a4029b/330_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=045ed3fa2f8fe0633b2c2de5b2fa8a30",
+      "source": "Le Monde (English)",
+      "title": "Ocean heat broke records for intensity and duration in 2026: 'Thermal stress built up throughout the year'",
+      "description": "Reflecting the climate crisis and intensified by the ongoing 'super El Niño' phenomenon since May, sea surface temperature anomalies climbed throughout the year, affecting both marine ecosystems and human societies.",
+      "link": "https://www.lemonde.fr/en/environment/article/2026/12/31/ocean-heat-broke-records-for-intensity-and-duration-in-2026-thermal-stress-built-up-throughout-the-year_6816825_114.html",
+      "published": "2026-12-31T05:01+00:00",
+      "image": "https://img.lemde.fr/2025/06/02/137/0/8256/4128/644/322/60/0/56f607e_ftp-import-images-1-hq46yjvvii0y-5078672-01-06.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.15
+      "score": 115.12
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "The Guardian",
-      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-      "description": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the…",
-      "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-      "published": "2026-12-31T05:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/e5a02bbd981efb3341f5118a2a28c6c0ebc7fe54/531_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=ddec56efea9053165e814176b1e55e29",
+      "source": "Le Monde (English)",
+      "title": "Bulgarians and Romanians see themselves as 'second-class European citizens' 20 years after joining the EU",
+      "description": "Members of the European Union since 2007, Bulgaria and Romania face growing Euroscepticism among their populations. This is reflected in the experiences of residents in Ruse and Giurgiu, two struggling border towns along the Danube River.",
+      "link": "https://www.lemonde.fr/en/international/article/2026/12/31/bulgarians-and-romanians-see-themselves-as-second-class-european-citizens-20-years-after-joining-the-eu_6816824_4.html",
+      "published": "2026-12-31T05:01+00:00",
+      "image": "https://img.lemde.fr/2026/12/23/595/0/6000/3000/644/322/60/0/fcaa421_upload-1-enj7j49nwd2o-2025-01-01t182253z-454830901-rc211carh91h-rtrmadp-3-eu-schengen-bulgaria-romania.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.15
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "English couple fears losing home's lower floor over £50 water tank deal",
-      "description": "Howard Smith and Julie's Drayton home was built around a disused water tank and faces a pipeline. Southern Water plans a tunnel at least fifteen metres beneath it for the Havant water recycling project. Smith worries a £50 payment for underground rights could affect ownership, insurance and resale…",
-      "link": "https://timesofindia.indiatimes.com/world/uk/an-english-couples-2-million-home-is-built-around-an-old-water-tank-a-water-company-offered-50-for-the-ground-below-and-they-fear-losing-the-lower-floor/articleshow/137132516.cms",
-      "published": "2026-12-31T04:33+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137132597,imgsize-755977.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.52
+      "score": 115.12
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "'Wants to cause us harm': Maldives President Muizzu takes veiled swipe at a 'neighbour'",
-      "description": "President Mohamed Muizzu accused a neighbouring country of trying to dictate the Maldives’ affairs after reports said his aide, Mohamed Ikram Abdul Latheef, was denied entry into India. New Delhi said it was investigating the matter, while sources suggested Latheef tried to enter India on a wrong…",
-      "link": "https://timesofindia.indiatimes.com/world/south-asia/wants-to-cause-us-harm-maldives-president-muizzu-takes-veiled-swipe-at-a-neighbour/articleshow/137187643.cms",
-      "published": "2026-12-31T05:21+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137188955,imgsize-96754.cms",
+      "title": "New York woman says neighbours entered her yard; court revives part of her case",
+      "description": "A federal judge has allowed a New York woman's claims of police retaliation and unequal treatment to proceed against the Town of Vestal and some officials. The court dismissed most of her other claims and refused to restrict police activity at her property.",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-new-york-woman-with-a-six-foot-fence-says-neighbours-kept-entering-her-yard-the-town-said-police-video-had-likely-been-destroyed-then-found-it-and-a-judge-has-now-let-part-of-her-case-go-ahead/articleshow/137188604.cms",
+      "published": "2026-12-31T06:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137189677,imgsize-245722.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 88.62
+      "score": 89.22
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-      "description": "Lawmakers and automotive giants had sounded ​the alarm over national security and job concerns President Donald Trump has signed legislation to ban Chinese ⁠cars sales in the US until at least 2042 after ⁠lawmakers sounded ​the alarm on national security and job concerns, a White House official…",
-      "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-      "published": "2026-12-31T05:15+00:00",
-      "image": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847",
+      "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+      "description": "Australian leader Joel Jammal denies claims it was never an official chapter of US organisation founded by the late Charlie Kirk, as accusations fly over Israel Get our breaking news email , free app or daily news podcast The Australian chapter of the rightwing activist group Turning Point has been…",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
+      "published": "2026-12-31T06:18+00:00",
+      "image": "https://i.guim.co.uk/img/media/e719972ee3d4582a20a07b099b71fdcc422b1325/361_0_4814_3851/master/4814.jpg?width=140&quality=85&auto=format&fit=max&s=f855385d2b9447e03492a957212e8d37",
       "tags": [],
       "also_covered_by": [],
-      "score": 88.5
+      "score": 88.93
+    },
+    {
+      "category": "Business",
+      "subregion": "Global",
+      "source": "The Guardian: Business",
+      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+      "description": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play out As a science-fiction writer with a background in tech , I pay close attention to predictions about AI. Some of them strike me as sci-fi. Others seem more realistic…",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+      "published": "2026-12-31T06:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/4f5788a8bf881b0217ce47b7de4bd7a6460decc4/0_0_6634_5307/master/6634.jpg?width=140&quality=85&auto=format&fit=max&s=eb7babc29767eb5667b3812ca533a77a",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.51
     },
     {
       "category": "Business",
@@ -292,7 +305,7 @@
       "image": "https://th-i.thgim.com/public/incoming/69vgo8/article71875446.ece/alternates/LANDSCAPE_1200/2025-05-01T103446Z_403336557_RC2TXU9E908X_RTRMADP_3_ZOHO-SEMICONDUCTOR.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.27
+      "score": 116.23
     },
     {
       "category": "Business",
@@ -305,20 +318,7 @@
       "image": "https://static.toiimg.com/photo/msid-137189565,imgsize-716773.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.22
-    },
-    {
-      "category": "Business",
-      "subregion": "Global",
-      "source": "The Guardian: Business",
-      "title": "Gucci boss apologises after saying top customers ‘milked like cows’ – video",
-      "description": "A leaked video filmed at a recent employee meeting shows Luca de Meo, CEO of Gucci’s owner, Kering, describing its top customers as ‘crazies’ whom the company has chosen to ‘milk like cows’. He also said its most valuable clients, who spend tens of thousands of euros annually, ‘must have some kind…",
-      "link": "https://www.theguardian.com/business/video/2026/dec/31/gucci-boss-luca-de-meo-apologises-after-saying-top-customers-milked-like-cows-kering-video",
-      "published": "2026-12-30T23:40+00:00",
-      "image": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/315_742_6247_4997/master/6247.jpg?width=140&quality=85&auto=format&fit=max&s=b9d028248efe270cc226b70737cf58fc",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 108.68
+      "score": 116.18
     },
     {
       "category": "Business",
@@ -331,7 +331,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 107.02
+      "score": 105.98
     },
     {
       "category": "Technology",
@@ -344,7 +344,7 @@
       "image": "https://th-i.thgim.com/public/incoming/v218ih/article71875166.ece/alternates/LANDSCAPE_1200/2026-12-11T234106Z_612188576_RC2Y5PA9KQKL_RTRMADP_3_PEOPLE-ELON-MUSK.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.45
+      "score": 115.41
     },
     {
       "category": "Technology",
@@ -353,11 +353,11 @@
       "title": "Went hands-on with Apple's new (RED) collection, and the fun is in the little details - The Times of India",
       "description": "Went hands-on with Apple's new (RED) collection, and the fun is in the little details The Times of India",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMzljczA0Y0VPM3RFdFZ3QVd5RC0yYWszNl9FQ2R5ZlZnQ2hqRzNVUXlWTjFIbWctNlpXaVBPc2Y0d1MxaU03bzJ5M3NUalN0Y0VoRnJFTjJPX0x2VVIxaEIyUXloeGVIWVJRYm5JRkJLOTZMRWRvOUcyRF8xLWc3bmp3WUFDcVBSaFAwWGZsXzFvZFZOUjBrSU54cEM0LVlRN1dVcWoxUDBFdUpPd0p4anFYa3FfZjZWWXEyUjlLM1lGNnpfMVJldGIxdmFPNmdOTzdqYzRFOUJIQjhWV05ZajZ0Wi00bDRQZWtpR1d3U0JJVW9TYTRr0gH8AUFVX3lxTFAtMlhqOFJROEtYXzVGWFFtNl9sWnpYQjhKQTQxNk9GRXZUOHAteGRveUxjWE5XZFNXaG44YjExYVJtZHRQRlhEaVJUVVYycjFmSHRHSkhIY0JuZDJoOEY3dmdjZEoxcXI4akx0M3hPS1hwNTlydTNZdnNXVUMwQlQ0Mmo2dF8wU0dIS3JmYlJOU1Q4MmhWcWExRGZnOFl4Wk9IWTY1SmRCZDRnWUNlZkpOTmhGVzhVd1VUVjNSakhhTXFtZUhnTkVRLXY4S1hKb3pwc1JIc1UzTGVraFBDeWVxS09RampGYXMxczhTSWhzRFZHZEVlMmh4c24zVQ?oc=5",
-      "published": "2026-12-31T05:51+00:00",
+      "published": "2026-12-31T06:53+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.32
+      "score": 109.73
     },
     {
       "category": "Technology",
@@ -370,7 +370,7 @@
       "image": "https://image.theregister.com/?imageId=5318640&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 103.58
+      "score": 102.54
     },
     {
       "category": "Technology",
@@ -383,7 +383,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 53.16
+      "score": 52.12
     },
     {
       "category": "Science",
@@ -396,7 +396,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/study-identifies-invas.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 111.0
+      "score": 109.96
     },
     {
       "category": "Science",
@@ -409,7 +409,7 @@
       "image": "https://static.toiimg.com/photo/msid-137130065,imgsize-110548.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 94.49
+      "score": 93.45
     },
     {
       "category": "Science",
@@ -422,7 +422,7 @@
       "image": "https://th-i.thgim.com/public/incoming/bdr3fm/article71872360.ece/alternates/LANDSCAPE_1200/20261230127L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 91.47
+      "score": 90.43
     },
     {
       "category": "Science",
@@ -435,7 +435,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.68
+      "score": 88.65
     },
     {
       "category": "Music",
@@ -450,7 +450,7 @@
       "also_covered_by": [
         "XXL Magazine"
       ],
-      "score": 137.13
+      "score": 136.09
     },
     {
       "category": "Music",
@@ -463,7 +463,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Miley-Cyrus-Favorite-Workout-ViPR-PRO-4KG-Online.jpg?w=942&h=623&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 121.82
+      "score": 120.78
     },
     {
       "category": "Music",
@@ -476,7 +476,7 @@
       "image": "https://www.billboard.com/wp-content/uploads/2026/12/Question-mark-with-headphones-1800.jpg?w=237&h=147&crop=1",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.41
+      "score": 112.37
     },
     {
       "category": "Music",
@@ -489,7 +489,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 87.06
+      "score": 86.02
     },
     {
       "category": "Music",
@@ -502,17 +502,17 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 81.64
+      "score": 80.6
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "Times of India: Cricket",
-      "title": "Zimbabwe arrive for three-match ODI series - Full schedule",
-      "description": "Zimbabwe, led by Sikandar Raza, landed in Kolkata for the opening match at Eden Gardens on Sunday. The second ODI will be played in Hyderabad on January 6, while Mumbai will host the third and final match on January 9.",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/india-vs-zimbabwe-sikandar-raza-led-team-arrives-for-three-match-odi-series-full-schedule-venues-and-match-timings/articleshow/137189297.cms",
-      "published": "2026-12-31T05:41+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137189436,imgsize-68634.cms",
+      "source": "Times of India: Sports",
+      "title": "'Someone else took the pressure because of Pant': Ashwin's explosive criticism",
+      "description": "Ashwin and Aakash Chopra clashed over Rishabh Pant’s dismissal against New Zealand. Chopra defended him, saying results matter more than how a batter gets out. Ashwin faulted Pant’s shot selection for ignoring the match situation and pressuring teammates. He cited Pant’s loss of vice-captaincy and…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/someone-else-has-had-to-take-the-pressure-because-of-him-ashwins-explosive-criticism-of-rishabh-pant/articleshow/137190283.cms",
+      "published": "2026-12-31T06:25+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137190383,imgsize-69502.cms",
       "tags": [
         "Cricket"
       ],
@@ -522,47 +522,47 @@
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "Times of India: Cricket",
-      "title": "'India don't have team to win the final': Ex-CSK batter's bold prediction for 27 WC",
-      "description": "Subramaniam Badrinath forecasts a semi-final appearance for India at the 2027 World Cup, but says the title may go to teams better adapted to South African conditions. He warns of coach-player friction and unease in India’s dressing room. India meet Australia in Cape Town on October 7 and Pakistan…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/india-dont-have-the-team-to-win-the-final-former-csk-batters-bold-prediction-for-2027-world-cup/articleshow/137188251.cms",
-      "published": "2026-12-31T04:53+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137188331,imgsize-165916.cms",
+      "source": "Times of India: Sports",
+      "title": "Zimbabwe arrive for three-match ODI series - Full schedule",
+      "description": "Zimbabwe, led by Sikandar Raza, landed in Kolkata for the opening match at Eden Gardens on Sunday. The second ODI will be played in Hyderabad on January 6, while Mumbai will host the third and final match on January 9.",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/india-vs-zimbabwe-sikandar-raza-led-team-arrives-for-three-match-odi-series-full-schedule-venues-and-match-timings/articleshow/137189297.cms",
+      "published": "2026-12-31T05:41+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137189436,imgsize-68634.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 115.98
+      "score": 116.06
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Robbed? How Bodhana's World Blitz C'ship dream derailed after arbiter's error",
-      "description": "At just 11, British chess prodigy Bodhana Sivanandan stunned the field at the World Blitz Championship, reaching the final after defeating three former world champions. But a controversial arbitration decision in Game 3, later admitted as a mistake, denied her a crucial advantage. With the appeal…",
-      "link": "https://timesofindia.indiatimes.com/sports/chess/robbed-how-11-year-old-chess-prodigy-bodhana-sivanandans-world-blitz-championship-dream-derailed-after-arbiters-error/articleshow/137186258.cms",
-      "published": "2026-12-31T02:44+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137186322,imgsize-107133.cms",
+      "title": "Sold! Imran Khan's signed bat fetches a whopping Rs 6.1 crore",
+      "description": "A bat signed by Imran Khan sold for US$651,000 at a charity auction supporting a Karachi hospital. The bat’s listed value was US$15,000, and 18 bids pushed its final price above 43 times that amount. The winning bidder’s identity was not disclosed, while her emotional response after winning…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/imran-khans-signed-bat-fetches-whopping-rs-6-1-crore-at-charity-auction/articleshow/137190937.cms",
+      "published": "2026-12-31T06:46+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137191152,imgsize-47651.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 112.98
+      "score": 117.58
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "'Don't want to jinx it': Avani Lekhara on chasing third straight Paralympic gold at LA 2028",
-      "description": "Avani Lekhara is aiming for a third consecutive Paralympic gold at the Los Angeles 2028 Games. Already qualified after winning 10-metre air rifle gold in Tokyo and Paris, she is refining her equipment and training for the coming season. Inspired by Abhinav Bindra, she moved from archery to…",
-      "link": "https://timesofindia.indiatimes.com/sports/more-sports/shooting/dont-want-to-jinx-it-avani-lekhara-on-chasing-third-straight-paralympic-gold-at-la-2028/articleshow/137177267.cms",
-      "published": "2026-12-31T00:28+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137177514,imgsize-340024.cms",
+      "title": "'Will regret': Smriti Mandhana reflects on missed chance as India lose T20I series",
+      "description": "Smriti Mandhana top-scored with 37 in the third and final T20I, but India suffered a batting collapse and managed only 134 for 7. South Africa chased down the target with seven wickets in hand and 16 balls to spare, winning the match and taking the series 2-1.",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/will-regret-smriti-mandhana-reflects-on-missed-chance-as-india-lose-t20i-series-vs-south-africa/articleshow/137187111.cms",
+      "published": "2026-12-31T03:33+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137187169,imgsize-43174.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 109.79
+      "score": 113.08
     },
     {
       "category": "Sports",
@@ -571,13 +571,13 @@
       "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list - Al Jazeera",
       "description": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3ZjaXJBeGE3T181cERpaGx1bWR6azUwV1BSVFhqaXRtM2JLeHFMWDF6UTJZbUM3cHpSRXRnRHhyMzNiQVhWaEMxNzJQYlFKZndCekZ1RU0tMlg0MXNiS3VIZklOZjkxa2xaS1A5c0lEa0t5eWRhVkk5b3N6TTJHd294c1ZHZFVEZkVLbDY0WktjeGxRTVREV0Rmdk5SaGZFSEUyaVNIUGnSAa4BQVVfeXFMTl83SFNieXpfaTBXZjRkSmFSR0xTM0lzWWFvdkhLZ3o2amd6S1BpanhjZDBqdXJjTUoyNGJwbmtkZTVhOTNOa1hHV1NTa1FGVWFMNEZIa3JsSG5kYmVDb0FxclVCaENRdnFYek1tSVNXRXFGa09wTDBYU0tsNXFfRnlSNlY5RGUzeWJYSnRwNjhFejV0dkpCX0FGcWxoclZlU1paOTlNOXFlUklkTG1R?oc=5",
-      "published": "2026-12-31T06:01+00:00",
+      "published": "2026-12-31T06:11+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 109.58
+      "score": 108.76
     },
     {
       "category": "Sports",
@@ -592,7 +592,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 85.33
+      "score": 84.29
     }
   ]
 }
