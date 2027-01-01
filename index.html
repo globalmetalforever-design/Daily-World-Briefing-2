@@ -314,6 +314,7 @@
     gap: 8px;
     height: 100%;
   }
+  .story.headline-only { padding: 12px 14px; justify-content: center; }
   .story-thumb {
     width: 100%;
     aspect-ratio: 16 / 9;
@@ -611,6 +612,12 @@ function filterItems(list) {
 }
 
 function cardHtml(item, opts = {}) {
+  if (opts.headlineOnly) {
+    return `
+    <article class="story headline-only">
+      <h3 style="margin:0;"><a href="${esc(safeUrl(item.link))}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a></h3>
+    </article>`;
+  }
   const kc = kickerClass(item.category);
   const saved = isSaved(item.link);
   const showImg = opts.showImage !== false && item.image && safeUrl(item.image) !== '#';
@@ -683,7 +690,7 @@ function renderSportsGrouped(items, maxCric = 2, maxLocal = 2, maxWorld = 2) {
   const world = items.filter(x => x.subregion === 'World').slice(0, maxWorld);
   const combined = [...cricket, ...local, ...world];
   return combined.length
-    ? `<div class="grid-3">${combined.map(x => cardHtml(x, { showImage: true })).join('')}</div>`
+    ? `<div class="grid-3">${combined.map(x => cardHtml(x, { showImage: false, headlineOnly: true })).join('')}</div>`
     : '<p style="color:var(--muted);margin:0;">No sports stories in the latest update.</p>';
 }
 
@@ -698,7 +705,7 @@ function renderHome(all) {
   const tech = all.filter(x => x.category === 'Technology');
   const music = all.filter(x => x.category === 'Music');
   const sportsAll = all.filter(x => x.category === 'Sports');
-  const leadHasImg = lead.image && safeUrl(lead.image) !== '#';
+  const leadHasImg = lead.category !== 'World' && lead.image && safeUrl(lead.image) !== '#';
   const leadSaved = isSaved(lead.link);
 
   return `
@@ -733,7 +740,7 @@ function renderHome(all) {
         <h2>World Briefing</h2>
         <button type="button" class="desk-link" data-jump="World">Full World section →</button>
       </div>
-      <div class="grid-3">${world.map(x => cardHtml(x, { showImage: true })).join('')}</div>
+      <div class="grid-3">${world.map(x => cardHtml(x, { showImage: false, headlineOnly: true })).join('')}</div>
     </section>
 
     <section style="margin-top:34px;" aria-label="Business, Technology, and Music">
@@ -816,7 +823,7 @@ function render() {
         <span style="font-size:13px;color:var(--muted);">${shown.length} stor${shown.length === 1 ? 'y' : 'ies'}</span>
       </div>
       ${shown.length
-        ? `<div class="grid-3">${shown.map(x => cardHtml(x, { showImage: true })).join('')}</div>`
+        ? `<div class="grid-3">${shown.map(x => (x.category === 'World' || x.category === 'Sports') ? cardHtml(x, { showImage: false, headlineOnly: true }) : cardHtml(x, { showImage: true })).join('')}</div>`
         : '<div class="notice">No stories matched in this section.</div>'}`;
   }
   appEl.innerHTML = html + renderFeedHealth();
