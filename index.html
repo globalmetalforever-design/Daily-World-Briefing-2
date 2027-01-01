@@ -347,7 +347,7 @@
     color: var(--muted);
   }
 
-  /* Compact 3-column row: Business, Technology, Music */
+  /* Compact 3-column row: Business, Technology, Sports */
   .compact-col h3.col-title {
     margin: 0 0 10px;
     padding-bottom: 6px;
@@ -451,7 +451,7 @@
     </div>
     <div class="brand-row">
       <h1>Daily World Briefing</h1>
-      <p>Karnataka &middot; India &middot; World &middot; Business &middot; Technology &middot; Music &middot; Sports</p>
+      <p>Karnataka &middot; India &middot; World &middot; Business &middot; Technology &middot; Sports</p>
     </div>
   </div>
 </header>
@@ -460,7 +460,7 @@
   <div class="wrap nav-inner">
     <div class="tabs" id="tabs"></div>
     <div class="search-wrap">
-      <input type="search" id="searchInput" placeholder="Search headlines, cricket, bands…" aria-label="Search headlines">
+      <input type="search" id="searchInput" placeholder="Search headlines, cricket, sources…" aria-label="Search headlines">
     </div>
   </div>
 </nav>
@@ -477,9 +477,8 @@
 <button type="button" class="to-top" id="toTopBtn" aria-label="Go to top" title="Go to top">↑</button>
 
 <script>
-const DESKS = ['Home', 'India', 'World', 'Business', 'Technology', 'Music', 'Sports', 'Science', 'Saved'];
+const DESKS = ['Home', 'India', 'World', 'Business', 'Technology', 'Sports', 'Science', 'Saved'];
 const DESK_LABELS = { Home: 'Front Page', Saved: 'Saved Stories' };
-const TOP_10_US_URL = 'https://www.billboard.com/charts/hot-100/';
 const SAVE_KEY = 'dwb_saved_links_v3';
 const THEME_KEY = 'dwb_theme_v1';
 
@@ -624,8 +623,7 @@ function cardHtml(item, opts = {}) {
   const label = item.category === 'India' && item.subregion === 'Karnataka'
     ? 'Karnataka'
     : (item.category === 'Sports' ? item.subregion : item.category);
-  const ctaText = item.category === 'Music' && (item.tags || []).includes('New Release / Video')
-    ? 'Open release ↗' : 'Read ↗';
+  const ctaText = 'Read ↗';
   return `
     <article class="story">
       ${showImg ? `<img class="story-thumb" src="${esc(safeUrl(item.image))}" alt="" loading="lazy" onerror="this.remove()">` : ''}
@@ -646,19 +644,19 @@ function cardHtml(item, opts = {}) {
     </article>`;
 }
 
-function compactColHtml(cat, titleLabel, items, isMusic = false) {
-  const top = items.slice(0, 4);
-  const chartLink = cat === 'Music' ? `<div style="margin:0 0 10px;padding:7px 10px;border:1px solid var(--rule);background:var(--surface);font-size:12.5px;"><a class="read-link" href="${TOP_10_US_URL}" target="_blank" rel="noopener noreferrer">Top 10 Weekly US Songs (Billboard Hot 100) ↗</a></div>` : '';
+function compactColHtml(cat, titleLabel, items) {
+  const top = items.slice(0, cat === 'Sports' ? 6 : 4);
   return `
-    <div class="compact-col ${isMusic ? 'music-col' : ''}">
+    <div class="compact-col">
       <h3 class="col-title">
         <span>${esc(titleLabel)}</span>
         <button type="button" class="desk-link" data-jump="${esc(cat)}">More →</button>
       </h3>
-      ${chartLink}
-      ${top.length ? top.map((x, idx) => `
-        <div class="compact-item">
-          ${isMusic && idx === 0 && x.image && safeUrl(x.image) !== '#' ? `<img class="compact-thumb" src="${esc(safeUrl(x.image))}" alt="" loading="lazy" onerror="this.remove()">` : ''}
+      ${top.length ? top.map(x => cat === 'Sports'
+        ? `<div class="compact-item">
+          <h4><a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a></h4>
+        </div>`
+        : `<div class="compact-item">
           <div class="meta-line">
             <span>${esc(x.source || '')}</span>
             <span>${esc(formatTime(x.published))}</span>
@@ -703,7 +701,6 @@ function renderHome(all) {
   const world = all.filter(x => x.category === 'World' && x.link !== lead.link).slice(0, 9);
   const biz = all.filter(x => x.category === 'Business');
   const tech = all.filter(x => x.category === 'Technology');
-  const music = all.filter(x => x.category === 'Music');
   const sportsAll = all.filter(x => x.category === 'Sports');
   const leadHasImg = lead.category !== 'World' && lead.image && safeUrl(lead.image) !== '#';
   const leadSaved = isSaved(lead.link);
@@ -743,21 +740,12 @@ function renderHome(all) {
       <div class="grid-3">${world.map(x => cardHtml(x, { showImage: false, headlineOnly: true })).join('')}</div>
     </section>
 
-    <section style="margin-top:34px;" aria-label="Business, Technology, and Music">
+    <section style="margin-top:34px;" aria-label="Business, Technology, and Sports">
       <div class="grid-3">
         ${compactColHtml('Business', 'Business', biz)}
         ${compactColHtml('Technology', 'Technology', tech)}
-        ${compactColHtml('Music', 'Music', music, false)}
+        ${compactColHtml('Sports', 'Sports', sportsAll)}
       </div>
-    </section>
-
-    <section class="sports-band" aria-label="Sports Desk">
-      <div class="desk-head">
-        <h2>Sports Desk</h2>
-        <button type="button" class="desk-link" data-jump="Sports">Full Sports section →</button>
-      </div>
-      <p class="sports-note">Balanced coverage: Cricket, Local &amp; India sports, and World sports.</p>
-      ${renderSportsGrouped(sportsAll, 2, 2, 2)}
     </section>`;
 }
 
@@ -798,19 +786,6 @@ function render() {
         </div>
         ${renderSportsGrouped(sportsAll, 2, 2, 2)}
       </section>`;
-  } else if (state.active === 'Music' && !state.query.trim()) {
-    const musicAll = state.items.filter(x => x.category === 'Music');
-    html = `
-      <div class="desk-head">
-        <h2>Music Briefing</h2>
-        <span style="font-size:13px;color:var(--muted);">${musicAll.length} stories</span>
-      </div>
-      <div style="margin:0 0 16px;padding:10px 14px;border:1px solid var(--rule);background:var(--surface);font-size:13.5px;">
-        <a class="read-link" href="${TOP_10_US_URL}" target="_blank" rel="noopener noreferrer">Top 10 Weekly US Songs (Billboard Hot 100) ↗</a>
-      </div>
-      ${musicAll.length
-        ? `<div class="grid-3">${musicAll.map(x => cardHtml(x, { showImage: true })).join('')}</div>`
-        : '<div class="notice">No music stories in the latest update.</div>'}`;
   } else {
     const base = state.active === 'Home' ? state.items : state.items.filter(x => x.category === state.active);
     const shown = filterItems(base);

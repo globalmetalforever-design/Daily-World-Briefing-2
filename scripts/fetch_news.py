@@ -78,13 +78,6 @@ FEEDS: list[tuple[str, str, str, str]] = [
     ("Science", "The Indian Express: Science", "https://indianexpress.com/section/technology/science/feed/", "India"),
     ("Science", "ScienceDaily", "https://www.sciencedaily.com/rss/top/science.xml", "Global"),
 
-    # --- Music (trending Pop/Rap + 1-2 Power Metal items) ---
-    ("Music", "Billboard", "https://www.billboard.com/feed/", "Trending"),
-    ("Music", "NME Music", "https://www.nme.com/news/music/feed", "Trending"),
-    ("Music", "XXL Magazine", "https://www.xxlmag.com/feed/", "Trending"),
-    ("Music", "Power Metal News", "https://news.google.com/rss/search?q=when:7d+%22power+metal%22+(album+OR+single+OR+release+OR+review+OR+tour+OR+concert)&hl=en&gl=IN&ceid=IN:en", "Power Metal"),
-    ("Music", "Power Metal Bands", "https://news.google.com/rss/search?q=when:14d+(%22Blind+Guardian%22+OR+Helloween+OR+Sabaton+OR+Powerwolf+OR+DragonForce+OR+Stratovarius+OR+HammerFall+OR+Kamelot+OR+Avantasia+OR+%22Unleash+the+Archers%22+OR+%22Beast+in+Black%22)&hl=en&gl=IN&ceid=IN:en", "Power Metal"),
-
     # --- Sports (balanced: 2 Cricket, 2 Local/India other, 2 World other) ---
     ("Sports", "Times of India: Cricket", "https://timesofindia.indiatimes.com/rssfeeds/54829575.cms", "Cricket"),
     ("Sports", "The Indian Express: Cricket", "https://indianexpress.com/section/sports/cricket/feed/", "Cricket"),
@@ -108,12 +101,10 @@ PER_CATEGORY_LIMIT = {
     "Business": 4,
     "Technology": 4,
     "Science": 4,
-    "Music": 5,              # 3-4 Trending Pop/Rap + 1-2 Power Metal
     "Sports": 6,             # 2 Cricket + 2 Local/India + 2 World
 }
-CATEGORY_ORDER = ["India", "World", "Business", "Technology", "Science", "Music", "Sports"]
+CATEGORY_ORDER = ["India", "World", "Business", "Technology", "Science", "Sports"]
 MAX_AGE_HOURS = 96
-MUSIC_MAX_AGE_HOURS = 336
 FETCH_TIMEOUT = 18
 MAX_FEED_BYTES = 3_500_000
 USER_AGENT = "DailyWorldBriefing/5.0 (+https://github.com; RSS reader)"
@@ -300,10 +291,6 @@ def classify_region(category: str, default_subregion: str, title: str, desc: str
         if default_subregion == "India" or BENGALURU_RE.search(text) or KARNATAKA_RE.search(text):
             return "Sports", "India"
         return "Sports", "World"
-    if category == "Music":
-        if default_subregion == "Power Metal" or POWER_METAL_RE.search(text):
-            return "Music", "Power Metal"
-        return "Music", "Trending"
     return category, default_subregion
 
 
@@ -346,14 +333,7 @@ def parse_feed(raw: bytes, category: str, source: str, default_subregion: str) -
 
         final_cat, subregion = classify_region(category, default_subregion, title, desc)
         tags: list[str] = []
-        if final_cat == "Music":
-            if subregion == "Power Metal" and not POWER_METAL_RE.search(blob):
-                continue
-            if CONCERT_RE.search(blob):
-                tags.append("Concert / Tour")
-            if VIDEO_RELEASE_RE.search(blob):
-                tags.append("New Release / Video")
-        elif final_cat == "Sports":
+        if final_cat == "Sports":
             if subregion == "Cricket":
                 tags.append("Cricket")
             elif subregion == "India":
@@ -410,14 +390,8 @@ def rank_score(item: dict, now: datetime) -> float:
     # De-prioritize US stories across World/Tech/Science/Business
     us_penalty = 28.0 if item.get("is_us") and item["category"] in ("World", "Technology", "Science", "Business") else 0.0
 
-    music_bonus = 0.0
-    if item["category"] == "Music":
-        if "New Release / Video" in item["tags"]:
-            music_bonus += 10.0
-        if item["image"]:
-            music_bonus += 8.0
 
-    return recency + consensus_bonus + summary_bonus + image_bonus + politics_bonus + music_bonus - us_penalty
+    return recency + consensus_bonus + summary_bonus + image_bonus + politics_bonus - us_penalty
 
 
 def interleave_by_source(items: list[dict], limit: int) -> list[dict]:
@@ -497,7 +471,6 @@ def strip_internal(item: dict) -> dict:
 def main() -> None:
     now = datetime.now(timezone.utc)
     default_cutoff = now - timedelta(hours=MAX_AGE_HOURS)
-    music_cutoff = now - timedelta(hours=MUSIC_MAX_AGE_HOURS)
     all_items: list[dict] = []
     errors: list[str] = []
 
@@ -511,7 +484,7 @@ def main() -> None:
 
     fresh_items = [
         item for item in all_items
-        if item["_dt"] is None or item["_dt"] >= (music_cutoff if item["category"] == "Music" else default_cutoff)
+        if item["_dt"] is None or item["_dt"] >= default_cutoff
     ]
 
     clustered = deduplicate_and_cluster(fresh_items)
@@ -540,11 +513,6 @@ def main() -> None:
             us_items = [x for x in cat_items if x.get("is_us")][:WORLD_US_MAX]
             non_us = [x for x in cat_items if not x.get("is_us")][: limit - len(us_items)]
             selected = (non_us + us_items)[:limit]
-        elif cat == "Music":
-            # Mix of trending Pop/Rap + 1-2 Power Metal stories
-            pm = [x for x in cat_items if x["subregion"] == "Power Metal"][:2]
-            trending = [x for x in cat_items if x["subregion"] != "Power Metal"][: limit - len(pm)]
-            selected = (trending + pm)[:limit]
         elif cat == "Sports":
             # Equal 2-2-2 balance: Cricket, Local/India (non-Cricket), World (non-Cricket)
             cricket = [x for x in cat_items if x["subregion"] == "Cricket"][:2]
