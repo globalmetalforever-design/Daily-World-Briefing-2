@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T16:25:10+00:00",
-  "edition_date": "2026-12-31",
+  "updated_at": "2027-01-01T01:24:26+00:00",
+  "edition_date": "2027-01-01",
   "feed_stats": {
     "total": 46,
     "ok": 38,
@@ -20,15 +20,28 @@
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: National",
-      "title": "BJP stages protest in Belagavi against Minister Tangadagi over Vande Mataram",
-      "description": "ABVP members also stage protest in Vijayapura and Bagalkot",
-      "link": "https://www.thehindu.com/news/national/karnataka/bjp-stages-protest-in-belagavi-against-minister-tangadagi-over-vande-mataram/article71877061.ece",
-      "published": "2026-12-31T15:02+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/wva0a9/article71877302.ece/alternates/LANDSCAPE_1200/9727_31_12_2026_18_53_25_1_01BGMBJPTANGADAGIPROTEST1.JPEG",
+      "source": "Times of India: Hubballi",
+      "title": "BJP seeks high-level probe into DC’s party row, cop’s suspension",
+      "description": "Zirali alleges double standards by state govt, seeks inquiry into alleged misuse of official vehicles and possible forest law violations",
+      "link": "https://timesofindia.indiatimes.com/city/hubballi/bjp-seeks-high-level-probe-into-dcs-party-row-cops-suspension/articleshow/137207221.cms",
+      "published": "2026-12-31T17:47+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137207219,imgsize-111529.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.08
+      "score": 129.33
+    },
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: Karnataka",
+      "title": "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
+      "description": "The three associations that have been on a strike for two weeks now announced that they will continue the strike till their demands are met.",
+      "link": "https://www.thehindu.com/news/national/karnataka/quarry-and-crusher-plant-owners-meet-with-karnataka-chief-minister-remains-inconclusive-strike-to-continue/article71873917.ece",
+      "published": "2026-12-31T16:52+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/9hedr5/article71874019.ece/alternates/LANDSCAPE_1200/DJI_0659.JPG",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 128.05
     },
     {
       "category": "India",
@@ -37,24 +50,24 @@
       "title": "Uniformed cops cannot sing devotional songs while on duty, says Karnataka Home Minister Priyank Kharge",
       "description": "Minister says police personnel interested in singing could do so in private but should not forget their professional responsibilities while in uniform",
       "link": "https://www.thehindu.com/news/national/karnataka/uniformed-cops-cannot-sing-devotional-songs-while-on-duty-says-karnataka-home-minister-priyank-kharge/article71876198.ece",
-      "published": "2026-12-31T13:47+00:00",
+      "published": "2026-12-31T16:28+00:00",
       "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-karnataka/q6s550/article71871082.ece/alternates/LANDSCAPE_1200/Three-FIRs-fileGNRH0DSIE.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.33
+      "score": 127.48
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Centre’s drought relief a drop of buttermilk for an elephant: Karnataka Congress chief B.K. Hariprasad",
-      "description": "The amount is about 12% of the ₹22,400 crore the State is entitled to under the Centre’s revised NDRF norms, he says",
-      "link": "https://www.thehindu.com/news/national/karnataka/centres-drought-relief-a-drop-of-buttermilk-for-an-elephant-karnataka-congress-chief-bk-hariprasad/article71876003.ece",
-      "published": "2026-12-31T13:33+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/emoezq/article71876750.ece/alternates/LANDSCAPE_1200/20260706520L.jpg",
+      "source": "The Hindu: Bengaluru",
+      "title": "Homeschooling in Bengaluru: On their own terms",
+      "description": "Driven by a desire for flexible, child-led education, a growing number of families in Bengaluru are turning towards alternative models like homeschooling, unschooling, and world schooling. Shilpa Elizabeth and Rashmi Patil explore a growing trend that is reshaping how children learn...",
+      "link": "https://www.thehindu.com/news/cities/bangalore/homeschooling-in-bengaluru-on-their-own-terms/article71825671.ece",
+      "published": "2027-01-01T01:03+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/o3orxa/article71873391.ece/alternates/LANDSCAPE_1200/6726_10-8-2020_12-5-43_2_HSCOL01.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 135.99
+      "score": 117.52
     },
     {
       "category": "India",
@@ -67,260 +80,243 @@
       "image": "https://static.toiimg.com/photo/msid-137189633,imgsize-1601233.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 125.21
+      "score": 112.62
     },
     {
       "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Bengaluru Suburban Transport Project land acquisition gathers pace as Karnataka releases ₹2,505 crore",
-      "description": "Chief Secretary Shalini Rajneesh reviewed progress, with 100% of land required for Corridor-2 and 92% for Corridor-4 handed over for project implementation",
-      "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-suburban-transport-project-land-acquisition-gathers-pace-as-karnataka-releases-2505-crore/article71876865.ece",
-      "published": "2026-12-31T14:00+00:00",
-      "image": "https://th-i.thgim.com/public/todays-paper/tp-national/tp-karnataka/3vfvzm/article71759428.ece/alternates/LANDSCAPE_1200/Bengaluru-propeG22GS6J56.3.jpg.jpg",
+      "subregion": "India",
+      "source": "Times of India: India",
+      "title": "Haryana governor abruptly removed from office",
+      "description": "Haryana governor Ashim Kumar Ghosh was removed from office less than 18 months after his appointment, with no official reason given. Punjab governor Gulab Chand Kataria has been assigned additional charge of Haryana. Ghosh, a former West Bengal BJP president, is the second governor in 10 years to…",
+      "link": "https://timesofindia.indiatimes.com/india/haryana-governor-abruptly-removed-from-office/articleshow/137212156.cms",
+      "published": "2026-12-31T22:11+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137212544,imgsize-1860680.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.63
+      "score": 135.5
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Rahul Gandhi attempting to derail delimitation, says BJP",
-      "description": "BJP leader Sambit Patra said Narendra Modi ‘has resolved that women will get reservation’ and dismissed allegations levelled by Congress’s Rahul Gandhi",
-      "link": "https://www.thehindu.com/news/national/gandhi-family-cant-be-judge-of-constitutional-propriety-bjp-hits-back-at-rahul-over-delimitation-claims/article71876265.ece",
-      "published": "2026-12-31T16:11+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/f8txd1/article71877567.ece/alternates/LANDSCAPE_1200/20261101534L.jpg",
+      "title": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
+      "description": "The former Indian Revenue Service officer held the post of Secretary General from November 2021",
+      "link": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
+      "published": "2026-12-31T19:33+00:00",
+      "image": "https://th-i.thgim.com/public/business/Economy/5qdjyf/article32252114.ece/alternates/LANDSCAPE_1200/PCMODY",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.68
+      "score": 131.81
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "Justice Sharma takes charge of Delimitation Commission; Congress calls exercise ‘pre-cooked’",
-      "description": "Leader of the Opposition Rahul Gandhi said Narendra Modi and Amit Shah ‘already have the Delimitation Commission’s report ready’ and CEC Gyanesh Kumar ‘will implement a roadmap designed to ensure a BJP win’",
-      "link": "https://www.thehindu.com/news/national/delimitation-commission-rahul-gandhi-slams-modi-shah-gyanesh-justice-sharma/article71875767.ece",
-      "published": "2026-12-31T16:07+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/tw7hv3/article71875818.ece/alternates/LANDSCAPE_1200/20261221441L.jpg",
+      "title": "Retired IAS officer Rajesh Khullar resigns as Haryana CM's Chief Principal Secretary",
+      "description": "Despite the changes, Mr. Khullar continued to be the overall in-charge of the Chief Minister's Office and was assigned the same fourteen departments",
+      "link": "https://www.thehindu.com/news/national/haryana/retired-ias-officer-rajesh-khullar-resigns-as-haryana-cms-chief-principal-secretary/article71877864.ece",
+      "published": "2027-01-01T00:00+00:00",
+      "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.59
+      "score": 130.03
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "4.19 crore women are now Lakhpati Didis: Shivraj Singh Chouhan",
-      "description": "The Minister said the government had, in August 2023, set a target of two crore women enrolled with the SHGs who will earn at least ₹1 lakh per annum; this target was increased to three crore in 2024 and subsequently to six crore in 2026",
-      "link": "https://www.thehindu.com/news/national/419-crore-women-are-now-lakhpati-didis-shivraj-singh-chouhan/article71876841.ece",
-      "published": "2026-12-31T15:56+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/u6gcuv/article71876967.ece/alternates/LANDSCAPE_1200/Shivraj%20Singh%20Chouhan%20PC%20DELHI%203.JPG",
+      "title": "32 NH projects delayed in Tamil Nadu due to various reasons: Gadkari",
+      "description": "Th Union Minister says pending land acquisition, utility shifting, and forest and other clearances from the State government as reasons for the delays",
+      "link": "https://www.thehindu.com/news/cities/chennai/32-nh-projects-delayed-in-tamil-nadu-due-to-various-reasons-gadkari/article71877654.ece",
+      "published": "2026-12-31T17:56+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/3n8hug/article71877748.ece/alternates/LANDSCAPE_1200/41_Nitin_Gadkari_30_06_Delhi.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.33
+      "score": 129.54
     },
     {
       "category": "India",
       "subregion": "India",
       "source": "The Hindu: National",
-      "title": "AICC-appointed government-party coordination committee faces strong headwinds in Keralam",
-      "description": "K. Muraleedharan appears to echo Satheesan’s line that the committee will limit itself to broad policy, while daily governance would remain the top political executive’s sole preserve",
-      "link": "https://www.thehindu.com/news/national/kerala/aicc-appointed-government-party-coordination-committee-faces-strong-headwinds-in-keralam/article71876254.ece",
-      "published": "2026-12-31T15:55+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/v1a64c/article71877517.ece/alternates/LANDSCAPE_1200/SS23IndiraBhavan003.JPG",
+      "title": "West Bengal to introduce ‘one class, one teacher’ system across primary schools",
+      "description": "School Education Minister Dipak Barman had said that primary teachers recruited through the prescribed selection process were capable of teaching all subjects and there was no need for separate teachers for subjects at primary level",
+      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-to-introduce-one-class-one-teacher-system-across-primary-schools/article71877139.ece",
+      "published": "2026-12-31T17:40+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/zft0gd/article71877733.ece/alternates/LANDSCAPE_1200/iStock-1407979874.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.32
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Authorities step up safety, pilgrim facilities on Sabarimala forest paths for Makaravilakku fete",
-      "description": "Number of pilgrims trekking through Erumely and Sathram forest paths has been regulated to ensure their security. The Forest department has provided better facilities for devotees along both routes this pilgrimage season, says Forest Minister",
-      "link": "https://www.thehindu.com/news/national/kerala/authorities-step-up-safety-pilgrim-facilities-on-sabarimala-forest-paths-for-makaravilakku-fete/article71877124.ece",
-      "published": "2026-12-31T15:34+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/hd3zyz/article71877245.ece/alternates/LANDSCAPE_1200/80759_31_12_2026_18_25_7_1_SATHRAMSHIBU.JPEG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 138.81
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-      "description": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decades At least 65 people are feared to have been killed in a massive avalanche that engulfed a village in Indian-administered Kashmir, amid some of the heaviest snowfall in the area in half a…",
-      "link": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-      "published": "2026-12-31T14:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/99c669f02dd40a8a3fce90d936d6cefa6da7a104/696_0_2498_2000/master/2498.jpg?width=140&quality=85&auto=format&fit=max&s=3332a6af6b3657bb050b10c600ba2b39",
-      "tags": [],
-      "also_covered_by": [
-        "Al Jazeera"
-      ],
-      "score": 133.7
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Euronews",
-      "title": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
-      "description": "Exchanging prisoners of war has been one of the rare areas of cooperation between the countries since Russia's full-scale invasion of Ukraine in 2022.",
-      "link": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold",
-      "published": "2026-12-31T11:53+00:00",
-      "image": "https://img.lemde.fr/2026/12/30/0/0/4116/2058/644/322/60/0/b38579f_ftp-1-vpfdnu36okcu-2026-12-30t125214z-10254614-rc2aipa59zfc-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG",
-      "tags": [],
-      "also_covered_by": [
-        "Le Monde (English)"
-      ],
-      "score": 129.66
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Burnham wants ‘growth in every postcode’. So spend less in London, say researchers",
-      "description": "Thinktank warns PM’s goal will fail as London receives four times more investment per person than West Midlands Andy Burnham will fail in his goal of achieving growth in every postcode unless Britain’s public financial institutions start spending less in London and channel more money into the rest…",
-      "link": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-      "published": "2026-12-31T15:51+00:00",
-      "image": "https://i.guim.co.uk/img/media/8cc2c7a251e7a979bc5f3b6af0863757c0b5c8fc/132_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=b626db11e6df25a4440b9a6953aa4cfe",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 117.2
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills",
-      "description": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year Business live – latest updates How to switch providers and is it worth it? Millions of households face an “intolerable” winter paying some of the highest gas charges on record, as…",
-      "link": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-      "published": "2026-12-31T15:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/47354e3dd1e94f3768a788d2170d68d8adaf78ed/555_3276_6577_5265/master/6577.jpg?width=140&quality=85&auto=format&fit=max&s=1476e05c00211d97f7648353e37a7826",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 117.09
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-      "description": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial…",
-      "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-      "published": "2026-12-31T15:45+00:00",
-      "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=140&quality=85&auto=format&fit=max&s=9836e3c3f5ce2c5a6a47d7dcd5b1442f",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 117.07
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-      "description": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by…",
-      "link": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-      "published": "2026-12-31T15:38+00:00",
-      "image": "https://i.guim.co.uk/img/media/fe35473b0332ffa218e2bf09f44bae6331bc910d/582_0_2918_2333/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=aec8c90ccafb436f51b20c99bc97e9be",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.9
+      "score": 129.17
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Maryland homeowner says sewer flooding caused mould, rats and a sinking house; judge dismisses lawsuit",
-      "description": "Maryland court dismissed Thaddeus Moore’s lawsuit alleging Howard County failed to stop sewage from repeatedly flooding his Jessup home. Moore said a ruptured sewer pipe sent sewage into his basement, damaging the foundation and spreading mould. Although he reported flooding beginning in 2021…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-maryland-homeowner-says-a-ruptured-county-sewer-pipe-flooded-his-basement-again-and-again-leaving-him-with-black-mould-rats-and-a-sinking-house-a-federal-judge-has-now-dismissed-his-lawsuit-against-the-county/articleshow/137159764.cms",
-      "published": "2026-12-31T15:32+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137159964,imgsize-2000245.cms",
+      "title": "Psychology says how repeated correction can make children hesitant and less confident when speaking",
+      "description": "Frequent interruptions to correct children’s speech may reduce their confidence and willingness to communicate freely. Researchers recommend conversational recasting, where parents model correct language while continuing conversations with their children. Some studies indicate recasting can support…",
+      "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-parents-who-keep-correcting-their-childrens-pronunciation-and-grammar-may-unknowingly-make-them-hesitant-to-speak-how-constant-correction-can-affect-a-childs-communication-confidence/articleshow/137192296.cms",
+      "published": "2027-01-01T00:26+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137192348,imgsize-102458.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.76
+      "score": 116.64
     },
     {
       "category": "World",
       "subregion": "World",
-      "source": "The Guardian",
-      "title": "Mother allegedly killed by son helped women ‘flee the violence of men’, say family",
-      "description": "Prominent former family lawyer Melanie Carew was found dead at her home in south London on Monday A prominent former family lawyer who was allegedly murdered by her son helped “countless women flee the violence of men” through her work with the Women’s Aid charity, her family have said. Joseph…",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/31/mother-allegedly-killed-by-son-helped-women-flee-the-violence-of-men-say-family",
-      "published": "2026-12-31T15:02+00:00",
-      "image": "https://i.guim.co.uk/img/media/1514c56ca8f4851525f6f18e73228fd0250a9162/0_227_952_761/master/952.jpg?width=140&quality=85&auto=format&fit=max&s=809920b55f036f9b58ec2f9d54ac22a6",
+      "source": "Times of India: World",
+      "title": "A flea market shopper paid $40 for a handwritten North Carolina birth record from 1811",
+      "description": "A North Carolina shopper paid $40 for an 1811 fraktur discovered at Morehead Flea Market. The document records Philippina Gaurin’s birth, baptism, parents and witnesses in Rowan County. Wes Cowan highlighted its folk-art details, including parrots, pinwheels, an arch and flowering vines. Auction…",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-flea-market-shopper-paid-40-for-a-handwritten-north-carolina-birth-record-from-1811-and-kept-it-for-about-18-years-an-antiques-roadshow-specialist-valued-the-rare-document-at-15000-to-25000/articleshow/137165331.cms",
+      "published": "2027-01-01T00:23+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137165616,imgsize-182002.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.07
+      "score": 116.57
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Le Monde (English)",
-      "title": "Trump signs bill banning Chinese car sales in US for 15 years",
-      "description": "The US president signed legislation for the 'Connected Vehicle Security Act of 2026,' which bans the import, manufacture and sale of vehicles linked to China and also prohibits Chinese-linked vehicle technologies for at least 15 years.",
-      "link": "https://www.lemonde.fr/en/economy/article/2026/12/31/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years_6816840_19.html",
-      "published": "2026-12-31T15:05+00:00",
-      "image": "https://img.lemde.fr/2026/12/28/383/0/4594/2297/644/322/60/0/7d2c4a9_ftp-1-fb1b5lvfrtlz-2026-12-28t024413z-1226945392-rc2jvka4i9xz-rtrmadp-3-leapmotor-china.JPG",
+      "title": "Louis Garrel's Italian love affair shines in two new films",
+      "description": "The French actor, long smitten with Italy, stars in Nanni Moretti's 'Hungry Hearts,' in theaters on December 30, and in Marco Bellocchio's 'Falcon,' expected in Spring 2027.",
+      "link": "https://www.lemonde.fr/en/culture/article/2027/01/01/louis-garrel-s-italian-love-affair-shines-in-two-new-films_6816850_30.html",
+      "published": "2027-01-01T00:14+00:00",
+      "image": "https://img.lemde.fr/2026/12/18/400/0/3543/1771/644/322/60/0/8b25d53_upload-1-wvnd8csenlux-les-coeurs-affames-31-sqn1-63267-alberto-novelli.jpg",
       "tags": [],
-      "also_covered_by": [
-        "The Guardian"
-      ],
-      "score": 106.15
+      "also_covered_by": [],
+      "score": 116.36
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "description": "As conflict nears fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday…",
-      "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-      "published": "2026-12-31T15:55+00:00",
-      "image": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=140&quality=85&auto=format&fit=max&s=71c362babc69ed7bb10571a7b07128af",
+      "title": "New Traitors contestants include professional poker player and wrestler",
+      "description": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf A professional poker player, a farmer and a wrestler are among the 23 contestants taking part in the fifth series of the BBC’s hit show The Traitors , which starts on New…",
+      "link": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+      "published": "2027-01-01T00:01+00:00",
+      "image": "https://i.guim.co.uk/img/media/205439783c293852da92c0e1654c1c214be40756/637_0_3010_2410/master/3010.jpg?width=140&quality=85&auto=format&fit=max&s=da34d777c109910ccab5b151161cef0c",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.32
+      "score": 116.05
     },
     {
-      "category": "Business",
-      "subregion": "India",
-      "source": "The Hindu: Business",
-      "title": "Centre extends cotton import duty exemption by six months",
-      "description": "The 11% duty exemption was due to expire on December 31, 2026.",
-      "link": "https://www.thehindu.com/business/centre-extends-cotton-import-duty-exemption-by-six-months/article71877358.ece",
-      "published": "2026-12-31T16:10+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/qvsm1m/article71877555.ece/alternates/LANDSCAPE_1200/NCDEX-relauncheG9QGUF5CP.4.jpg.jpg",
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+      "description": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his plans for 2027. In his first new year…",
+      "link": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+      "published": "2026-12-31T23:30+00:00",
+      "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=d252852bfae1bd6848ce73a4e8fd56c5",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.66
+      "score": 115.33
     },
     {
-      "category": "Business",
-      "subregion": "Global",
-      "source": "The Guardian: Business",
-      "title": "Energy bills jump: how to switch providers and is it worth it?",
-      "description": "It is possible to move to a better tariff and save money despite the 26% price rise in January Millions of UK households face ‘intolerable’ rise in energy bills Energy price cap expected to fall by just 1% in April due to cost of grid upgrades The energy price cap in Great Britain is going up by…",
-      "link": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
-      "published": "2026-12-31T15:08+00:00",
-      "image": "https://i.guim.co.uk/img/media/418a09fb88cb2accf037a1de2d48ca13618da2ea/117_0_1768_1414/master/1768.jpg?width=140&quality=85&auto=format&fit=max&s=51bb8d5d85e55244bfce31c3e3910b58",
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Illinois woman wins appeal after debt buyer fails to prove $22,799 credit card debt",
+      "description": "An Illinois appeals court has overturned a $20,018.95 jury award against a woman sued over an unpaid credit card account. The judges found that debt buyer LVNV Funding had not properly established the reliability of account records received from the original creditor. Since these documents were…",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-debt-buying-company-told-an-illinois-jury-that-a-woman-owed-22799-04-on-a-credit-card-account-it-had-acquired-she-was-ordered-to-pay-20018-95-but-appeals-judges-have-now-thrown-out-the-verdict-over-its-paperwork/articleshow/137163420.cms",
+      "published": "2026-12-31T23:30+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137164101,imgsize-97744.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.21
+      "score": 115.33
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Psychology says children who turn ordinary moments into elaborate stories may have an active imagination",
+      "description": "Children often turn everyday experiences into stories, using characters and events to organise ideas and practise language. Research suggests children with imaginary companions create richer narratives, though their vocabulary may not differ from peers. Social and emotional dilemmas, alongside…",
+      "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-children-who-turn-ordinary-moments-into-elaborate-stories-may-have-an-active-imagination-what-does-making-up-stories-reveal-about-creativity-and-emotional-development/articleshow/137169511.cms",
+      "published": "2026-12-31T23:28+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137170779,imgsize-1351766.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.28
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Missouri Couple Discover 23-Foot Water-Filled Well Beneath Bedroom Floor Before Baby's Arrival",
+      "description": "Jesse and Jared Massey discovered a water-filled well beneath their bedroom while preparing space for their daughter. Jared fell when the floor collapsed, but he landed on a rotten subfloor and escaped injury. The well measured 23 feet deep, and old newspapers nearby suggested it had been covered…",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-missouri-couple-were-moving-furniture-before-their-baby-arrives-when-the-husband-fell-through-the-bedroom-floor-beneath-it-was-a-23-foot-well-full-of-water-that-they-had-slept-above-every-night/articleshow/137167342.cms",
+      "published": "2026-12-31T23:26+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137167550,imgsize-106364.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.24
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+      "description": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations. The announcement comes…",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+      "published": "2026-12-31T22:48+00:00",
+      "image": "https://i.guim.co.uk/img/media/d4710e4953cf6e52e0279ba7f67cc04961243182/378_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=050f18d09936fd34e5d7c7d4848c5076",
+      "tags": [],
+      "also_covered_by": [
+        "Al Jazeera"
+      ],
+      "score": 104.35
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Potentially catastrophic new year storm bears down on California",
+      "description": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm, with forecasters warning of “life-threatening” flooding risk from Los Angeles to San Diego…",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+      "published": "2027-01-01T01:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=140&quality=85&auto=format&fit=max&s=13cc21a964bc23f766903f7a71ec9101",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 89.66
     },
     {
       "category": "Business",
       "subregion": "India",
       "source": "Times of India: Business",
-      "title": "Dalal Street's 2026 story: An 11-year winning run ends as investors look to recovery",
-      "description": "Indian equities ended 2026 lower for the first time in eleven years, despite a year-end rebound. Sensex and Nifty declined amid geopolitical tensions, higher crude prices, foreign investor outflows, inflation and artificial intelligence concerns. Pharmaceuticals and healthcare gained, while…",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/sensex-nifty-end-2026-in-red-after-first-annual-fall-in-11-years-what-drove-markets-and-what-lies-ahead/articleshow/137200339.cms",
-      "published": "2026-12-31T12:56+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137200880,imgsize-157768.cms",
+      "title": "'Focus on price stability, impact of rate hike on growth low, economy robust': RBI governor",
+      "description": "RBI Governor Sanjay Malhotra expects India's economy to grow around 7.5% in FY27, while prioritising price stability, financial inclusion and cyber security. He said rate cuts were off the table under the calibrated tightening stance, but the impact on growth and private investment would be…",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/focus-on-price-stability-impact-of-rate-hike-on-growth-low-economy-robust-rbi-governor-sanjay-malhotra/articleshow/137212621.cms",
+      "published": "2026-12-31T22:41+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137212687,imgsize-1659371.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.14
+      "score": 114.21
+    },
+    {
+      "category": "Business",
+      "subregion": "India",
+      "source": "The Hindu: Business",
+      "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
+      "description": "A key highlight is the revamped customer liability framework under the Responsible Business Conduct Third Amendment Directions, 2026",
+      "link": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
+      "published": "2026-12-31T20:21+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/zfusli/article71877869.ece/alternates/LANDSCAPE_1200/2026-10-13T041541Z_773111364_RC242OA7V668_RTRMADP_3_INDIA-CENBANK-RUPEE.JPG",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 110.93
+    },
+    {
+      "category": "Business",
+      "subregion": "Global",
+      "source": "The Guardian: Business",
+      "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
+      "description": "Keen readers are quitting the Amazon-owned app and signing up to competitors such as StoryGraph and Fable to track their reading goal progress Every hobby community seems to have that one app that everyone is on: for runners, it’s Strava, for film buffs, Letterboxd, and for readers, it has…",
+      "link": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+      "published": "2026-12-31T16:15+00:00",
+      "image": "https://i.guim.co.uk/img/media/2fe323606238cf0d00afa80b048147498757912b/230_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=216b66b220a8d95d5c614160b47787a3",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 105.18
     },
     {
       "category": "Business",
@@ -333,20 +329,33 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 92.9
+      "score": 80.31
     },
     {
       "category": "Technology",
       "subregion": "Global",
       "source": "The Register",
-      "title": "Ladybird browser flies onto Windows",
-      "description": "Indie browser hits alpha status and is an alternative to the status quo",
-      "link": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
-      "published": "2026-12-31T14:09+00:00",
-      "image": "https://image.theregister.com/?imageId=5318735&width=800",
+      "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+      "description": "Does vinyl still sound better when the music comes from pixels?",
+      "link": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+      "published": "2026-12-31T19:42+00:00",
+      "image": "https://image.theregister.com/?imageId=5318783&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 114.84
+      "score": 110.03
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "The Hindu: Tech",
+      "title": "Delhi HC directs Meta to remove Instagram reel alleging maggots in ketchup",
+      "description": "The suit was filed by G.D. Foods Mfg. (India) Pvt. Ltd., which manufactures and markets food products under the TOPS brand, against Meta and the unidentified account holder",
+      "link": "https://www.thehindu.com/news/cities/Delhi/delhi-hc-directs-meta-to-remove-instagram-reel-alleging-maggots-in-ketchup/article71877227.ece",
+      "published": "2026-12-31T17:30+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/ci039x/article71877714.ece/alternates/LANDSCAPE_1200/iStock-1387373490.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 106.95
     },
     {
       "category": "Technology",
@@ -359,156 +368,158 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.27
-    },
-    {
-      "category": "Technology",
-      "subregion": "India",
-      "source": "The Hindu: Tech",
-      "title": "Australia's Woolworths reveals massive sales hit after cyberattack",
-      "description": "The firm said a number of critical systems were now operational and that inventory management was \"progressively improving\".",
-      "link": "https://www.thehindu.com/sci-tech/technology/australias-woolworths-reveals-massive-sales-hit-after-cyberattack/article71876068.ece",
-      "published": "2026-12-31T09:16+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/wunrni/article71876083.ece/alternates/LANDSCAPE_1200/2026-12-31T004132Z_1971989992_RC2T8PA94XWR_RTRMADP_3_WOOLWORTHS-GROUP-CYBER.JPG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 108.0
+      "score": 96.69
     },
     {
       "category": "Technology",
       "subregion": "Europe",
       "source": "Euronews Next",
-      "title": "Oxford researchers develop AI tool to predict heart attack risk years ahead",
-      "description": "The technology can identify warning signs of cardiovascular disease from routine heart scans without the need for contrast dye injections or additional radiation.",
-      "link": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk",
-      "published": "2026-12-30T15:33+00:00",
+      "title": "China wants every robot to have its own digital ID as automation accelerates",
+      "description": "A new national standard will assign robots unique identification codes, allowing authorities and manufacturers to trace individual machines and monitor safety issues.",
+      "link": "https://www.euronews.com/2026/12/30/china-wants-every-robot-to-have-its-own-digital-id-as-automation-accelerates",
+      "published": "2026-12-30T16:51+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 75.19
+      "score": 64.43
     },
     {
       "category": "Science",
       "subregion": "Global",
       "source": "Phys.org",
-      "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
-      "description": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar.",
-      "link": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
-      "published": "2026-12-31T16:00+00:00",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/much-sweeter-than-suga.jpg",
+      "title": "Turning plants into efficient biofactories",
+      "description": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
+      "link": "https://phys.org/news/2026-12-efficient-biofactories.html",
+      "published": "2026-12-31T18:00+00:00",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tobacco-plants-carryin.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.41
+      "score": 107.63
     },
     {
       "category": "Science",
       "subregion": "India",
       "source": "The Hindu: Science",
-      "title": "What the Neutrino Observatory meant to the future of basic sciences; how constant opposition led to its shelving | Explained",
-      "description": "The idea behind the proposed observatory was to study the properties of the neutrino using cosmic ray produced ‘atmospheric neutrinos’; develop skilled human resources for experimental programmes in particle and nuclear physics; enable development of state of the art particle detectors for basic…",
-      "link": "https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece",
-      "published": "2026-12-31T09:26+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/gdfjno/article71875756.ece/alternates/LANDSCAPE_1200/9864_16-7-2018_17-11-24_1_NEUTRINO-4.JPG",
+      "title": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
+      "description": "Sending space probes to the outer planets and moons presents great challenges to space engineers, who must reckon with the consequences of years of travel rather than the months it usually takes to access, say, Mars. The long communication delays further complicate the task of keeping spacecraft…",
+      "link": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
+      "published": "2026-12-31T15:31+00:00",
+      "image": "https://th-i.thgim.com/public/sci-tech/science/p2q185/article71861493.ece/alternates/LANDSCAPE_1200/Valhalla_crater_on_Callisto.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 108.23
+      "score": 104.18
     },
     {
       "category": "Science",
       "subregion": "India",
       "source": "Times of India: Science",
-      "title": "A couple clearing brush in their Kent, Ohio, backyard found a 6.5-inch stone spear",
-      "description": "While clearing brush in Kent, Ohio, David and Katy Swank uncovered a Flint Ridge spear point dating back roughly 9,000 years, to the Early Archaic period. Researchers identified it as a St. Charles dovetail and found no edge wear. Surface marks suggest it traveled in a sheath or bag, perhaps…",
-      "link": "https://timesofindia.indiatimes.com/science/archaeology/a-couple-clearing-brush-in-their-kent-ohio-backyard-found-a-6-5-inch-stone-spear-point-that-archaeologists-dated-to-about-9000-years-ago-researchers-say-it-is-among-the-largest-examples-of-its-type-and-may-have-been-a-prestige-object/articleshow/137170775.cms",
-      "published": "2026-12-31T05:35+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137171314,imgsize-186216.cms",
+      "title": "Two ancient Irish tombs rediscovered alongside a rare amethyst pendant",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/science/archaeology/a-neolithic-court-tomb-thought-to-have-been-completely-destroyed-is-rediscovered-in-ireland-beside-an-unrecorded-portal-tomb-dating-back-almost-6000-years-archaeologists-also-uncover-a-rare-amethyst-pendant-stone-tools-prehistoric-pottery-and-cremated-bone/articleshow/137080879.cms",
+      "published": "2026-12-31T22:30+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137081008,imgsize-204645.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 102.83
+      "score": 103.93
     },
     {
       "category": "Science",
       "subregion": "Global",
       "source": "ScienceDaily",
-      "title": "Life on Mars could be hiding just millimeters beneath the surface",
-      "description": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
-      "published": "2026-12-30T15:49+00:00",
+      "title": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+      "description": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are allowing astronomers to reconstruct the star’s final moments centuries after its…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+      "published": "2026-12-31T15:38+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 75.56
-    },
-    {
-      "category": "Music",
-      "subregion": "Trending",
-      "source": "NME Music",
-      "title": "The Who are working on their first new album since 2019",
-      "description": "Pete Townshend has confirmed that the band have signed a new record deal and are working on music for 2027",
-      "link": "https://www.nme.com/news/music/the-who-are-working-on-their-first-new-album-since-2019-3980096",
-      "published": "2026-12-31T14:10+00:00",
-      "image": "https://www.nme.com/wp-content/uploads/2026/12/who_townshend_daltrey.jpg",
-      "tags": [
-        "New Release / Video"
-      ],
-      "also_covered_by": [],
-      "score": 132.85
-    },
-    {
-      "category": "Music",
-      "subregion": "Trending",
-      "source": "NME Music",
-      "title": "Neil Young eyes return to touring in 2027 with ‘Canada United Tour’",
-      "description": "The singer-songwriter cancelled his entire UK and European tour earlier this year to take a break from the road",
-      "link": "https://www.nme.com/news/music/neil-young-eyes-return-to-touring-in-2027-with-canada-united-tour-3980100",
-      "published": "2026-12-31T15:26+00:00",
-      "image": "https://www.nme.com/wp-content/uploads/2026/12/neil_young_2025.jpg",
-      "tags": [
-        "Concert / Tour"
-      ],
-      "also_covered_by": [],
-      "score": 124.64
+      "score": 96.34
     },
     {
       "category": "Music",
       "subregion": "Trending",
       "source": "Billboard",
-      "title": "Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting",
-      "description": "The rapper faces three felony charges following his Tuesday (Dec. 29) arrest.",
-      "link": "https://www.billboard.com/music/music-news/rapper-lil-tony-arrested-murder-charge-fatal-shooting-1236415380",
-      "published": "2026-12-31T01:25+00:00",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/12/2308165933-e1798567183418.jpg?w=237&h=147&crop=1",
-      "tags": [],
-      "also_covered_by": [
-        "XXL Magazine"
+      "title": "Chappell Roan Reflects On ‘Worst Year of My Life,’ Gives Promising Update on New Album",
+      "description": "\"this is dramatic and I'm laughing as I type this,\" Roan wrote in a New Year's Eve email to fans.",
+      "link": "https://www.billboard.com/music/music-news/chappell-roan-new-album-update-new-years-letter-1236415810",
+      "published": "2027-01-01T00:26+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/10/olivia-rodrigo-chappell-roan-expectations-Phoenix-Johnson-billboard-1800.jpg?w=237&h=147&crop=1",
+      "tags": [
+        "New Release / Video"
       ],
-      "score": 123.01
+      "also_covered_by": [],
+      "score": 134.65
+    },
+    {
+      "category": "Music",
+      "subregion": "Trending",
+      "source": "Billboard",
+      "title": "Rosetta Stone Is 20% Off: Grab the Deal and Learn a New Language to Sing Along to Your Favorite Latin and K-Pop Hits",
+      "description": "From Bad Bunny and Young Miko to K-pop and Kneecap, international artists are inspiring fans to learn new languages. Here's how to make language learning part of your 2027 New Year's resolutions.",
+      "link": "https://www.billboard.com/culture/product-recommendations/learn-new-language-international-music-shop-lessons-here-1236415731",
+      "published": "2026-12-31T23:36+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Rosetta-Stone-Sales-on-Subscriptions-Online.png?w=512&h=512&crop=1",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 123.47
+    },
+    {
+      "category": "Music",
+      "subregion": "Trending",
+      "source": "Billboard",
+      "title": "‘New Year’s Eve Live with Anderson Cooper and Andy Cohen’ 2026: Here’s How to Watch Live Online Free",
+      "description": "Livestream the New Year's Eve TV special on Thursday, Dec. 31 with a start time of 8 p.m. ET — watch online free.",
+      "link": "https://www.billboard.com/culture/product-recommendations/new-years-eve-live-anderson-cooper-andy-cohen-watch-free-1236411932",
+      "published": "2026-12-31T23:00+00:00",
+      "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 122.63
     },
     {
       "category": "Music",
       "subregion": "Power Metal",
       "source": "Power Metal Bands",
-      "title": "Children of Bodom and Beast In Black bring Finnish metal power to Brazil's Bangers Open Air 2027 - Chaoszine",
-      "description": "Children of Bodom and Beast In Black bring Finnish metal power to Brazil's Bangers Open Air 2027 Chaoszine",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTUxmLWVhNE5kYUxNRWdiQWZBWGZ4SmpMaGUtVXNCbzZNZ3NFUDdtcnppZGE0ZV9kOGg5Y200LXB1Zi15OUhwM2hBcWg3OE00RzZvLWQ0cXhUeldhbnVjRE5mTDFyRnE0Sk9OcEtoRktxU1JSUFpjX2NqVTBmX1NjeUlXblVDa1hqNzVCdDAtUWtxTGEyX000OXJPcWdqNkNnQnczSElFRlN6YzVaY3M5cTkxTHhEYUNiMWc?oc=5",
-      "published": "2026-12-31T13:25+00:00",
+      "title": "Linkin Park, DragonForce And KISS Songs Now Available In Fortnite Festival - The Mosh Network",
+      "description": "Linkin Park, DragonForce And KISS Songs Now Available In Fortnite Festival The Mosh Network",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pWnZSX2dpOVdHT1E3MDYxM0ZGN1prVGJLbGNoQ3Fld0dOU3YwSnQ5WGpCOFpwVHZ2dVk0OXJYT1JGMXg3Q3N5dXBPZUF0d0VfZUdiczVxYjc0OUxNOGhFVG9pbElJTkNaN2JuUlFPYTF0NHAzd2c?oc=5",
+      "published": "2026-12-31T19:25+00:00",
       "image": "",
-      "tags": [],
+      "tags": [
+        "Concert / Tour"
+      ],
       "also_covered_by": [],
-      "score": 105.81
+      "score": 101.62
     },
     {
       "category": "Music",
       "subregion": "Power Metal",
       "source": "Power Metal Bands",
-      "title": "RVBANG Open Air 2027: lineup, HammerFall and ticket draw - KarloBag.eu",
-      "description": "RVBANG Open Air 2027: lineup, HammerFall and ticket draw KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdDhlbjNZWXBiM2xYWkRYRmRjTGxJalVnanlxNzlqQUZKQmx1TEljUWNNM3Zib0YyNWd3XzRBM3UtbG5DNUZPNjVJMjAxX3RmMFQ3a1oyTlJFM3ZnTUFuNmxsU09tNXRDWVNVbGxSZXk1ZUJaTkxhVzJycm9IZmZHeC0tdWl5MEhJVTJScGUwa2o2REI5X0V0QUpseTllTWxvbDV4SWQyamhjalNUbGFrczVXNW9TNXM?oc=5",
-      "published": "2026-12-31T13:24+00:00",
+      "title": "Linkin Park, DragonForce & KISS Tracks Added To 'Fortnite Festival' - Theprp.com",
+      "description": "Linkin Park, DragonForce & KISS Tracks Added To 'Fortnite Festival' Theprp.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWWhFbldMYWcxaENRM0dfd3JQSjFMN2VWR2VnX3R0WDcteHB0ZnRlUmlpd05OcXZtbE84TS0xRGw4Ql9mUktrTU94VlcxTHhuaW83d0JiMXFhRXlQUUUzc1hDRkladTFKLTNOQnlhbXYyLXRsMnRGdTZnSWpyemJoemNwTE96QjB6VVdmQ1FjNnZTb0VuYjBpTmJxaW1kUHY1S0s4LQ?oc=5",
+      "published": "2026-12-31T17:37+00:00",
       "image": "",
-      "tags": [],
+      "tags": [
+        "Concert / Tour"
+      ],
       "also_covered_by": [],
-      "score": 105.79
+      "score": 99.1
+    },
+    {
+      "category": "Sports",
+      "subregion": "Cricket",
+      "source": "Times of India: Cricket",
+      "title": "'There will be dew': Eden curator's big warning ahead of India-Zimbabwe ODI",
+      "description": "Eden Gardens curator Sujan Mukherjee says Sunday’s India-Zimbabwe ODI will feature a sporting pitch, though dew could still complicate matters for bowlers defending a total. Recent dew has eased, but match-day conditions remain uncertain. He avoided predicting a score or batting-first advantage…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/there-will-be-dew-eden-curators-big-warning-ahead-of-india-zimbabwe-odi/articleshow/137206991.cms",
+      "published": "2026-12-31T17:16+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137207181,imgsize-624962.cms",
+      "tags": [
+        "Cricket"
+      ],
+      "also_covered_by": [],
+      "score": 106.6
     },
     {
       "category": "Sports",
@@ -523,22 +534,22 @@
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 115.86
+      "score": 103.28
     },
     {
       "category": "Sports",
-      "subregion": "Cricket",
-      "source": "ESPNcricinfo India",
-      "title": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
-      "description": "The sixth and final place will be decided at the Olympic qualifiers in 2028",
-      "link": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
-      "published": "2026-12-31T14:39+00:00",
-      "image": "http://p.imgci.com/db/PICTURES/CMS/368600/368636.jpg",
+      "subregion": "India",
+      "source": "Times of India: Sports",
+      "title": "At 21, Assam hockey captain faces heartbreaking choice: Sport or survival",
+      "description": "Sumitra Swargiary mulls early retirement as financial struggles mount",
+      "link": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/at-21-assam-hockey-captain-faces-heartbreaking-choice-sport-or-survival/articleshow/137207406.cms",
+      "published": "2026-12-31T17:30+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137207506,imgsize-61324.cms",
       "tags": [
-        "Cricket"
+        "Local / India"
       ],
       "also_covered_by": [],
-      "score": 115.54
+      "score": 106.94
     },
     {
       "category": "Sports",
@@ -553,22 +564,7 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 114.24
-    },
-    {
-      "category": "Sports",
-      "subregion": "India",
-      "source": "Times of India: Sports",
-      "title": "Robbed? How Bodhana's World Blitz C'ship dream derailed after arbiter's error",
-      "description": "At just 11, British chess prodigy Bodhana Sivanandan stunned the field at the World Blitz Championship, reaching the final after defeating three former world champions. But a controversial arbitration decision in Game 3, later admitted as a mistake, denied her a crucial advantage. With the appeal…",
-      "link": "https://timesofindia.indiatimes.com/sports/chess/robbed-how-11-year-old-chess-prodigy-bodhana-sivanandans-world-blitz-championship-dream-derailed-after-arbiters-error/articleshow/137186258.cms",
-      "published": "2026-12-31T02:44+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137186322,imgsize-107133.cms",
-      "tags": [
-        "Local / India"
-      ],
-      "also_covered_by": [],
-      "score": 98.86
+      "score": 101.66
     },
     {
       "category": "Sports",
@@ -577,13 +573,13 @@
       "title": "Sports in 2027: A year of must-watch events - DW.com",
       "description": "Sports in 2027: A year of must-watch events DW.com",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1ZpdGRZQjVrRXQ1REFkOXJ6Sm9mbUhVMFYzUVYwekM0R0lwNEFfeEhOZWRZc3JHV0c5ZGNlVmZ3TDhkLUl0OFBCdmF5c3BZck9SQVdJbWZTTXZIMG81Y2I3eTRLeWtCZXI2WVdiWTNsY0VtVEpURlhKMEFHWWJfXw?oc=5",
-      "published": "2026-12-31T08:23+00:00",
+      "published": "2026-12-31T19:23+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 98.76
+      "score": 101.58
     },
     {
       "category": "Sports",
@@ -592,13 +588,13 @@
       "title": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026 - Al Jazeera",
       "description": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026 Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDl6TURwVEhMbGJfcVV3dUlDUXB6dWNVTDViMTEwWWcwT3k2M2YxZm5iZEpHaVlGaVlMQ3NtM3FCYS1xNTZSZzdlS1R5QjVxbFo1MFQ5MW45c3o2UUFac1d1dlhGbUNTZGtDWVpTc1ZUTGk1U0dPQmNpWGtWdzZIUllGTGZFOUt3UWdya0g2NnZhdXptUFFmeUJDYmkzYzhwN3pOVEFTSVbSAa4BQVVfeXFMUGo4ZUYyNExRVVdpQU5XeGRSSm5mQU83eU83SERoU3VzdEZFMml0dk83bEtzWm9sbktyWEJrdDlXdThwUWNySFgtVG5vR1JvV1BfMmlKSENNU3ZPVVdwN0N2TzRXZmRhblRXZTRVMmxwVVMzMWlQdkw3RWtTU0ptUDFrdGotSGJiOWVKckU2ZVN2YXNTVVdnc1FtR3kyZmRzSFlFc1l2TkloMlNZYi1B?oc=5",
-      "published": "2026-12-31T07:03+00:00",
+      "published": "2026-12-31T13:30+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 96.9
+      "score": 93.34
     }
   ]
 }
