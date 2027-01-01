@@ -1,26 +1,22 @@
 {
-  "updated_at": "2027-01-01T11:49:34+00:00",
+  "updated_at": "2027-01-01T12:49:00+00:00",
   "edition_date": "2027-01-01",
   "feed_stats": {
     "total": 41,
-    "ok": 33,
-    "failed": 8
+    "ok": 37,
+    "failed": 4
   },
   "feeds_with_errors": [
+    "Republic World (India): HTTP Error 429: Too Many Requests",
     "Scroll.in (India): junk after document element: line 1020, column 0",
-    "The Indian Express (India): HTTP Error 403: Forbidden",
-    "The Indian Express: Business (Business): HTTP Error 403: Forbidden",
-    "The Indian Express: Cricket (Sports): HTTP Error 403: Forbidden",
-    "The Indian Express: Science (Science): HTTP Error 403: Forbidden",
-    "The Indian Express: Sports (Sports): HTTP Error 403: Forbidden",
-    "The Indian Express: Tech (Technology): HTTP Error 403: Forbidden",
-    "The New Indian Express: Bengaluru (India): HTTP Error 404: Not Found"
+    "The New Indian Express: Bengaluru (India): HTTP Error 404: Not Found",
+    "The Register (Technology): HTTP Error 403: Forbidden"
   ],
   "items": [
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
+      "source": "The Hindu: National",
       "title": "Siddaramaiah accuses Centre of again displaying utter insensitivity towards suffering farmers",
       "description": "‘What have the people of Karnataka done to deserve such repeated injustice at the hands of your government?” the former Karnataka CM asked Prime Minister Modi",
       "link": "https://www.thehindu.com/news/national/karnataka/centres-drought-relief-a-drop-of-buttermilk-for-an-elephant-karnataka-congress-chief-bk-hariprasad/article71876003.ece",
@@ -28,12 +24,12 @@
       "image": "https://th-i.thgim.com/public/incoming/kosmrf/article71879933.ece/alternates/LANDSCAPE_1200/ALL_4159.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.78
+      "score": 137.4
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
+      "source": "The Hindu: National",
       "title": "Former Karnataka minister Laxmi Hebbalkar alleges her site in Belagavi was sold by an official by fudging documents",
       "description": "The fraud was detected when they tried to sell the same site again to another person",
       "link": "https://www.thehindu.com/news/national/karnataka/former-karnataka-minister-laxmi-hebbalkar-alleges-her-site-in-belagavi-was-sold-by-an-official-by-fudging-documents/article71879829.ece",
@@ -41,7 +37,7 @@
       "image": "https://th-i.thgim.com/public/incoming/edqj0x/article71879889.ece/alternates/LANDSCAPE_1200/9727_4_5_2026_19_34_25_1_05BGMLHDP1.JPEG",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.42
+      "score": 137.03
     },
     {
       "category": "India",
@@ -54,7 +50,7 @@
       "image": "https://th-i.thgim.com/public/incoming/3qf6hi/article71879384.ece/alternates/LANDSCAPE_1200/10258_31_12_2026_19_39_5_2_T_RAGHUMURTHY_2.JPEG",
       "tags": [],
       "also_covered_by": [],
-      "score": 133.5
+      "score": 132.11
     },
     {
       "category": "India",
@@ -67,7 +63,7 @@
       "image": "https://static.toiimg.com/photo/msid-137215871,imgsize-127978.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 130.15
+      "score": 128.77
     },
     {
       "category": "India",
@@ -80,7 +76,33 @@
       "image": "https://static.toiimg.com/photo/msid-137214237,imgsize-113876.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 127.4
+      "score": 126.01
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Opposition leaders flay Tamil Nadu government over sexual assault of minor girl with disabilities in Thanjavur",
+      "description": "Udhayanidhi Stalin questioned the effectiveness of the Singappen Special Force formed by the TVK-led government, describing it as merely a “Sincere Reels” force",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/opposition-leaders-flay-tn-government-over-sexual-assault-of-minor-girl-with-disabilities-in-thanjavur/article71879707.ece",
+      "published": "2027-01-01T12:34+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/qs8fcb/article71879950.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000413B.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.67
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Government notifies Telecommunications Rules, 2026",
+      "description": "The Telecommunications Act was passed by Parliament in 2023, replacing the Indian Telegraph Act, 1885",
+      "link": "https://www.thehindu.com/news/national/government-notifies-telecommunications-television-radio-and-associated-services-rules-2026/article71879445.ece",
+      "published": "2027-01-01T12:30+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/7iviui/article71879450.ece/alternates/LANDSCAPE_1200/TVandRadio.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.57
     },
     {
       "category": "India",
@@ -89,11 +111,24 @@
       "title": "Discontent brews in Punjab Congress after release of first candidate list",
       "description": "Punjab Congress president Pargat Singh says discussions on all 117 Assembly seats in Punjab were held and the party will announce its decisions in the coming days",
       "link": "https://www.thehindu.com/news/national/punjab/discontent-brews-in-punjab-congress-after-release-of-first-candidate-list/article71879789.ece",
-      "published": "2027-01-01T11:13+00:00",
+      "published": "2027-01-01T11:57+00:00",
       "image": "https://th-i.thgim.com/public/incoming/gmj2pu/article71879971.ece/alternates/LANDSCAPE_1200/20261218517L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.16
+      "score": 138.81
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Government not serious about protecting India’s digital sovereignty: Congress on dominance of U.S. firms in UPI",
+      "description": "Jairam Ramesh said a seven-year transition for PhonePe and Google Pay shows a lack of seriousness, after the NPCI extended the deadline for its 30% market share cap on UPI apps to December 31, 2027",
+      "link": "https://www.thehindu.com/news/national/government-not-serious-about-protecting-indias-digital-sovereignty-congress-on-dominance-of-us-firms-in-upi/article71879986.ece",
+      "published": "2027-01-01T11:57+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/g5a3ip/article71880093.ece/alternates/LANDSCAPE_1200/20261229280L.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 138.79
     },
     {
       "category": "India",
@@ -106,178 +141,137 @@
       "image": "https://th-i.thgim.com/public/news/national/i1ex8u/article71772417.ece/alternates/LANDSCAPE_1200/NKV-BJPheadquarters.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.04
+      "score": 137.65
     },
     {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Opposition leaders flay T.N. government over gang rape of minor girl with disabilities in Thanjavur",
-      "description": "Udhayanidhi Stalin questioned the effectiveness of the Singappen Special Force formed by the TVK-led government, describing it as merely a “Sincere Reels” force",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/opposition-leaders-flay-tn-government-over-gang-rape-of-minor-girl-with-disabilities-in-thanjavur/article71879707.ece",
-      "published": "2027-01-01T11:05+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/6y9vk5/article71879950.ece/alternates/LANDSCAPE_1200/PTI12_28_2026_000413B.jpg",
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Digested week: The joy of missing out and 88 returned wigs help 2026 end on a high",
+      "description": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, the bit where there are no people (goodbye…",
+      "link": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
+      "published": "2027-01-01T12:25+00:00",
+      "image": "https://i.guim.co.uk/img/media/9b292ed15e1988df015ae4cf451aec620bdd5c88/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ad637dfaa25164fc8d73231d32bfb6e3",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.97
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Haryana Governor removed from office",
-      "description": "Ashim Kumar Ghosh was appointed in July 2025 and his removal is one of its kind under the BJP-led government; Gulab Chand Kataria given additional charge of the State",
-      "link": "https://www.thehindu.com/news/national/haryana/gulab-chand-kataria-appointed-to-discharge-duties-of-haryana-governor/article71876057.ece",
-      "published": "2027-01-01T10:25+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/5fp04n/article71877087.ece/alternates/LANDSCAPE_1200/HaTbjIObIAApK99.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 138.04
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Kallakurichi harassment case against MLA by woman IAS officer in Tamil Nadu: a timeline",
-      "description": "Here’s a timeline of how the Kallakurichi MLA-IAS officer row in Tamil Nadu unfolded, the Opposition’s charges and more",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-mla-woman-ias-officer-sexual-harassment-case-timeline-of-key-developments/article71746164.ece",
-      "published": "2027-01-01T09:38+00:00",
-      "image": "https://th-i.thgim.com/public/news/national/tamil-nadu/72upn4/article68553501.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202024-08-22%20at%2012.09.19.jpeg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 136.95
+      "score": 117.45
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Maryland woman spent $7,000 after county tree fell onto her home",
-      "description": "After a county-owned tree fell onto Tyla Lang’s Maryland home on December 28, her family left the house. Lang had asked Baltimore County to remove trees; officials removed four but left three. Four months earlier, she reported concerns, but an officer found no threat. The fall damaged the roof and…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-maryland-woman-asked-her-county-to-cut-down-its-trees-beside-her-home-it-took-four-and-left-three-one-of-those-has-now-fallen-on-the-house-and-she-says-removing-it-has-already-cost-her-more-than-7000/articleshow/137223308.cms",
-      "published": "2027-01-01T11:33+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137223330,imgsize-1231319.cms",
+      "title": "English homeowner loses appeal after inspector calls rendered Victorian house sterile",
+      "description": "A planning inspector has upheld Wiltshire Council’s refusal of Satinder Dhaliwal’s appeal over exterior changes to a Victorian home in Trowbridge. The render and slate roof were deemed harmful to the conservation area and the property’s historic character. Claims involving damp, insulation and…",
+      "link": "https://timesofindia.indiatimes.com/world/uk/the-owner-of-a-run-down-victorian-house-in-england-covered-its-red-brick-in-render-and-gave-it-a-slate-roof-calling-it-a-crisp-clean-finish-an-inspector-found-the-result-sterile-and-has-now-refused-permission/articleshow/137224369.cms",
+      "published": "2027-01-01T12:20+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137224441,imgsize-1122514.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.63
+      "score": 117.34
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Scottish mother, 61, faces eviction after son's drug conviction, appea court rules",
-      "description": "South Lanarkshire Council has won its appeal to repossess Elaine McConnell’s home following her son’s drug conviction. McConnell, who had lived there since 1996, was unaware of his offence. A sheriff had refused possession, citing her health and long tenancy. The appeal court found no evidence…",
-      "link": "https://timesofindia.indiatimes.com/world/uk/a-61-year-old-scottish-mother-in-poor-health-faces-losing-the-council-house-she-has-rented-for-30-years-because-of-her-sons-drug-conviction-a-sheriff-had-let-her-stay-but-an-appeal-court-has-sided-with-the-council/articleshow/137176801.cms",
-      "published": "2027-01-01T11:31+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137176831,imgsize-865842.cms",
+      "title": "London homeowner loses extension appeal after inspector finds plans exceed six-metre limit",
+      "description": "A London homeowner lost an appeal over a rear extension that exceeded the permitted depth. Inspector S Burch measured from the original rear wall and found the proposal reached 6.25 metres, although the plans stated six. Drawings also showed the excess. The appeal was dismissed, while the council’s…",
+      "link": "https://timesofindia.indiatimes.com/world/uk/a-london-homeowners-plans-said-a-rear-extension-would-be-6-metres-long-the-most-allowed-under-a-simpler-approval-route-an-inspector-measured-the-drawings-at-about-6-25-metres-and-has-now-rejected-his-appeal/articleshow/137224232.cms",
+      "published": "2027-01-01T12:16+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137224349,imgsize-1443717.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.57
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
-      "description": "Judge says in newly emerged ruling that firm sought to avoid liability for rights that would have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme court confirmed they…",
-      "link": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
-      "published": "2027-01-01T11:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/bcf148ecfd652da6411370ca4774a5431862079c/0_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=14606f402ef02ac0556a8f9b51402dc0",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.85
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
-      "description": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email , free app or daily news podcast A major manhunt is under way after an alleged attack left one woman dead and another seriously injured. Western…",
-      "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
-      "published": "2027-01-01T10:56+00:00",
-      "image": "https://i.guim.co.uk/img/media/8b6daa46d8e37d5233b03f8087f131537ff640e0/92_0_765_612/master/765.jpg?width=140&quality=85&auto=format&fit=max&s=7afd0df5b68e03bb33f2dc224e221252",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.75
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-      "description": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of…",
-      "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-      "published": "2027-01-01T10:45+00:00",
-      "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.5
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
-      "description": "Snow expected in parts of Wales, Midlands and southern England after man dies in Cairngorms ‘small avalanche’ Storm Eric will bring heavy rain, strong winds and snow in England and Wales on New Year’s Day, while climbers in the Scottish Highlands have been urged to take extra care after the death…",
-      "link": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
-      "published": "2027-01-01T10:18+00:00",
-      "image": "https://i.guim.co.uk/img/media/084a90b0b31a0a7b7a38dd8a2c6918603bcff5f8/270_0_2834_2268/master/2834.jpg?width=140&quality=85&auto=format&fit=max&s=f147fbaf7b9d4b66c052745004061400",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.87
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
-      "description": "As the comedy celebrates its 20th anniversary, film tourism is booming, and new generations of fanatics are visiting Tour guide and Hot Fuzz expert Siobhan Goodwin was pointing out key spots in St Cuthbert’s churchyard, the setting for the cult action comedy film’s blood-soaked fete scene. “The…",
-      "link": "https://www.theguardian.com/uk-news/2027/jan/01/how-hot-fuzz-reinvented-englands-smallest-city-wells",
-      "published": "2027-01-01T10:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/be83d79b095051072e72deb9091ecb4fcd226736/333_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=f2f029e9590045ad1f4f77145db9d859",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.45
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
-      "description": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tucked into the…",
-      "link": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
-      "published": "2027-01-01T10:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/e734e41a58212862ea1b7fa275e2ec34ac8818ce/53_0_2100_1679/master/2100.jpg?width=140&quality=85&auto=format&fit=max&s=b1cbb443d950db0b333f53084959d370",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.45
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Al Jazeera",
-      "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
-      "description": "Outgoing governor sought to commute the sentences of all 548 prisoners.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
-      "published": "2027-01-01T04:47+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137215115,imgsize-67620.cms",
-      "tags": [],
-      "also_covered_by": [
-        "Times of India: World"
-      ],
-      "score": 98.16
+      "score": 117.23
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Times of India: World",
-      "title": "Florida man got a $49,500 loan twice by mistake and spent the extra cash; judge orders him to repay",
-      "description": "A Florida man who spent an accidental second $49,500 loan payment from Axos Bank has been ordered to repay it. However, the judge ruled that the debt can still be cleared through bankruptcy because the bank failed to prove he deliberately intended to cause it financial harm.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-bank-meant-to-send-a-florida-man-one-49500-loan-but-paid-it-into-his-account-twice-he-spent-both-and-a-judge-has-ruled-he-owes-the-extra-money-though-bankruptcy-could-still-wipe-out-the-debt/articleshow/137166846.cms",
-      "published": "2027-01-01T10:31+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137167442,imgsize-107450.cms",
+      "title": "Canadian man wins rental property dispute after ex-partner's 50% ownership claim is rejected",
+      "description": "Ontario’s Court of Appeal ruled a man alone beneficially owned a rental property purchased with his former partner. Both were on title, but he paid the deposit and managed the property after separation. The court found her half was held in resulting trust, not beneficially owned. His continued…",
+      "link": "https://timesofindia.indiatimes.com/world/canada/a-canadian-couple-bought-a-rental-property-as-equal-owners-in-1989-and-split-up-a-year-later-he-paid-the-deposit-and-ran-it-for-decades-and-an-appeals-court-has-now-ruled-that-his-former-partner-owns-none-of-it/articleshow/137223975.cms",
+      "published": "2027-01-01T12:05+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137224053,imgsize-1417335.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 88.17
+      "score": 116.98
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Le Monde (English)",
+      "title": "Storm Eric disrupts travel in France with wind, rain and snow",
+      "description": "France's national weather service issued weather alerts for about two-thirds of the country, forecasting gusts of up to 140 kph between Brittany and Normandy.",
+      "link": "https://www.lemonde.fr/en/france/article/2027/01/01/storm-eric-disrupts-travel-in-france-with-wind-rain-and-snow_6816890_7.html",
+      "published": "2027-01-01T11:59+00:00",
+      "image": "https://img.lemde.fr/2027/01/01/628/0/7542/3771/644/322/60/0/9f795aa_ftp-1-qrr6a7e5dl1d-afp-e3rt863.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.84
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Canadian brothers lose cottage dispute as lawyer's handwritten notes prove parents gifted it to sister",
+      "description": "An Ontario court has upheld a daughter’s ownership of a family cottage after her brothers disputed its 2012 transfer. They argued their parents meant the property to benefit all siblings, rather than belong exclusively to their sister. But lawyers’ notes and letters supported the parents’…",
+      "link": "https://timesofindia.indiatimes.com/world/canada/canadian-parents-gave-the-family-cottage-to-their-daughter-in-2012-after-their-mother-died-her-brothers-said-it-was-meant-for-all-of-them-but-a-lawyers-handwritten-notes-helped-a-judge-decide-that-it-is-hers/articleshow/137223754.cms",
+      "published": "2027-01-01T11:59+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137223893,imgsize-1482685.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.84
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
+      "description": "Former champion Bobby George had kept toe in jar behind his home bar since it was removed because of genetic deformity They say that one person’s trash is another one’s treasure. And in the world of sporting memorabilia, it seems, that includes an amputated toe. Aaron Devitt, an insurance…",
+      "link": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
+      "published": "2027-01-01T11:58+00:00",
+      "image": "https://i.guim.co.uk/img/media/7d06a5f70c4294a230c7f4917ae80ecff3bb5b99/148_0_1958_1566/master/1958.jpg?width=140&quality=85&auto=format&fit=max&s=a30c77fd57d74351d5b3e8e8d85bedb9",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.83
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+      "description": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trapped Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official has said. At least 65 people have been ⁠killed by…",
+      "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+      "published": "2027-01-01T11:52+00:00",
+      "image": "https://i.guim.co.uk/img/media/aa8b0d33b3dc6fa4a65e2c086095cb8b7e157f6d/72_0_815_652/master/815.jpg?width=140&quality=85&auto=format&fit=max&s=3e33686dcbe08102d15faa74e48b3d27",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 116.69
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "description": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027…",
+      "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "published": "2027-01-01T12:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=140&quality=85&auto=format&fit=max&s=d6f71364ce65e46efa9e7ae7bf86d0a3",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 88.86
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Le Monde (English)",
+      "title": "In Miami, a Cuban family's enduring hope for Castros' fall: 'I voted for Trump because he stands up to the communists'",
+      "description": "Like part of the Cuban diaspora, the Veras celebrated the US strikes on Havana's port on December 28, holding firm to the anti-communism shaped by their rejection of the revolution. But younger generations, more Americanized, prefer a negotiated solution.",
+      "link": "https://www.lemonde.fr/en/international/article/2027/01/01/in-miami-a-cuban-family-s-enduring-hope-for-castros-fall-i-voted-for-trump-because-he-stands-up-to-the-communists_6816889_4.html",
+      "published": "2027-01-01T11:50+00:00",
+      "image": "https://img.lemde.fr/2026/12/31/690/0/2400/1200/644/322/60/0/097c148_upload-1-jsa50q5yisfp-12302026-lemonde-0025.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 88.62
     },
     {
       "category": "Business",
@@ -290,9 +284,10 @@
       "image": "https://th-i.thgim.com/public/incoming/th0dyv/article71879925.ece/alternates/LANDSCAPE_1200/2024-06-20T094608Z_1738812319_RC2VW7AH8CLF_RTRMADP_3_INDIA-MARKETS-RUPEE.JPG",
       "tags": [],
       "also_covered_by": [
+        "Republic World: Business",
         "Times of India: Business"
       ],
-      "score": 135.66
+      "score": 152.28
     },
     {
       "category": "Business",
@@ -307,7 +302,7 @@
       "also_covered_by": [
         "The Hindu: Business"
       ],
-      "score": 128.95
+      "score": 127.57
     },
     {
       "category": "Business",
@@ -320,20 +315,20 @@
       "image": "https://i.guim.co.uk/img/media/5e04a958709c0b359bc451916c593e51dc9814b4/744_123_4238_3390/master/4238.jpg?width=140&quality=85&auto=format&fit=max&s=0180cb12793e808e350c8059e772717b",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.45
+      "score": 114.06
     },
     {
       "category": "Business",
       "subregion": "India",
-      "source": "Republic World: Business",
-      "title": "Indian Markets Open 2027 on Weak Note, US-Iran Tensions Push Crude Above USD 90, Drag Sensex, Nifty Lower - Republic World",
-      "description": "Indian Markets Open 2027 on Weak Note, US-Iran Tensions Push Crude Above USD 90, Drag Sensex, Nifty Lower Republic World",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRmlWSDZTNTFGTEloMHBaQy1CRnB0RkM2MXphdHh6LUNwUGJvYW53MndHTksydVprYlU0YXllN1N3cXBXR29zSmkzd29pTjdKM2R4N19mWDI5MXZfWExmOTRXendZUXRTU080TEExM3BYUVJ1ZnE3VkdOM1FLdW1JNzUxUVhYN0dzSUNHMTZfLTNjTWt5bDJzZmxBYldYRTRNVTdPampuRGNHMTdjM3JfcHA4UlVKZHF6LXFaSE96WXVjaVdEcVY5Z0p3VkNGalliYWF6MkhwblRBQXNHQUtrSVg0TF9fcjVMYURjeWh3NnXSAfYBQVVfeXFMTTdmOFJlU19ra2ZmZ3MyV1RjMW0ybFlBMmF0MUNTbkRxM2xmNUpWQXhyT0pkMDE3WDB6OW9neEJjbktkQnNTTXM5OElsRUNKT2hQSlV1eGQ1cGV6clRrYkltNFNlQXNFZUNyM0F0ME1sS082cFA1bWdKaWVDVk4zYUh0eUs3Mm1Td0ZOR0ktTzVpYnNGaFFrckVOUTEtalpyUXpDWF9XZG1IQ2RtMUQtaXBjXzNJc2RFbXdxdG12THRQU3dJZXoyTEllYmJSZ1ltaTllSEM0OW9jbFU5TkVOZFg5RUJ1bm5XYjg0MTJvLWQ4el9SYzNB?oc=5",
-      "published": "2027-01-01T05:39+00:00",
-      "image": "",
+      "source": "The Indian Express: Business",
+      "title": "Sensex falls 400 points, Nifty down 0.43% on first trading day of 2027",
+      "description": "nifty-sensex-1_20260611040843_20260616034926_20260708090206.jpg",
+      "link": "https://indianexpress.com/article/business/stock-market-sensex-falls-400-points-nifty-down-0-43-on-first-trading-day-january-1-2027-11029114",
+      "published": "2027-01-01T03:55+00:00",
+      "image": "https://images.indianexpress.com/2026/07/nifty-sensex-1_20260611040843_20260616034926_20260708090206.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 101.36
+      "score": 105.55
     },
     {
       "category": "Technology",
@@ -348,33 +343,33 @@
       "also_covered_by": [
         "Times of India: Tech"
       ],
-      "score": 125.2
-    },
-    {
-      "category": "Technology",
-      "subregion": "Global",
-      "source": "The Register",
-      "title": "The rise of the alt AI accelerators",
-      "description": "Nothing like a GPU shortage to focus minds and open pockets",
-      "link": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
-      "published": "2027-01-01T09:14+00:00",
-      "image": "https://image.theregister.com/?imageId=5313334&width=800",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 114.37
+      "score": 123.81
     },
     {
       "category": "Technology",
       "subregion": "India",
       "source": "Times of India: Tech",
-      "title": "OpenAI’s screenless device with Jony Ive, Apple’s first smart glasses and Meta’s $299 Charm: AI gadgets t - The Times of India",
-      "description": "OpenAI’s screenless device with Jony Ive, Apple’s first smart glasses and Meta’s $299 Charm: AI gadgets t The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNNmllU21tb09BODJ3c3VOY0hKN2lvWG8wMnI2aHdJMVR3aW1rd09Xc3JJSVE4cy1qT3Q5b2VfN3BSMTA3cThZWFlsVjBkQzNOTjRTSTJHdW1CVWFkR3BtOVg5TGRQZEh4NVFmMjBTMlZobTNKUGNMUS0tWTdxLVJxR0lOSkt0aDA1cXdiZ05PbkZ5Q2JpUmlTbkk1T2VfZGV5bXNVQS1QakxsZml6Mnd6T3BpRld4RmJ4dHBxVGRicEVmaE5OMFNwVFlIRF9MaEtHbnVTZVllN19xWldWWHBWSElUNFpRS0hPUWxwYlNqb2t6LWZDZVZyNDZlZmVCSlR1endsUWRKblVRWTlMS0tRcnBSMF9uNHJRWVRvaHh6N1pqbTBqdGFLVjdyZmzSAbICQVVfeXFMUEhBdGtMSmtORHM4QjNrVjhZMU5TRVdpU3o3QjhiY0NYejZENFdxZXJYU3JyTXdTcXJMamx4c2JEOVF0NHNtWTRpSjI5RlZHZ0FMdER0WlFYcGVmU1hrazh1U1MyYXpvTUFad0xnMmFsR2V0OHI4M0FNdDJRVkpUZFVDNzBfeXdZVHIwSVNYSXE1WkRhZHhKUEZvT0FLc2VSVnkwUDYtWW9QdDlsTE42ZndFdklaSnVLZl9Ld3FGZmtEUDN4d25sclhrUFltTXA3VU51Z21oX2FuaXUwY1J1R2p0eWFKM0l4TWhaUVl4Z09IdU16SVE1dE8taFVMZklfVm9ycWNqYk1uVm1Ec2ZaUldGMWZRanF4bGJZeHZOdDVZRlQ1OWZxaE55U3RtUHRDdUZn?oc=5",
-      "published": "2027-01-01T11:17+00:00",
+      "title": "Five states across America have declared emergency after increase in AI-driven cyber attacks: What these - The Times of India",
+      "description": "Five states across America have declared emergency after increase in AI-driven cyber attacks: What these The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPNmNIMzhRemF5aXhadTdGcjlXeHBsNHV4dmE5bFVBOGxEUmxHZ1RoTXlXdkdDODJGN0gwMTVaVlc1Qmt0UTNMaWQyaUZKaXl0cVlMOU9nS2hwb2N2Mm92QnpJRUZkSU5tR2JsbEg3QkxPN1VZb0c4THIwWlBuU1p0c2JUM25ieXd1eVIzdWRmNU1kQU5nRU8zZnpYTkhsck9ZTDU3WERHeDFacEJ2d25aUS1SWHVyd2FncGZ4OVZBYjNtUmZ0UU5CRU1kTnZ4NHRsb2tIS09GUkhPQ01QbUM5RGZZTEJFTGpmMzJRaGJwMEwzamJ2Tndzc280Nml5MHIyODlwbUJJeS1mX3ZwS3Y2aVl6MGRBR0w2anRLYVhlQVJJZkh2ZG9hUXVjb3liM1ltcGFrT2pyR1U3dzJxZV9iT25Lczk2aWxnSUJ3emFwM2lDNzZVdGY5Z1h3Vzhqa0lXZTMyUDJOSXV1a2xnUVR0c2JVMUjSAfoCQVVfeXFMTWN1SVR4bnpSQUVqSXRTa3RYem5ia3RJQy1mY0RVcEJuWmxNVEJhcnZTcnRkWEg4djRxc3pLRUUtZi1fX0lNaVh3Yko0SXdUbE1nTi1jZUVaRS16bjdrbDRrRk8wcGlCZ3FjQUthSV9iMkN5VnItMTczS3VjT21fcXBkdU9YNWVReE1WTXhpZkIxU05xYm0yTHBMTFJNZmhBTmNyX2Z6UWtuczE4b285aFJtekE3UVoxNjBwRzdZWXh6a3V3WkVNRUJ6ZmYtRXFPOEk5TWdNNTFFSkp3TXc2RHR5T2NXVm4xN29MY2tzUklXM2NaWk9aczdKT3JFUEp2ZTQyOWhvdkhqcVlHdDhCZjBwVlJROXdwbTRpRWdwOEpHYlRCV1E4eVg5cUVGbWszY2ZhRHZxTlExMW4xcHZOOUhELWFhZlZPQTk2Zi1uT096MmJ6dTlvbFBJZG1rSDhfbzRvb3BGZkZKYmhBZHFDQ0p1Z2JzbVFaZDln?oc=5",
+      "published": "2027-01-01T12:29+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.24
+      "score": 109.53
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "The Indian Express: Tech",
+      "title": "What Makes a Smartphone Processor Matter? Understanding the Technology Behind the POCO C85x 5G",
+      "description": "POCOLeadImage",
+      "link": "https://indianexpress.com/article/technology/sponsored/what-makes-a-smartphone-processor-matter-understanding-the-technology-behind-the-poco-c85x-5g-11028505",
+      "published": "2026-12-31T14:54+00:00",
+      "image": "https://images.indianexpress.com/2026/12/POCOLeadImage.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 77.32
     },
     {
       "category": "Technology",
@@ -387,7 +382,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 72.42
+      "score": 71.03
     },
     {
       "category": "Science",
@@ -400,7 +395,7 @@
       "image": "https://th-i.thgim.com/public/incoming/8h3emu/article71799180.ece/alternates/LANDSCAPE_1200/20istb%20EBR1%20four%20bulbs.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.65
+      "score": 108.27
     },
     {
       "category": "Science",
@@ -413,7 +408,7 @@
       "image": "https://static.toiimg.com/photo/msid-137186620,imgsize-145150.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.31
+      "score": 107.92
     },
     {
       "category": "Science",
@@ -426,7 +421,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tobacco-plants-carryin.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 93.04
+      "score": 91.66
     },
     {
       "category": "Science",
@@ -439,67 +434,67 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 81.75
+      "score": 80.36
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "Times of India: Sports",
-      "title": "Sports Ministry to meet IPL franchises on January 11 in Delhi",
-      "description": "The Sports Ministry will meet IPL franchises in Delhi on January 11, their first direct meeting. Sources say it will focus on how teams can support other sports and establish franchises in different leagues. BCCI CEO Hemang Amin has asked franchises to confirm attendees.",
-      "link": "https://timesofindia.indiatimes.com/sports/more-sports/others/sports-ministry-to-meet-ipl-franchises-on-january-11-in-delhi-sources/articleshow/137221864.cms",
-      "published": "2027-01-01T10:58+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137222411,imgsize-20462.cms",
+      "source": "Times of India: Cricket",
+      "title": "Rohit on the verge of history! Two major records await India star against Zimbabwe",
+      "description": "Rohit Sharma is set for his 300th ODI appearance against Zimbabwe in Kolkata on January 3, needing 181 runs to overtake Mahela Jayawardene and climb to sixth on the scoring list. India’s series moves to Hyderabad on January 6 and concludes at Mumbai’s Wankhede Stadium on January 9. Rohit arrives…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/rohit-sharma-on-the-verge-of-history-two-major-records-await-india-star-against-zimbabwe/articleshow/137223989.cms",
+      "published": "2027-01-01T12:07+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137224099,imgsize-100056.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 116.81
+      "score": 117.04
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
-      "source": "Times of India: Sports",
-      "title": "'I don't see India whitewashing Australia': Ex-cricketer on why 5-0 is unlikely",
-      "description": "Aakash Chopra expects India to win the 2027 series against Australia but doubts a whitewash. He warns that chasing five victories could encourage result-oriented pitches, giving Australia more chances. Chopra cites India's struggles against spin and describes Australia as declining. Ashwin says…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-australia/i-dont-see-india-whitewashing-australia-ex-cricketer-explains-why-5-0-is-unlikely/articleshow/137219502.cms",
-      "published": "2027-01-01T08:18+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137219546,imgsize-165088.cms",
+      "source": "Times of India: Cricket",
+      "title": "Pakistan batter goes level with Rohit Sharma; scores 264 runs in One-Day game",
+      "description": "The left-hander struck 18 fours and 20 sixes at a strike rate of 187.23 at the State Bank Sports Complex. Pakistan head coach Mike Hesson was present to watch the innings.",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/pakistan-batter-goes-level-with-rohit-sharma-scores-264-off-141-balls-in-one-day-game/articleshow/137223653.cms",
+      "published": "2027-01-01T12:02+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137223751,imgsize-125877.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 113.08
+      "score": 116.92
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Six needed, four conceded: Chris Jordan pulls off last-over escape for Sixers",
-      "description": "Defending a target of 165, the Sixers looked to be heading for defeat after the Renegades made a fine start to their chase. The home side were cruising at 72 without loss after five overs and needed just six runs from the final over to seal the win.",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/big-bash-league/chris-jordan-defends-six-runs-off-last-over-help-sydney-sixers-beat-renegades-by-one-run-in-thriller/articleshow/137222228.cms",
-      "published": "2027-01-01T11:16+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137222362,imgsize-50906.cms",
+      "title": "Inside the BFI Constitution flagged by Sports Ministry before suspension",
+      "description": "The Sports Ministry's suspension of the Boxing Federation of India (BFI) has raised questions over several provisions of its amended Constitution, adopted on August 27, 2026. From extensive administrative powers for the President to restrictions on state representatives, the document has come under…",
+      "link": "https://timesofindia.indiatimes.com/sports/boxing/presidential-powers-state-representation-eligibility-criteria-inside-the-bfi-constitution-flagged-by-sports-ministry-before-suspension/articleshow/137219559.cms",
+      "published": "2027-01-01T08:28+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137219733,imgsize-45080.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 117.23
+      "score": 111.93
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Don't turn Australian pitches into roads, Starc tells curators after two draws",
-      "description": "The left-arm pacer believes the pitches used during the ongoing Test series between Australia and New Zealand have lacked some of the pace, bounce and carry traditionally associated with Australian conditions.",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/australian-pitches-losing-their-distinct-characteristics-says-starc-as-two-new-zealand-tests-end-in-draw/articleshow/137220835.cms",
-      "published": "2027-01-01T09:48+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137221022,imgsize-88184.cms",
+      "title": "Sports Ministry flags six NSG Act gaps in IGU Constitution, leading to suspension",
+      "description": "The Indian Golf Union's (IGU) amended Constitution has failed to adequately incorporate several provisions of the National Sports Governance Act, 2025, according to the Sports Ministry. Its preliminary examination has identified six areas of concern, adding to the federation's existing electoral…",
+      "link": "https://timesofindia.indiatimes.com/sports/more-sports/others/sports-ministry-flags-six-nsg-act-compliance-gaps-in-indian-golf-union-constitution-leading-to-suspension/articleshow/137219600.cms",
+      "published": "2027-01-01T08:23+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137219641,imgsize-18786.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 115.18
+      "score": 111.8
     },
     {
       "category": "Sports",
@@ -514,7 +509,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 102.5
+      "score": 101.11
     },
     {
       "category": "Sports",
@@ -529,7 +524,7 @@
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 92.31
+      "score": 90.92
     }
   ]
 }
