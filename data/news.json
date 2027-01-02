@@ -1,16 +1,35 @@
 {
-  "updated_at": "2027-01-01T22:15:40+00:00",
+  "updated_at": "2027-01-02T06:11:26+00:00",
   "edition_date": "2027-01-02",
   "feed_stats": {
     "total": 41,
-    "ok": 39,
-    "failed": 2
+    "ok": 33,
+    "failed": 8
   },
   "feeds_with_errors": [
     "Scroll.in (India): junk after document element: line 1020, column 0",
+    "The Indian Express (India): HTTP Error 403: Forbidden",
+    "The Indian Express: Business (Business): HTTP Error 403: Forbidden",
+    "The Indian Express: Cricket (Sports): HTTP Error 403: Forbidden",
+    "The Indian Express: Science (Science): HTTP Error 403: Forbidden",
+    "The Indian Express: Sports (Sports): HTTP Error 403: Forbidden",
+    "The Indian Express: Tech (Technology): HTTP Error 403: Forbidden",
     "The New Indian Express: Bengaluru (India): HTTP Error 404: Not Found"
   ],
   "items": [
+    {
+      "category": "India",
+      "subregion": "Karnataka",
+      "source": "The Hindu: Karnataka",
+      "title": "Karnataka government will act against private finance companies that harass farmers: Minister",
+      "description": "PWD Minister Satish Jarkiholi said that the police have arrested some recovery agents",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-government-will-act-against-private-finance-companies-that-harass-farmers-minister/article71880660.ece",
+      "published": "2027-01-02T03:55+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/xex4bp/article71881202.ece/alternates/LANDSCAPE_1200/9727_1_1_2027_19_34_8_1_02BGMSJPRAJASEVE1.JPG",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 136.82
+    },
     {
       "category": "India",
       "subregion": "Karnataka",
@@ -22,7 +41,7 @@
       "image": "https://static.toiimg.com/photo/msid-137229677,imgsize-6368974.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 132.14
+      "score": 121.04
     },
     {
       "category": "India",
@@ -35,46 +54,72 @@
       "image": "https://th-i.thgim.com/public/incoming/4g0hsa/article71881067.ece/alternates/LANDSCAPE_1200/20261223121L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 130.46
-    },
-    {
-      "category": "India",
-      "subregion": "Karnataka",
-      "source": "The Hindu: Karnataka",
-      "title": "Central assistance given as per drought manual prepared in UPA regime, says BJP",
-      "description": "It also maintains that the present assistance was much higher than that provided by the erstwhile UPA regime",
-      "link": "https://www.thehindu.com/news/national/karnataka/central-assistance-given-as-per-drought-manual-prepared-in-upa-regime-says-bjp/article71877295.ece",
-      "published": "2027-01-01T15:25+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/6ufhtp/article71877403.ece/alternates/LANDSCAPE_1200/R%20Ashoka%20BJP%203.JPEG",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 130.44
+      "score": 119.36
     },
     {
       "category": "India",
       "subregion": "Karnataka",
       "source": "Times of India: Bengaluru",
-      "title": "Prioritise Kannada teaching from Class 1 to SSLC: Karnataka minister",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/city/bengaluru/prioritise-kannada-teaching-from-class-1-to-sslc-karnataka-minister/articleshow/137229311.cms",
-      "published": "2027-01-01T16:21+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137229309,imgsize-66665.cms",
+      "title": "A Bengaluru man made over 50 calls to Ola support and replaced his electric scooter’s cockpit 4 times at his own cost; consumer commission orders Ola Electric to fix it or take it…",
+      "description": "Bengaluru's consumer commission directed Ola Electric to repair Siddegowda K's scooter within 45 days of receiving it. Siddegowda said his S1 Pro developed faults on its first day, including shock absorber failure, noise, wobbling and cockpit damage. He reported more than 50 support calls…",
+      "link": "https://timesofindia.indiatimes.com/city/bengaluru/a-bengaluru-man-made-over-50-calls-to-ola-support-and-replaced-his-electric-scooters-cockpit-4-times-at-his-own-cost-consumer-commission-orders-ola-electric-to-repair-it-within-45-days-or-take-it-back-and-pay-rs-1-lakh-with-6-interest-besides-rs-20000-compensation/articleshow/137240388.cms",
+      "published": "2027-01-02T05:51+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137240430,imgsize-157694.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 121.74
+      "score": 117.54
     },
     {
       "category": "India",
       "subregion": "Karnataka",
       "source": "Times of India: Bengaluru",
-      "title": "He attended just one counselling session but study abroad firm refused to refund his Rs 84,960 fee citing its 'no refund' policy; Bengaluru consumer commission calls the condition…",
-      "description": "Bengaluru’s consumer commission ordered Mumbai-based Reach Education to refund Rs 76,464 to S Sayed Humaid. Humaid paid Rs 84,960 in October 2023 for eight counselling sessions and a career test. After one session, Humaid sought a refund, alleging the guidance ignored his background and…",
-      "link": "https://timesofindia.indiatimes.com/city/bengaluru/he-attended-just-one-counselling-session-but-study-abroad-firm-refused-to-refund-his-rs-84960-fee-citing-its-no-refund-policy-bengaluru-consumer-commission-calls-the-condition-one-sided-and-orders-the-company-to-return-rs-83464-with-damages-and-costs/articleshow/137215631.cms",
-      "published": "2027-01-01T04:47+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137215871,imgsize-127978.cms",
+      "title": "He secured CA AIR 16, worked at BCG and left a Dubai job paying Rs 3 crore per year; now, Harish Varadharajan is growing strawberries in Bengaluru through an indoor farm that can…",
+      "description": "Harish Varadharajan left consulting to co-found Fragaria, which operates a controlled-environment strawberry farm in Karnataka. Farm cost ₹8.5 crore and produces 100-130 kilograms of strawberries daily indoors under controlled conditions. Fragaria makes plants in-house for about ₹20 each compared…",
+      "link": "https://timesofindia.indiatimes.com/city/bengaluru/he-secured-ca-air-16-worked-at-bcg-and-left-a-dubai-job-paying-rs-3-crore-per-year-now-harish-varadharajan-is-growing-strawberries-in-bengaluru-through-an-indoor-farm-that-can-produce-up-to-130-kg-a-day-with-an-annual-profit-of-rs-3-crore/articleshow/137239295.cms",
+      "published": "2027-01-02T04:53+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137239459,imgsize-1254267.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.54
+      "score": 116.17
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
+      "description": "The death toll from a series of avalanches across Jammu and Kashmir and Ladakh has risen to 72, with 10 people still missing. Rescue teams are battling heavy snow and difficult terrain to reach isolated villages in Bandipora’s Gurez Valley. Chief Minister Omar Abdullah said communication failures…",
+      "link": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
+      "published": "2027-01-02T05:57+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/nzcwxp/article71882741.ece/alternates/LANDSCAPE_1200/Screenshot%202027-01-02%20at%2011.26.04%E2%80%AFAM.png",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.67
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Keralam government sparks controversy by marking Ayodhya temple consecration day on State calendar",
+      "description": "Critics say the move signals a shift toward Hindutva alignment under Chief Minister V. D. Satheesan, prompting calls for an explanation from national Congress leadership and a possible reissue of the calendar",
+      "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-sparks-controversy-by-marking-ayodhya-temple-consecration-day-on-state-calendar/article71881122.ece",
+      "published": "2027-01-02T05:13+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/y5fyf1/article71882675.ece/alternates/LANDSCAPE_1200/37_Kerala_CM_Satheeshant_26_05_Delhi.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 138.65
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+      "description": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise and protect European GIs? How can Indian GIs get protection in European markets? What happened during the Rajya Sabha…",
+      "link": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
+      "published": "2027-01-02T05:07+00:00",
+      "image": "https://th-i.thgim.com/public/news/national/6a2xtb/article71882656.ece/alternates/LANDSCAPE_1200/iStock-1327355513.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 138.51
     },
     {
       "category": "India",
@@ -87,7 +132,7 @@
       "image": "https://th-i.thgim.com/public/incoming/213nz8/article71881523.ece/alternates/LANDSCAPE_1200/3col_with_2col_G7MGM561B.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 137.96
+      "score": 126.86
     },
     {
       "category": "India",
@@ -100,180 +145,143 @@
       "image": "https://th-i.thgim.com/public/incoming/vf9c1b/article71881522.ece/alternates/LANDSCAPE_1200/20270101186L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 137.38
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Murugan criticises TVK-led government over governance issues, accuses it of wasting taxpayers’ money",
-      "description": "He charges that Chief Minister C. Joseph Vijay is ‘dodging his responsibility’ by divesting the water supply portfolio to another Minister",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/murugan-criticises-tvk-led-government-over-governance-issues-accuses-it-of-wasting-taxpayers-money/article71880278.ece",
-      "published": "2027-01-01T18:59+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/s3971l/article71880445.ece/alternates/LANDSCAPE_1200/IMG_BJP_President_L_Muru_2_1_V7CQOU83.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 135.43
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Rahul Gandhi’s tough line on allies raises Ekla Chalo question but the party’s poll performance calls for caution",
-      "description": "Former Rajasthan Chief Minister Ashok Gehlot added to the speculation on Thursday, arguing for a two-party system",
-      "link": "https://www.thehindu.com/news/national/rahul-gandhis-tough-line-on-allies-raises-ekla-chalo-question-but-the-partys-poll-performance-calls-for-caution/article71880175.ece",
-      "published": "2027-01-01T17:58+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/rxlsml/article71880245.ece/alternates/LANDSCAPE_1200/PTI12_30_2026_000293B.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 133.99
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "No candles to light, Gurez avalanche survivors fear nights and more snow slides, say kin",
-      "description": "Relatives recount the horror faced by survivors after multiple avalanches hit the region; people working outside Gurez learn of deaths in their families through official lists; villagers flag shortage of medicines as J&K Health Minister Sakeena Itoo says doctors have been deployed to treat…",
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/no-candles-to-light-gurez-avalanche-survivors-fear-nights-and-more-snow-slides-say-kin/article71881372.ece",
-      "published": "2027-01-01T17:30+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/r2sihq/article71881421.ece/alternates/LANDSCAPE_1200/20270101668L.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 133.35
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Euronews",
-      "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
-      "description": "New Year’s Day marked the most deadly day in Gaza since PM Gadi Eisenkot succeeded Benjamin Netanyahu. His coalition, backed by Israel’s Arab-led Joint List party, has vowed to hold officials, who ran on a ticket of ending violence in the enclave, to account.",
-      "link": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
-      "published": "2027-01-01T18:28+00:00",
-      "image": "https://i.guim.co.uk/img/media/4d3fdd8a41a04404b244b22093959f2af3a1345c/406_0_4076_3260/master/4076.jpg?width=140&quality=85&auto=format&fit=max&s=5c51a67fea3e5571828fe0fff3e85d53",
-      "tags": [],
-      "also_covered_by": [
-        "The Guardian"
-      ],
-      "score": 130.69
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
-      "description": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”. Western…",
-      "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
-      "published": "2027-01-01T21:59+00:00",
-      "image": "https://i.guim.co.uk/img/media/cee938625cc5da861328cc84900f73d0b6c0b170/0_86_762_610/master/762.jpg?width=140&quality=85&auto=format&fit=max&s=b9e8139fd5d6fa75e25b84380aea635f",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 117.61
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "The Guardian",
-      "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
-      "description": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer…",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
-      "published": "2027-01-01T21:54+00:00",
-      "image": "https://i.guim.co.uk/img/media/a2ef006f60a710a5d6c402b5662c437e29e95dea/226_0_2645_2117/master/2645.jpg?width=140&quality=85&auto=format&fit=max&s=9656e41641be25ac2f5fa4cf3c8e6bf4",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 117.5
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Louisiana man’s jail term, $500 fine over parking dispute overturned by judges",
-      "description": "A Louisiana appeals court has overturned Landen Hewett’s contempt conviction and weekend jail sentence stemming from a townhouse parking dispute. Judges found no evidence that specific spaces were assigned to the plaintiffs’ units and said Hewett lacked clear notice of the alleged restraining-order…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-louisiana-man-was-ordered-to-spend-three-weekends-in-jail-and-pay-500-in-a-dispute-over-two-townhouse-parking-spaces-judges-have-now-thrown-out-the-punishment-after-finding-that-no-spaces-were-officially-assigned/articleshow/137190547.cms",
-      "published": "2027-01-01T21:32+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137190827,imgsize-1082595.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.98
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Ladder Bridge Rescue: Minnesota couple saves two teens; occupants reach shore safely",
-      "description": "While returning from Monticello, Minnesota couple Andrew and Gabby Ryski spotted two people stranded atop a car that had broken through Pelican Lake’s ice, about fifteen feet from shore. They used a ladder to help both occupants reach land safely, completing the rescue before deputies…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-minnesota-couple-took-the-back-roads-home-in-a-snowstorm-and-found-two-people-stranded-on-a-car-in-a-frozen-lake-the-husband-turned-the-ladder-in-his-truck-into-a-bridge-to-the-shore/articleshow/137181337.cms",
-      "published": "2027-01-01T21:29+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137181390,imgsize-727046.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.91
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Ohio siblings clearing out their late mother's home found a cigar box in the attic containing more than 600 baseball cards from the 1930s and 1940s; the auction brought in…",
-      "description": "While clearing their late mother’s Ohio home, siblings uncovered an old cigar box in the attic packed with more than 600 baseball cards. Dating to the 1930s and 1940s, the collection included stars such as Babe Ruth, Lou Gehrig and Joe DiMaggio. KIKO Auctioneers sold 623 lots in June 2025 for…",
-      "link": "https://timesofindia.indiatimes.com/world/us/ohio-siblings-clearing-out-their-late-mothers-home-found-a-cigar-box-in-the-attic-containing-more-than-600-baseball-cards-from-the-1930s-and-1940s-the-auction-brought-in-120699-in-winning-bids/articleshow/137189756.cms",
-      "published": "2027-01-01T21:25+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137190578,imgsize-107840.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 116.82
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Elephant Seals Return To Año Nuevo: Up to 10,000 return annually; young females face high mortality",
-      "description": "At Año Nuevo, northern elephant seals returned after hunting cut their numbers below 200 in 1892. Thousands now gather to breed, give birth and molt, although most live on the Channel Islands. Pups nurse for a month before mothers leave, and many young females die before maturity. Research links…",
-      "link": "https://timesofindia.indiatimes.com/science/wildlife/by-1892-hunting-had-left-fewer-than-200-northern-elephant-seals-alive-and-today-up-to-10000-return-each-winter-to-a-single-california-park-where-pups-grow-from-75-to-300-pounds-in-under-a-month/articleshow/137188217.cms",
-      "published": "2027-01-01T20:25+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137189437,imgsize-147061.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 115.42
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "North Carolina $134,748 family loan dispute sent for new trial over nine-member jury verdict",
-      "description": "A North Carolina appeals court ordered a new trial in a family land-loan dispute, overturning the jury’s verdict. Robert Hall had lent Kenneth and Celia Anne James $134,748, secured by her half-share of family property. Hall’s claimed interest added nearly $300,000 to the debt, blocking the couple…",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-man-lent-his-late-wifes-elderly-aunt-and-uncle-134748-and-took-the-aunts-share-of-150-acres-as-security-he-later-said-they-owed-over-three-times-as-much-and-judges-have-now-ordered-a-new-trial/articleshow/137233447.cms",
-      "published": "2027-01-01T19:37+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137233472,imgsize-1494312.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 114.31
+      "score": 126.28
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "Al Jazeera",
-      "title": "New year storm hits California",
-      "description": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-      "published": "2027-01-01T21:46+00:00",
-      "image": "https://i.guim.co.uk/img/media/055452fc165b650bc72805846467ac69b9fe63d4/794_0_4383_3507/master/4383.jpg?width=140&quality=85&auto=format&fit=max&s=f7b8ffdc0bec74eaa821e93398adb953",
+      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "description": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+      "published": "2027-01-02T02:06+00:00",
+      "image": "https://img.lemde.fr/2027/01/01/628/0/7542/3771/644/322/60/0/9f795aa_ftp-1-qrr6a7e5dl1d-afp-e3rt863.jpg",
       "tags": [],
       "also_covered_by": [
-        "The Guardian"
+        "Le Monde (English)"
       ],
-      "score": 107.31
+      "score": 130.27
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Hawaii Bank Loses Foreclosure Case After Missing Deadline Twice on $650,000 Loan",
+      "description": "Hawaii’s Supreme Court rejected Deutsche Bank’s appeal as untimely in its second Maui foreclosure case. Macario Araujo Chavez took out a $650,000 mortgage in 2007, secured by Maui property later transferred to his son and then to Maui Paipala Place, an LLC controlled by Luis Chavez. The lower court…",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-hawaii-man-borrowed-650000-against-his-property-in-2007-and-later-passed-it-to-his-son-the-bank-tried-to-foreclose-twice-and-missed-the-same-deadline-both-times-and-the-top-court-has-now-rejected-its-appeal/articleshow/137197139.cms",
+      "published": "2027-01-02T05:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137197284,imgsize-196828.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.06
     },
     {
       "category": "World",
       "subregion": "World",
       "source": "The Guardian",
-      "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-      "description": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House…",
-      "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-      "published": "2027-01-01T21:56+00:00",
-      "image": "https://i.guim.co.uk/img/media/75fa25631f66a357b3977345ea74113f0bc7a7ce/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=070f2da284d1c6ec16d2ffdcaaca133f",
+      "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+      "description": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 44C and heatwave warnings in place across western…",
+      "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+      "published": "2027-01-02T04:42+00:00",
+      "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c",
       "tags": [],
       "also_covered_by": [],
-      "score": 89.56
+      "score": 115.93
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Delaware couple delayed 6-foot fence after losing income; judge refuses to let them keep it",
+      "description": "Delaware homeowners sought a variance for a six-foot fence after rules lowered the permitted height. Staton and Patterson delayed construction for financial reasons, but their contractor installed it in August 2025. They argued a four-foot fence could not contain their dog and raised concerns about…",
+      "link": "https://timesofindia.indiatimes.com/world/us/two-delaware-homeowners-delayed-their-6-foot-fence-after-losing-income-and-the-limit-was-cut-to-4-feet-before-it-went-up-they-said-their-dog-could-jump-a-lower-one-but-a-judge-has-now-refused-to-let-them-keep-it/articleshow/137192199.cms",
+      "published": "2027-01-02T04:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137192354,imgsize-1654882.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.66
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Wildlife workers in Massachusetts are caring for 76 small Arctic seabirds",
+      "description": "A nor’easter pushed dovekies onto Massachusetts shores, prompting wildlife centres to care for the displaced birds. New England Wildlife Centers received 76, and Wild Care in Eastham took in 32. Blown inland, the seabirds struggled to feed in freshwater. Veterinarians checked their waterproofing…",
+      "link": "https://timesofindia.indiatimes.com/world/us/wildlife-workers-in-massachusetts-are-caring-for-76-small-arctic-seabirds-that-normally-spend-winter-at-sea-the-latest-noreaster-brought-them-ashore-and-left-two-rescue-centres-with-nearly-twice-their-usual-intake/articleshow/137203961.cms",
+      "published": "2027-01-02T04:28+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137204074,imgsize-89014.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 115.6
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Le Monde (English)",
+      "title": "Nanni Moretti, the political filmmaker who no longer wants to talk politics",
+      "description": "Once a scathing critic of the Italian left and of Silvio Berlusconi, the filmmaker confirms his retreat from public debate with 'It Will Happen Tonight,' a love story oblivious to Giorgia Meloni's far-right Italy.",
+      "link": "https://www.lemonde.fr/en/m-le-mag/article/2027/01/02/nanni-moretti-the-political-filmmaker-who-no-longer-wants-to-talk-politics_6816903_117.html",
+      "published": "2027-01-02T04:00+00:00",
+      "image": "https://img.lemde.fr/2026/12/24/255/0/1200/600/644/322/60/0/68c3485_ftp-1-gzswq1fiks2n-457222-3568682.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 114.94
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Brad Paisley and his wife once took their children to volunteer at a free grocery store",
+      "description": "At The Store, Brad Paisley and Kimberly Williams-Paisley turned a response to hunger into year-round community care. The Nashville referral-based grocery, opened in March 2020 after the couple volunteered with their children, gives families choice over fresh food and access to counselling…",
+      "link": "https://timesofindia.indiatimes.com/world/us/brad-paisley-and-his-wife-once-took-their-children-to-volunteer-at-a-free-grocery-store-in-california-the-idea-grew-into-a-nashville-charity-that-has-brought-christmas-gifts-to-1147-children-this-year/articleshow/137197362.cms",
+      "published": "2027-01-02T03:31+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137197884,imgsize-68948.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 114.26
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Louisiana man's mortgage payment more than tripled after insurance lapsed on his inherited house",
+      "description": "A Louisiana man's mortgage payment rose from $447.25 to $1,375.54 after his home insurance lapsed. A federal judge has allowed four claims against the lender to proceed, but has not stopped the foreclosure case.",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-louisiana-man-inherited-a-house-and-had-a-447-25-monthly-mortgage-payment-his-insurance-lapsed-the-bill-jumped-to-1375-54-and-foreclosure-began-but-a-judge-has-now-let-part-of-the-case-go-ahead/articleshow/137191389.cms",
+      "published": "2027-01-02T03:30+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137191951,imgsize-213824.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 114.24
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "Storm chaos grips California: Flooded streets, tornadoes and heavy snow disrupt New Year",
+      "description": "California’s winter storm disrupted New Year celebrations with flooding, tornado reports and heavy snowfall. In Los Angeles, floodwaters submerged homes, streets and sections of the Hollywood Walk of Fame. Rescue crews completed more than 30 operations as officials warned residents to avoid travel…",
+      "link": "https://timesofindia.indiatimes.com/world/us/storm-chaos-grips-california-flooded-streets-tornadoes-and-heavy-snow-disrupt-new-year/articleshow/137238030.cms",
+      "published": "2027-01-02T03:12+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137238119,imgsize-263696.cms",
+      "tags": [],
+      "also_covered_by": [
+        "Al Jazeera"
+      ],
+      "score": 103.82
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Republic World",
+      "title": "Trump Calls Iran's IRGC 'Cancer' That Must Be 'Eradicated' as US-Israel Launch Fresh Strikes in Iran - Republic World",
+      "description": "Trump Calls Iran's IRGC 'Cancer' That Must Be 'Eradicated' as US-Israel Launch Fresh Strikes in Iran Republic World",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQk9yVS1ueTZBcndyYllmcUNybHl1U0FHUE95ejV6MDdHd0o0cm9PUkdHWWxUQ3NmSnVIU2N0M3FkUklBN3Uyb2RLdGhyRkZxbkFzN3hrbnh2ZUhpVkRSNTRnWFpPUE05Tm9KaWZHQkxmZndVaDk1RXBOX2tzZkFaMHpUQkRBNEVRMHdqYlRoSTBydk5ua3hYdWY2T3JBd3hmRUZPLXI4LXE1UnFKNnlDaHVqOWZzd2RYSlFuc3M0d0txei14ZHZfblIybzNaZTlqWlU0RkdocG5WZ2Zac1BVbkdHOUFhUEIxLXBz0gHwAUFVX3lxTFAwbHdaZ0dUQjFoTkhhY1cyTGF2LW85WlNJaWNpWXV2NmN0NVlpV2NuSjFkX2pGc2o1Nm5vZ0NGZ1g0LWZBNFBJRURRSmZqOHBhNzV1QkZiS0RHblFfWlRTSDlDTmFRNXVyb01QM2NibWh2QUNDbnVSX082akRFLXJrb2x4QzVzM1E1cENZVTdLTnZsYnlOanpFZktZZzlOX2UtSVFDVXZQS3FGRWVkNEgwaXAzemkxcTJDS0psMi1HdGFEUGdwMW9zdW9MWWxxRWFTcDlDTHk2dG1ZZjV4eEl0WlFWd0x5ZGVuWEk5VU9Lag?oc=5",
+      "published": "2027-01-02T02:21+00:00",
+      "image": "",
+      "tags": [],
+      "also_covered_by": [
+        "Al Jazeera"
+      ],
+      "score": 94.63
     },
     {
       "category": "Business",
@@ -289,20 +297,20 @@
         "Republic World: Business",
         "Times of India: Business"
       ],
-      "score": 139.06
+      "score": 127.95
     },
     {
       "category": "Business",
       "subregion": "India",
       "source": "Times of India: Business",
-      "title": "Small exporters hit as govt scraps duty refund",
-      "description": "The Centre has allowed export duty refund schemes RoDTEP and RoSCTL to lapse, triggering concerns among exporters, particularly MSMEs. Around 97% of RoDTEP's 1.1 lakh beneficiaries were MSMEs, with small businesses receiving 65% of refunds. The sudden withdrawal, without prior notice, could hurt…",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/small-exporters-hit-as-govt-scraps-duty-refund/articleshow/137234092.cms",
-      "published": "2027-01-01T21:57+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137234102,imgsize-1762006.cms",
+      "title": "NRI visits India for 26 days, deposits Rs 4.35 lakh & gets tax notice; what ITAT ruled",
+      "description": "An NRI visited India in 2010 and converted foreign currency into Indian rupees. He then deposited a total of Rs 4.35 lakh in cash into his non-resident ordinary (NRO) savings account with a bank. The deposits, however, flagged the Income Tax Department's system, prompting the Assessing Officer (AO)…",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/in-2010-an-nri-visited-india-for-26-days-and-had-rs-4-35-lakh-deposited-in-his-nro-account-tax-officials-treated-it-as-unexplained-cash-but-itat-ahmedabad-accepts-his-explanation-supported-by-bank-statements-currency-conversion-records/articleshow/137240017.cms",
+      "published": "2027-01-02T06:01+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137240555,imgsize-629900.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.58
+      "score": 117.78
     },
     {
       "category": "Business",
@@ -315,35 +323,46 @@
       "image": "https://i.guim.co.uk/img/media/42a3fc6531aed13cc35a5e63894c369d8ecde5d3/27_0_6422_5138/master/6422.jpg?width=140&quality=85&auto=format&fit=max&s=13a474705d7314453ebdd8939c446c08",
       "tags": [],
       "also_covered_by": [],
-      "score": 107.84
+      "score": 96.74
     },
     {
       "category": "Business",
       "subregion": "India",
-      "source": "The Indian Express: Business",
-      "title": "Frequent traffic offenders may face up to 2% higher insurance premiums",
-      "description": "traffic offence",
-      "link": "https://indianexpress.com/article/business/frequent-traffic-offenders-higher-insurance-premiums-11029945",
-      "published": "2027-01-01T17:06+00:00",
-      "image": "https://images.indianexpress.com/2026/11/delhi-traffic.jpg",
+      "source": "Republic World: Business",
+      "title": "After Petrol and ATF, Centre Cuts Windfall Tax on Diesel Exports to Nil From January 1 - Republic World",
+      "description": "After Petrol and ATF, Centre Cuts Windfall Tax on Diesel Exports to Nil From January 1 Republic World",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdDNjUnNtN2ZNbzNmYmczNDN5X3kwRm1nRFMwcW5LbnhtQy11Ry1xNmhiSE5hdDM5UmIwaENCZUZNdEFxX0dFay1DX2xIMU5UcGszOFZlVHVNRDVCSFphVEd6OFFCbW9PcmdwTnA2UzJMV2NhR3BaNzA3Njkzb1lXbGFDVDZYTHBLVksySmU0ZmliZkR0WUxMUU9ZSXhHZ3ZxZ1F0aE1VSFFjMEhlMnFEcFVrSjItd0pteXpjRkMtVzI0eWJMRjdZNE1BVXlVLXMxdi1hV1pQMFhzUdIB3wFBVV95cUxOek5GemhOalNUOU9qZjFvT2Rla2ZzRGdORUVDT09ZOWZ3TTQ3QzVQN3NqVm85OUxmejltM0YxMTNzTmRlX0IwSEphYV9yQ1VFNXNycGl5cFhZTmEyTnhLRUNIbUF6QVVFVFhfSGQxOW1PcUozbWhrZWQ1aWJXcGM0YUNkX2t1VVgxLUdMTUE4MGtxUE1Hd0tnZWlHM3UxNm0wRmZjZmdiZXFYR3E3cGZ5b2lsdk1nVzlfZFV0RzNzVTEwZF9rNnJZRlB6SnJPaThwZFFvcGgxWkJoTjA0RHQ4?oc=5",
+      "published": "2027-01-01T13:51+00:00",
+      "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 100.79
+      "score": 87.13
     },
     {
       "category": "Technology",
       "subregion": "India",
       "source": "The Hindu: Tech",
-      "title": "Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say",
-      "description": "The exploit, if successfully developed, could be delivered to phones ⁠via compromised websites and would not require any downloads or clicks, the researchers ⁠said",
-      "link": "https://www.thehindu.com/sci-tech/technology/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-researchers-say/article71878919.ece",
-      "published": "2027-01-01T04:06+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/avr4ao/article71878921.ece/alternates/LANDSCAPE_1200/2026-12-31T075033Z_64310719_RC2VIPAPOHH8_RTRMADP_3_ALPHABET-HACK-AI.JPG",
+      "title": "Binance Wallet suspends crypto relay services after security incident",
+      "description": "Relay Protocol enables users to transfer ​and swap cryptocurrencies ‌between different blockchain networks",
+      "link": "https://www.thehindu.com/sci-tech/technology/binance-wallet-suspends-crypto-relay-services-after-security-incident/article71882552.ece",
+      "published": "2027-01-02T04:04+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/cv4x45/article71882554.ece/alternates/LANDSCAPE_1200/2026-12-21T235000Z_141955079_RC2JDOACDUS8_RTRMADP_3_BINANCE-RESULTS.JPG",
       "tags": [],
-      "also_covered_by": [
-        "Times of India: Tech"
-      ],
-      "score": 110.59
+      "also_covered_by": [],
+      "score": 115.03
+    },
+    {
+      "category": "Technology",
+      "subregion": "India",
+      "source": "Times of India: Tech",
+      "title": "OpenAI CEO Sam Altman welcomes third child, shares glimpse of Christmas celebrations with family: ‘Feelin - The Times of India",
+      "description": "OpenAI CEO Sam Altman welcomes third child, shares glimpse of Christmas celebrations with family: ‘Feelin The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPOUpRV3NlTkdOeGxwdXl6RFlHN0Vqa2NaUXZpQjVNRmlMZ3BzMkwzT3B6TmVaUnhSVmFZenRET0VSSXRMeGtCTFJrcThIVTUwZGN2R2YtM2ZYeURDbWU2aHJEdGE4X1c5MTJlMmRXa3JKdnhqZUMtME5sd29fdnE2cGJKTm1raEhYbkQzVU96bl9tT2lrX2dOZmhZczJ6dktKWkUwQzZyeGR6Y2c4aHJrdGs1RTlQd2dRLVhvZjROTjFucTVqM3VNNVJuWUtmcC1Md1R6VWlaaDJkTk02UlpQSy0yWWRwZ0VHTW5FazFadXotaUdSMzhjMXMwNXJ4Vy1sRlowYTlIMWFwclNTVGd0bUNtTW1yNW5DUWd2YkxxOWw4T1E5Y0R1YzBCc9IBsAJBVV95cUxPVkZpSjJiZDNkSTJlbnJtajIzOHZXbDFIa0Z3Y3V6WWZyczJJTTdVWVlSdnRQYmItNXZVRHU5SlZtckxZVnVjVzRqZHFZSnQwYU9hYUQ3T1BubzdSV2V4RU85ZlBZSTctUXlocTd5WE1hRWpiclJGRUE1SU1KQjlERVlEOUNrLWVzZWJVZ0N5VExYLXJ0SHhFVVBsR2EtNDU1MHBQeWZjRkxXUGxVOWtYZ2V1LUxvdjVHcUVrMEdYc0gzMGZvUHJQUEh5Mm5NZjc2NVlvV3lnRFBMbUNoOWFzTzhkS2JKRUVCcjRxQThXUmxiUDcwUHc2WGY0QTV4OEI2TnNIYVpaVXdyMmlLVWk5OHRkYWlXeVRQbmd5cDJuQVY3SGYwVVFTN1N1T01XNlM1?oc=5",
+      "published": "2027-01-02T04:49+00:00",
+      "image": "",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 108.08
     },
     {
       "category": "Technology",
@@ -356,33 +375,33 @@
       "image": "https://image.theregister.com/?imageId=5318780&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 109.93
+      "score": 98.83
     },
     {
       "category": "Technology",
-      "subregion": "India",
-      "source": "Times of India: Tech",
-      "title": "Meta's former chief scientist Yann Lecun makes it clear that he did not leave Meta because a 29 year-old - The Times of India",
-      "description": "Meta's former chief scientist Yann Lecun makes it clear that he did not leave Meta because a 29 year-old The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPVFhpTjVmYzRvdml3bmZQTHpKemduaG9qcWFYX2pBcmFhQU4tSHJDRzlGbWRHcFZVN1RYV2VUemVOVmZ5QzQ4MExacEhSSXVWc2prQ3NhX0RpWWVKM0VYSWVadWtWUHZTcWVkS1lhNjhfcE5PX2lJZHJKQUZGNlllandGa29ESFl5WE50RG96YXpBY0t2bkhyWjlJVUJydFg2NlI4RExsSGRTNE9aMTVSbVQ3UmUwUDBTb0RralN1M3A3NFhmZDF3NW1sM3d1MFJaam93RGJoVmtxd1dzcGJtUjB2NE5UbWh2enQzVTk2WlZCakxnMWwxLXU5S1ZKMkQ0ZVN6WFotYzFTdXJoalZJbEdoSkRSWjJkUXY1SDZGUmtmOEdmQkRHRk9pb05HUTNrVnQ0b25oall1TjYwMDhaZnhNNEJWd25KaHAyU25hUmhVa0ZyS190Zzg1d2Vka3plRUoyZ3EwONIB7AJBVV95cUxOWkIyd0hRV01sNkFhOGMzUEdVQ2RuRTIwZTVjeTNPckNTVEU5MGozZkpraXQwelN5dnhuYTJxbEZ3R0JCcGtJVGZSbnJDRmoxT3dGemhYanJWdU1YQVJQSm8tWE9heF9yRURoZUlvWXZob1MtaWFZNzFvaFlJUHFIYnZjaW5xZjNMQUVxZ2szaTZMaTh2c1lPVFhOcmU1czBCUGhTZ2JJcld0aTFxUjVvMWNMMXNEaTJkX193WDFJR2R3NVQxSG4zUVNRQ2w4TDd2Z2FzSDlHZHZOTUJYVElvS3h4eEdUeXVZUTNIMHI1NDQ5aXVmb2pJYkhTOGdBUUp5WjU2bllfRnNuYUNreXpEUXpnTU00SmpYR0pQMjRidzhvVUsyYlRLRTNiaWhFZVZod1hvellMVW5FRGUtaW9aQzB6a1pEcDgxSmhlWmltNVJNV1NsSndGaEdRQWx0eERHVzhlamNCN2pOVVZM?oc=5",
-      "published": "2027-01-01T15:51+00:00",
+      "subregion": "Europe",
+      "source": "Euronews Next",
+      "title": "Dutch bank suspends new account applications amid cybercrime threat",
+      "description": "ASN Bank has temporarily stopped accepting new customers as a precaution against cybercrime, amid growing cybersecurity concerns across Europe's financial sector.",
+      "link": "https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat",
+      "published": "2026-12-31T12:40+00:00",
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 101.02
+      "score": 51.87
     },
     {
-      "category": "Technology",
+      "category": "Science",
       "subregion": "India",
-      "source": "The Indian Express: Tech",
-      "title": "What Makes a Smartphone Processor Matter? Understanding the Technology Behind the POCO C85x 5G",
-      "description": "POCOLeadImage",
-      "link": "https://indianexpress.com/article/technology/sponsored/what-makes-a-smartphone-processor-matter-understanding-the-technology-behind-the-poco-c85x-5g-11028505",
-      "published": "2026-12-31T14:54+00:00",
-      "image": "https://images.indianexpress.com/2026/12/POCOLeadImage.jpg",
+      "source": "Times of India: Science",
+      "title": "Dodo Skull Study: CT scans suggest brain matched body size; small optic lobes hint at low-light activity",
+      "description": "A study suggests the dodo’s brain matched pigeons in size and cognition-related regions. Researchers digitally scanned three preserved skulls, mapping areas associated with sight, smell and cognition. The findings question claims that dodos were unintelligent, suggesting their tameness reflected…",
+      "link": "https://timesofindia.indiatimes.com/science/archaeology/the-dodo-has-been-called-stupid-for-300-years-but-ct-scans-of-the-only-three-complete-dodo-skulls-show-its-brain-was-as-big-for-its-body-as-other-pigeons-and-it-may-have-been-active-at-dusk-or-even-at-night/articleshow/137190510.cms",
+      "published": "2027-01-01T22:25+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137190623,imgsize-55281.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 64.1
+      "score": 107.12
     },
     {
       "category": "Science",
@@ -395,20 +414,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-imaging-technology-5.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 113.44
-    },
-    {
-      "category": "Science",
-      "subregion": "India",
-      "source": "Times of India: Science",
-      "title": "Amazon 'fungus' turns out to be 750-year-old Indigenous bread",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/science/archaeology/soft-doughy-lumps-dug-from-amazon-soil-were-classed-as-fungus-in-1981-researchers-found-starch-grains-inside-and-say-they-are-loaves-of-bread-the-oldest-about-750-years-old/articleshow/137140125.cms",
-      "published": "2027-01-01T20:30+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137140404,imgsize-314866.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 105.53
+      "score": 102.33
     },
     {
       "category": "Science",
@@ -421,7 +427,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 98.66
+      "score": 87.56
     },
     {
       "category": "Science",
@@ -434,97 +440,97 @@
       "image": "https://th-i.thgim.com/public/incoming/8h3emu/article71799180.ece/alternates/LANDSCAPE_1200/20istb%20EBR1%20four%20bulbs.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 95.04
-    },
-    {
-      "category": "Sports",
-      "subregion": "Cricket",
-      "source": "ESPNcricinfo India",
-      "title": "Kanitkar has 'total faith' in Iyer's ability against the short ball",
-      "description": "\"If somebody gets attacked with the short ball, a perception starts to build, but that's not always the truth and in Shreyas' case it's not\"",
-      "link": "https://www.cricinfo.com/ci/content/story/1570036.html?ex_cid=OTC-RSS",
-      "published": "2027-01-01T16:33+00:00",
-      "image": "http://p.imgci.com/db/PICTURES/CMS/424900/424938.jpg",
-      "tags": [
-        "Cricket"
-      ],
-      "also_covered_by": [],
-      "score": 110.01
+      "score": 83.94
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
       "source": "Times of India: Sports",
-      "title": "'They look up to Virat and Rohit': Kanitkar on senior duo's influence on youngsters",
-      "description": "India coach Hrishikesh Kanitkar said Virat Kohli and Rohit Sharma shape younger players through their performances and conduct. Cricketers in the Under-19 system learn from their example and conduct. Rohit is set to reach 300 ODI appearances against Zimbabwe on Sunday. Kanitkar said Naman Dhir is…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/they-look-up-to-virat-and-rohit-indias-batting-coach-on-how-veteran-duo-continues-to-inspire-next-generation/articleshow/137228782.cms",
-      "published": "2027-01-01T16:14+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137228974,imgsize-150222.cms",
+      "title": "'Survival mode': Ex-cricketer sounds alarm over India's selection uncertainty ahead",
+      "description": "Uthappa warned uncertainty could threaten India's 2027 ODI World Cup campaign, urging greater stability. He said repeated changes might push players into survival mode and distract them from team performance. He proposed naming 16 players soon, giving them opportunities and identifying injury…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/survival-mode-ex-cricketer-sounds-alarm-over-indias-selection-uncertainty-ahead-of-2027-world-cup/articleshow/137239956.cms",
+      "published": "2027-01-02T05:21+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137239977,imgsize-117918.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 109.58
+      "score": 116.83
+    },
+    {
+      "category": "Sports",
+      "subregion": "Cricket",
+      "source": "Times of India: Sports",
+      "title": "'Sorry, Netaji': Ishan Kishan's viral interaction with former India pacer",
+      "description": "Ashok Dinda, who is now a Minister of State for Micro, Small and Medium Enterprises and Textiles in the West Bengal government, was at the venue when Ishan Kishan spotted him while walking towards the ground. Dinda has represented India in 13 ODIs and nine T20Is. After retiring from cricket, he…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/sorry-netaji-ishan-kishans-viral-interaction-with-former-india-pacer-grabs-attention/articleshow/137239172.cms",
+      "published": "2027-01-02T04:35+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137239274,imgsize-69027.cms",
+      "tags": [
+        "Cricket"
+      ],
+      "also_covered_by": [],
+      "score": 115.77
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "'Telling it affects his life': Shami keeps Sooryavanshi's batting flaws secret",
-      "description": "When asked what technical areas of Sooryavanshi's batting could be targeted by bowlers, Shami chose not to share his observations. He said revealing those details could affect the youngster's batting and development.",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/telling-it-affects-his-life-mohammed-shami-keeps-sooryavanshis-batting-flaws-secret-says-career-should-not-suffer/articleshow/137229107.cms",
-      "published": "2027-01-01T17:10+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137229244,imgsize-85597.cms",
+      "title": "No full-time coach, no problem: How V Pranav scripted his World Rapid triumph",
+      "description": "After capturing the World Rapid title in Istanbul, V Pranav returned to Chennai with renewed confidence, sparked by his win over R Praggnanandhaa. He had targeted a podium finish and prepared independently, reviewing defeats, studying openings and solving puzzles. Support from his parents, WACA…",
+      "link": "https://timesofindia.indiatimes.com/sports/chess/no-full-time-coach-no-problem-how-v-pranav-scripted-his-world-rapid-triumph/articleshow/137238298.cms",
+      "published": "2027-01-02T03:23+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137238315,imgsize-147520.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 110.89
+      "score": 114.08
     },
     {
       "category": "Sports",
       "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "Six needed, four conceded: Chris Jordan pulls off last-over escape for Sixers",
-      "description": "Defending a target of 165, the Sixers looked to be heading for defeat after the Renegades made a fine start to their chase. The home side were cruising at 72 without loss after five overs and needed just six runs from the final over to seal the win.",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/big-bash-league/chris-jordan-defends-six-runs-off-last-over-help-sydney-sixers-beat-renegades-by-one-run-in-thriller/articleshow/137222228.cms",
-      "published": "2027-01-01T11:16+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137222362,imgsize-50906.cms",
+      "title": "Michael Schumacher 'no longer bedridden', can reportedly move around in wheelchair",
+      "description": "Michael Schumacher has remained away from public view since suffering a serious accident while skiing in the French Alps in December 2013. His family has maintained strict privacy about his medical condition and recovery since then.",
+      "link": "https://timesofindia.indiatimes.com/sports/racing/top-stories/no-longer-bedridden-rare-update-on-michael-schumachers-health-emerges-13-years-after-skiing-accident/articleshow/137237783.cms",
+      "published": "2027-01-02T02:52+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137237859,imgsize-28156.cms",
       "tags": [
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 102.62
+      "score": 113.36
     },
     {
       "category": "Sports",
       "subregion": "World",
       "source": "Al Jazeera Sports",
-      "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit - Al Jazeera",
-      "description": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdXZWNHlUdzZidE5PM2hNQWktejNVS012OHFMeW5PQTJ3ZUF5V1VsSHFGRm9qd1RZRVVQMGE5X0F4b0Fabm1rQnJzcFVQbzVvc3RyaXYwaFZQZGdwRV83SGZwLVFsUFh5cnVjVEg4dmdLaHZNRmpsMVQzM3dqUWtzTkgxMlRrNTFTQVhLeDhpZlBkbm5pSlExdnRKTVQ1UlpoZTExa19DUlY?oc=5",
-      "published": "2027-01-01T06:28+00:00",
+      "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury - Al Jazeera",
+      "description": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjVSVWYxMWc0NjBzMjUwaTR2bGdLX0JibGpIQlJ4N0xnMnlGUHFuQWxUQkxUc0hmWmZLVlZodVVsbUZXS0JzRkNxamJkZUh2QWNNdEs4b2dQQk5LMFZoX1huRWxyN0hzOENQWHozTV9Dc21yMGg1b1NqWVEzLTlKRUVHeURTRnB2T251VjBxMC1UUER1R2hTT2l5NU03bU5xN1ZrWmpsUnhWWWPSAbABQVVfeXFMTnFYelJjRHFJRW1hSkRKZjlnNElxX19BampGZEhCa3N1bTBSc0E4WkNpUlRmX2tqNUpfbVJETWpYdDJWd1dyXzNoTVZFQWszeFc2Nk9DeGZPdmdfNkRYWFZDRjdHU3l5a0x0c2Z1bHd1ZWxxQnd0V2EyTG1DRHBYbklqRUx2dV9mRUlCVFhCZEMzQkJ3bGF4LThlamN6d3RnS3BQYV9yb3BGWmVLY1hwcS0?oc=5",
+      "published": "2027-01-02T05:59+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 87.89
+      "score": 109.73
     },
     {
       "category": "Sports",
       "subregion": "World",
-      "source": "DW Sports",
-      "title": "Sports in 2027: A year of must-watch events - DW.com",
-      "description": "Sports in 2027: A year of must-watch events DW.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1ZpdGRZQjVrRXQ1REFkOXJ6Sm9mbUhVMFYzUVYwekM0R0lwNEFfeEhOZWRZc3JHV0c5ZGNlVmZ3TDhkLUl0OFBCdmF5c3BZck9SQVdJbWZTTXZIMG81Y2I3eTRLeWtCZXI2WVdiWTNsY0VtVEpURlhKMEFHWWJfXw?oc=5",
-      "published": "2027-01-01T05:11+00:00",
+      "source": "Al Jazeera Sports",
+      "title": "Lamine Yamal available for Barcelona derby after month out with injury - Al Jazeera",
+      "description": "Lamine Yamal available for Barcelona derby after month out with injury Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0tXbHU1UE1IYS1ja2h2SkdnTmo4Tmtka050U2NHSUpnVGRJRmY2VXdYbVdvX29Zc3BhTnVFZTV0blVYVFd0bGxickJPSE9SeUJQQ2l2VWlIdV9FRW9zdGhwWTlvY0xiRG5Sdldhc3Z5SWtzTUJ0emZscjI3Y0hhWlpoOVA4cXNJdXpPcHMwQ0hDQ3h5UFJ0TDRtNjdVVklHS2F3RlR2Zw?oc=5",
+      "published": "2027-01-02T05:38+00:00",
       "image": "",
       "tags": [
         "World Sport"
       ],
       "also_covered_by": [],
-      "score": 86.09
+      "score": 109.22
     }
   ]
 }
