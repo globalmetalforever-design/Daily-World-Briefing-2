@@ -1,12 +1,13 @@
 {
-  "updated_at": "2027-01-02T06:11:26+00:00",
+  "updated_at": "2027-01-02T06:56:18+00:00",
   "edition_date": "2027-01-02",
   "feed_stats": {
     "total": 41,
-    "ok": 33,
-    "failed": 8
+    "ok": 32,
+    "failed": 9
   },
   "feeds_with_errors": [
+    "Al Jazeera Sports (Sports): HTTP Error 429: Too Many Requests",
     "Scroll.in (India): junk after document element: line 1020, column 0",
     "The Indian Express (India): HTTP Error 403: Forbidden",
     "The Indian Express: Business (Business): HTTP Error 403: Forbidden",
@@ -28,7 +29,7 @@
       "image": "https://th-i.thgim.com/public/incoming/xex4bp/article71881202.ece/alternates/LANDSCAPE_1200/9727_1_1_2027_19_34_8_1_02BGMSJPRAJASEVE1.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 136.82
+      "score": 135.77
     },
     {
       "category": "India",
@@ -41,7 +42,7 @@
       "image": "https://static.toiimg.com/photo/msid-137229677,imgsize-6368974.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 121.04
+      "score": 120.0
     },
     {
       "category": "India",
@@ -54,33 +55,46 @@
       "image": "https://th-i.thgim.com/public/incoming/4g0hsa/article71881067.ece/alternates/LANDSCAPE_1200/20261223121L.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 119.36
+      "score": 118.31
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "Times of India: Bengaluru",
-      "title": "A Bengaluru man made over 50 calls to Ola support and replaced his electric scooter’s cockpit 4 times at his own cost; consumer commission orders Ola Electric to fix it or take it…",
-      "description": "Bengaluru's consumer commission directed Ola Electric to repair Siddegowda K's scooter within 45 days of receiving it. Siddegowda said his S1 Pro developed faults on its first day, including shock absorber failure, noise, wobbling and cockpit damage. He reported more than 50 support calls…",
-      "link": "https://timesofindia.indiatimes.com/city/bengaluru/a-bengaluru-man-made-over-50-calls-to-ola-support-and-replaced-his-electric-scooters-cockpit-4-times-at-his-own-cost-consumer-commission-orders-ola-electric-to-repair-it-within-45-days-or-take-it-back-and-pay-rs-1-lakh-with-6-interest-besides-rs-20000-compensation/articleshow/137240388.cms",
-      "published": "2027-01-02T05:51+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137240430,imgsize-157694.cms",
+      "source": "The Hindu: Bengaluru",
+      "title": "I.K. Amitha: The forgotten pioneer of the watch industry from Karnataka",
+      "description": "January 3, 2027, marks the birth centenary of the late I.K. Amitha, a pioneer of the Indian watch industry, who founded the HMT Watch Factory for the Government of India and later set up the Hosur factory of Titan Watches for TATAs",
+      "link": "https://www.thehindu.com/news/cities/bangalore/ik-amitha-the-forgotten-pioneer-of-the-watch-industry-from-karnataka/article71882711.ece",
+      "published": "2027-01-02T06:48+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/raxaec/article71882771.ece/alternates/LANDSCAPE_1200/HP204614.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.54
+      "score": 117.82
     },
     {
       "category": "India",
       "subregion": "Karnataka",
-      "source": "Times of India: Bengaluru",
-      "title": "He secured CA AIR 16, worked at BCG and left a Dubai job paying Rs 3 crore per year; now, Harish Varadharajan is growing strawberries in Bengaluru through an indoor farm that can…",
-      "description": "Harish Varadharajan left consulting to co-found Fragaria, which operates a controlled-environment strawberry farm in Karnataka. Farm cost ₹8.5 crore and produces 100-130 kilograms of strawberries daily indoors under controlled conditions. Fragaria makes plants in-house for about ₹20 each compared…",
-      "link": "https://timesofindia.indiatimes.com/city/bengaluru/he-secured-ca-air-16-worked-at-bcg-and-left-a-dubai-job-paying-rs-3-crore-per-year-now-harish-varadharajan-is-growing-strawberries-in-bengaluru-through-an-indoor-farm-that-can-produce-up-to-130-kg-a-day-with-an-annual-profit-of-rs-3-crore/articleshow/137239295.cms",
-      "published": "2027-01-02T04:53+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137239459,imgsize-1254267.cms",
+      "source": "Citizen Matters Bengaluru",
+      "title": "Nowhere to cross: Metro work along Chennai’s OMR compromises pedestrian safety",
+      "description": "Metro work has removed six foot overbridges on the OMR stretch, leaving pedestrians to tackle traffic amid broken footpaths and poor signage.",
+      "link": "https://citizenmatters.in/metro-work-chennai-omr-crossing-foot-overbridge-pedestrian-safety",
+      "published": "2027-01-02T06:40+00:00",
+      "image": "https://citizenmatters.in/wp-content/uploads/2027/01/chennai-OMR-crossing-subasree-DEC2026.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 116.17
+      "score": 117.63
+    },
+    {
+      "category": "India",
+      "subregion": "India",
+      "source": "The Hindu: National",
+      "title": "No third front or new party; will remain aligned with Congress ideology: Rohit Pawar",
+      "description": "Rohit Pawar criticised the BJP-led governments at the Centre and in Maharashtra over their handling of farmers' distress, drought, women's microfinance debt and problems faced by shepherds, fishermen, students and youth",
+      "link": "https://www.thehindu.com/news/national/maharashtra/no-third-front-or-new-party-will-remain-aligned-with-congress-ideology-rohit-pawar/article71882797.ece",
+      "published": "2027-01-02T06:39+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/iy4kb2/article71882803.ece/alternates/LANDSCAPE_1200/20261218103L.jpg",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 139.6
     },
     {
       "category": "India",
@@ -89,11 +103,11 @@
       "title": "Kashmir Avalanche: Death toll 72, 10 missing as rescue operations continue",
       "description": "The death toll from a series of avalanches across Jammu and Kashmir and Ladakh has risen to 72, with 10 people still missing. Rescue teams are battling heavy snow and difficult terrain to reach isolated villages in Bandipora’s Gurez Valley. Chief Minister Omar Abdullah said communication failures…",
       "link": "https://www.thehindu.com/videos/kashmir-avalanche-death-toll-72-10-missing-as-rescue-operations-continue/article71882744.ece",
-      "published": "2027-01-02T05:57+00:00",
+      "published": "2027-01-02T06:05+00:00",
       "image": "https://th-i.thgim.com/public/incoming/nzcwxp/article71882741.ece/alternates/LANDSCAPE_1200/Screenshot%202027-01-02%20at%2011.26.04%E2%80%AFAM.png",
       "tags": [],
       "also_covered_by": [],
-      "score": 139.67
+      "score": 138.8
     },
     {
       "category": "India",
@@ -106,7 +120,7 @@
       "image": "https://th-i.thgim.com/public/incoming/y5fyf1/article71882675.ece/alternates/LANDSCAPE_1200/37_Kerala_CM_Satheeshant_26_05_Delhi.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.65
+      "score": 137.6
     },
     {
       "category": "India",
@@ -119,7 +133,7 @@
       "image": "https://th-i.thgim.com/public/news/national/6a2xtb/article71882656.ece/alternates/LANDSCAPE_1200/iStock-1327355513.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 138.51
+      "score": 137.46
     },
     {
       "category": "India",
@@ -132,20 +146,7 @@
       "image": "https://th-i.thgim.com/public/incoming/213nz8/article71881523.ece/alternates/LANDSCAPE_1200/3col_with_2col_G7MGM561B.3.jpg.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 126.86
-    },
-    {
-      "category": "India",
-      "subregion": "India",
-      "source": "The Hindu: National",
-      "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
-      "description": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
-      "link": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
-      "published": "2027-01-01T20:23+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/vf9c1b/article71881522.ece/alternates/LANDSCAPE_1200/20270101186L.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 126.28
+      "score": 125.81
     },
     {
       "category": "World",
@@ -160,7 +161,46 @@
       "also_covered_by": [
         "Le Monde (English)"
       ],
-      "score": 130.27
+      "score": 129.23
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "The Guardian",
+      "title": "Police must talk to people labelled ‘extremist’, says West Midlands chief constable",
+      "description": "In increasingly polarised world, Scott Green argues ‘policing without fear’ involves deeper understanding of communities One of Britain’s most senior chief constables has said officers must talk to people labelled “extremists” as they try to police an increasingly polarised society. Scott Green, of…",
+      "link": "https://www.theguardian.com/uk-news/2027/jan/02/west-midlands-police-must-talk-to-extremists-scott-green",
+      "published": "2027-01-02T06:42+00:00",
+      "image": "https://i.guim.co.uk/img/media/18833b8f4ba46234f54c504d15aa9f75a52b1017/1271_0_6721_5377/master/6721.jpg?width=140&quality=85&auto=format&fit=max&s=31d6694470c40a0238f0b3bef2d0724f",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.67
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "The Princess of Wales's brother opposed a neighbour's plan for a 'cubist' house opposite his listed farmhouse; an inspector has now dismissed the appeal, but because of missing…",
+      "description": "A planning inspector rejected David Alderton’s appeal to build a contemporary home near James Middleton’s Berkshire property. West Berkshire Council had refused the proposal, prompting Alderton to challenge its decision. The inspector dismissed the appeal not over design or village setting, but…",
+      "link": "https://timesofindia.indiatimes.com/world/uk/the-princess-of-waless-brother-opposed-a-neighbours-plan-for-a-cubist-house-opposite-his-listed-farmhouse-an-inspector-has-now-dismissed-the-appeal-but-because-of-missing-energy-evidence-rather-than-its-looks/articleshow/137219857.cms",
+      "published": "2027-01-02T06:25+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137220508,imgsize-149836.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.27
+    },
+    {
+      "category": "World",
+      "subregion": "World",
+      "source": "Times of India: World",
+      "title": "British single parent loses bid for more time to reverse £20,000 home alterations",
+      "description": "A planning inspector has rejected a Strensall homeowner’s request for more time to restore unauthorised changes to his house. The council ordered concrete roof tiles and grey window frames replaced with slate and white frames. Citing childcare duties and an estimated £20,000 bill, the owner sought…",
+      "link": "https://timesofindia.indiatimes.com/world/uk/a-british-single-parent-replaced-a-slate-roof-with-concrete-tiles-and-white-window-frames-with-dark-grey-ones-the-council-wants-it-all-put-back-and-a-plea-for-more-time-over-the-20000-cost-has-now-been-refused/articleshow/137220007.cms",
+      "published": "2027-01-02T06:25+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137220416,imgsize-1016147.cms",
+      "tags": [],
+      "also_covered_by": [],
+      "score": 117.27
     },
     {
       "category": "World",
@@ -173,7 +213,7 @@
       "image": "https://static.toiimg.com/photo/msid-137197284,imgsize-196828.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.06
+      "score": 116.01
     },
     {
       "category": "World",
@@ -186,7 +226,7 @@
       "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&quality=85&auto=format&fit=max&s=c2b8890fca68b6f21af437683a4ae07c",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.93
+      "score": 114.89
     },
     {
       "category": "World",
@@ -199,7 +239,7 @@
       "image": "https://static.toiimg.com/photo/msid-137192354,imgsize-1654882.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.66
+      "score": 114.61
     },
     {
       "category": "World",
@@ -212,46 +252,7 @@
       "image": "https://static.toiimg.com/photo/msid-137204074,imgsize-89014.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.6
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Le Monde (English)",
-      "title": "Nanni Moretti, the political filmmaker who no longer wants to talk politics",
-      "description": "Once a scathing critic of the Italian left and of Silvio Berlusconi, the filmmaker confirms his retreat from public debate with 'It Will Happen Tonight,' a love story oblivious to Giorgia Meloni's far-right Italy.",
-      "link": "https://www.lemonde.fr/en/m-le-mag/article/2027/01/02/nanni-moretti-the-political-filmmaker-who-no-longer-wants-to-talk-politics_6816903_117.html",
-      "published": "2027-01-02T04:00+00:00",
-      "image": "https://img.lemde.fr/2026/12/24/255/0/1200/600/644/322/60/0/68c3485_ftp-1-gzswq1fiks2n-457222-3568682.jpg",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 114.94
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Brad Paisley and his wife once took their children to volunteer at a free grocery store",
-      "description": "At The Store, Brad Paisley and Kimberly Williams-Paisley turned a response to hunger into year-round community care. The Nashville referral-based grocery, opened in March 2020 after the couple volunteered with their children, gives families choice over fresh food and access to counselling…",
-      "link": "https://timesofindia.indiatimes.com/world/us/brad-paisley-and-his-wife-once-took-their-children-to-volunteer-at-a-free-grocery-store-in-california-the-idea-grew-into-a-nashville-charity-that-has-brought-christmas-gifts-to-1147-children-this-year/articleshow/137197362.cms",
-      "published": "2027-01-02T03:31+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137197884,imgsize-68948.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 114.26
-    },
-    {
-      "category": "World",
-      "subregion": "World",
-      "source": "Times of India: World",
-      "title": "Louisiana man's mortgage payment more than tripled after insurance lapsed on his inherited house",
-      "description": "A Louisiana man's mortgage payment rose from $447.25 to $1,375.54 after his home insurance lapsed. A federal judge has allowed four claims against the lender to proceed, but has not stopped the foreclosure case.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-louisiana-man-inherited-a-house-and-had-a-447-25-monthly-mortgage-payment-his-insurance-lapsed-the-bill-jumped-to-1375-54-and-foreclosure-began-but-a-judge-has-now-let-part-of-the-case-go-ahead/articleshow/137191389.cms",
-      "published": "2027-01-02T03:30+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137191951,imgsize-213824.cms",
-      "tags": [],
-      "also_covered_by": [],
-      "score": 114.24
+      "score": 114.55
     },
     {
       "category": "World",
@@ -266,7 +267,7 @@
       "also_covered_by": [
         "Al Jazeera"
       ],
-      "score": 103.82
+      "score": 102.78
     },
     {
       "category": "World",
@@ -281,7 +282,7 @@
       "also_covered_by": [
         "Al Jazeera"
       ],
-      "score": 94.63
+      "score": 93.58
     },
     {
       "category": "Business",
@@ -297,7 +298,7 @@
         "Republic World: Business",
         "Times of India: Business"
       ],
-      "score": 127.95
+      "score": 126.91
     },
     {
       "category": "Business",
@@ -310,7 +311,7 @@
       "image": "https://static.toiimg.com/photo/msid-137240555,imgsize-629900.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 117.78
+      "score": 116.73
     },
     {
       "category": "Business",
@@ -323,7 +324,7 @@
       "image": "https://i.guim.co.uk/img/media/42a3fc6531aed13cc35a5e63894c369d8ecde5d3/27_0_6422_5138/master/6422.jpg?width=140&quality=85&auto=format&fit=max&s=13a474705d7314453ebdd8939c446c08",
       "tags": [],
       "also_covered_by": [],
-      "score": 96.74
+      "score": 95.69
     },
     {
       "category": "Business",
@@ -336,20 +337,20 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 87.13
+      "score": 86.09
     },
     {
       "category": "Technology",
       "subregion": "India",
       "source": "The Hindu: Tech",
-      "title": "Binance Wallet suspends crypto relay services after security incident",
-      "description": "Relay Protocol enables users to transfer ​and swap cryptocurrencies ‌between different blockchain networks",
-      "link": "https://www.thehindu.com/sci-tech/technology/binance-wallet-suspends-crypto-relay-services-after-security-incident/article71882552.ece",
-      "published": "2027-01-02T04:04+00:00",
-      "image": "https://th-i.thgim.com/public/incoming/cv4x45/article71882554.ece/alternates/LANDSCAPE_1200/2026-12-21T235000Z_141955079_RC2JDOACDUS8_RTRMADP_3_BINANCE-RESULTS.JPG",
+      "title": "Plaud informs users about hack, confirms some files were affected",
+      "description": "Plaud is a subscription-based AI voice recorder and AI note taker device, designed to help users document and summarise calls, meetings, and other spoken interactions",
+      "link": "https://www.thehindu.com/sci-tech/technology/plaud-informs-users-about-hack-confirms-some-files-were-affected/article71882810.ece",
+      "published": "2027-01-02T06:45+00:00",
+      "image": "https://th-i.thgim.com/public/incoming/btia1c/article71882801.ece/alternates/LANDSCAPE_1200/2026-11-27T110013Z_410933699_RC2K8OA5ONF8_RTRMADP_3_USA-PENTAGON-AIR-FORCE-CLOUD.JPG",
       "tags": [],
       "also_covered_by": [],
-      "score": 115.03
+      "score": 117.75
     },
     {
       "category": "Technology",
@@ -362,7 +363,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 108.08
+      "score": 107.03
     },
     {
       "category": "Technology",
@@ -375,7 +376,7 @@
       "image": "https://image.theregister.com/?imageId=5318780&width=800",
       "tags": [],
       "also_covered_by": [],
-      "score": 98.83
+      "score": 97.79
     },
     {
       "category": "Technology",
@@ -388,7 +389,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 51.87
+      "score": 50.83
     },
     {
       "category": "Science",
@@ -401,7 +402,7 @@
       "image": "https://static.toiimg.com/photo/msid-137190623,imgsize-55281.cms",
       "tags": [],
       "also_covered_by": [],
-      "score": 107.12
+      "score": 106.07
     },
     {
       "category": "Science",
@@ -414,7 +415,7 @@
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-imaging-technology-5.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 102.33
+      "score": 101.29
     },
     {
       "category": "Science",
@@ -427,7 +428,7 @@
       "image": "",
       "tags": [],
       "also_covered_by": [],
-      "score": 87.56
+      "score": 86.52
     },
     {
       "category": "Science",
@@ -440,37 +441,52 @@
       "image": "https://th-i.thgim.com/public/incoming/8h3emu/article71799180.ece/alternates/LANDSCAPE_1200/20istb%20EBR1%20four%20bulbs.jpg",
       "tags": [],
       "also_covered_by": [],
-      "score": 83.94
+      "score": 82.9
+    },
+    {
+      "category": "Sports",
+      "subregion": "Cricket",
+      "source": "Times of India: Cricket",
+      "title": "Travis Head breaks silence on Rs 140 crore PSL offer",
+      "description": "The 33-year-old also discussed the possibility of becoming Australia's Test captain in the future. Head said he was comfortable playing a leadership role within the team but was unsure about taking up the captaincy.",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/travis-head-breaks-silence-on-rs-140-crore-psl-offer-you-have-to-give-it-a-thought-dont-you/articleshow/137241053.cms",
+      "published": "2027-01-02T06:36+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137241327,imgsize-27817.cms",
+      "tags": [
+        "Cricket"
+      ],
+      "also_covered_by": [],
+      "score": 117.53
     },
     {
       "category": "Sports",
       "subregion": "Cricket",
       "source": "Times of India: Sports",
-      "title": "'Survival mode': Ex-cricketer sounds alarm over India's selection uncertainty ahead",
-      "description": "Uthappa warned uncertainty could threaten India's 2027 ODI World Cup campaign, urging greater stability. He said repeated changes might push players into survival mode and distract them from team performance. He proposed naming 16 players soon, giving them opportunities and identifying injury…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/survival-mode-ex-cricketer-sounds-alarm-over-indias-selection-uncertainty-ahead-of-2027-world-cup/articleshow/137239956.cms",
-      "published": "2027-01-02T05:21+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137239977,imgsize-117918.cms",
+      "title": "Kohli on the cusp of history, eyes another Tendulkar record at Eden Gardens",
+      "description": "Virat Kohli will target Sachin Tendulkar’s Eden Gardens ODI run record when India meet Zimbabwe on Sunday. He needs 66 runs to pass Tendulkar’s 496, after scoring 431 in eight appearances at the Kolkata venue. Shreyas Iyer will captain India in the three-match series, with Shubman Gill unavailable…",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/virat-kohli-on-the-cusp-of-history-eyes-another-sachin-tendulkar-record-at-eden-gardens/articleshow/137240945.cms",
+      "published": "2027-01-02T06:17+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137240958,imgsize-114146.cms",
       "tags": [
         "Cricket"
       ],
       "also_covered_by": [],
-      "score": 116.83
+      "score": 117.08
     },
     {
       "category": "Sports",
-      "subregion": "Cricket",
+      "subregion": "India",
       "source": "Times of India: Sports",
-      "title": "'Sorry, Netaji': Ishan Kishan's viral interaction with former India pacer",
-      "description": "Ashok Dinda, who is now a Minister of State for Micro, Small and Medium Enterprises and Textiles in the West Bengal government, was at the venue when Ishan Kishan spotted him while walking towards the ground. Dinda has represented India in 13 ODIs and nine T20Is. After retiring from cricket, he…",
-      "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-zimbabwe/sorry-netaji-ishan-kishans-viral-interaction-with-former-india-pacer-grabs-attention/articleshow/137239172.cms",
-      "published": "2027-01-02T04:35+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137239274,imgsize-69027.cms",
+      "title": "'We will continue to fight': BFI chief's strong response to suspension",
+      "description": "The ministry suspended BFI over governance concerns and failure to follow prescribed regulations. President Ajay Singh expressed disappointment and pledged action to protect Indian boxers and the sport. He pointed to India's rising rankings, with 16 boxers among the world's top ten. The move…",
+      "link": "https://timesofindia.indiatimes.com/sports/boxing/we-will-continue-to-fight-bfi-chief-ajay-singhs-strong-response-to-sports-ministry-suspension/articleshow/137241467.cms",
+      "published": "2027-01-02T06:43+00:00",
+      "image": "https://static.toiimg.com/photo/msid-137241478,imgsize-118032.cms",
       "tags": [
-        "Cricket"
+        "Local / India"
       ],
       "also_covered_by": [],
-      "score": 115.77
+      "score": 117.71
     },
     {
       "category": "Sports",
@@ -485,52 +501,7 @@
         "Local / India"
       ],
       "also_covered_by": [],
-      "score": 114.08
-    },
-    {
-      "category": "Sports",
-      "subregion": "India",
-      "source": "Times of India: Sports",
-      "title": "Michael Schumacher 'no longer bedridden', can reportedly move around in wheelchair",
-      "description": "Michael Schumacher has remained away from public view since suffering a serious accident while skiing in the French Alps in December 2013. His family has maintained strict privacy about his medical condition and recovery since then.",
-      "link": "https://timesofindia.indiatimes.com/sports/racing/top-stories/no-longer-bedridden-rare-update-on-michael-schumachers-health-emerges-13-years-after-skiing-accident/articleshow/137237783.cms",
-      "published": "2027-01-02T02:52+00:00",
-      "image": "https://static.toiimg.com/photo/msid-137237859,imgsize-28156.cms",
-      "tags": [
-        "Local / India"
-      ],
-      "also_covered_by": [],
-      "score": 113.36
-    },
-    {
-      "category": "Sports",
-      "subregion": "World",
-      "source": "Al Jazeera Sports",
-      "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury - Al Jazeera",
-      "description": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYjVSVWYxMWc0NjBzMjUwaTR2bGdLX0JibGpIQlJ4N0xnMnlGUHFuQWxUQkxUc0hmWmZLVlZodVVsbUZXS0JzRkNxamJkZUh2QWNNdEs4b2dQQk5LMFZoX1huRWxyN0hzOENQWHozTV9Dc21yMGg1b1NqWVEzLTlKRUVHeURTRnB2T251VjBxMC1UUER1R2hTT2l5NU03bU5xN1ZrWmpsUnhWWWPSAbABQVVfeXFMTnFYelJjRHFJRW1hSkRKZjlnNElxX19BampGZEhCa3N1bTBSc0E4WkNpUlRmX2tqNUpfbVJETWpYdDJWd1dyXzNoTVZFQWszeFc2Nk9DeGZPdmdfNkRYWFZDRjdHU3l5a0x0c2Z1bHd1ZWxxQnd0V2EyTG1DRHBYbklqRUx2dV9mRUlCVFhCZEMzQkJ3bGF4LThlamN6d3RnS3BQYV9yb3BGWmVLY1hwcS0?oc=5",
-      "published": "2027-01-02T05:59+00:00",
-      "image": "",
-      "tags": [
-        "World Sport"
-      ],
-      "also_covered_by": [],
-      "score": 109.73
-    },
-    {
-      "category": "Sports",
-      "subregion": "World",
-      "source": "Al Jazeera Sports",
-      "title": "Lamine Yamal available for Barcelona derby after month out with injury - Al Jazeera",
-      "description": "Lamine Yamal available for Barcelona derby after month out with injury Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0tXbHU1UE1IYS1ja2h2SkdnTmo4Tmtka050U2NHSUpnVGRJRmY2VXdYbVdvX29Zc3BhTnVFZTV0blVYVFd0bGxickJPSE9SeUJQQ2l2VWlIdV9FRW9zdGhwWTlvY0xiRG5Sdldhc3Z5SWtzTUJ0emZscjI3Y0hhWlpoOVA4cXNJdXpPcHMwQ0hDQ3h5UFJ0TDRtNjdVVklHS2F3RlR2Zw?oc=5",
-      "published": "2027-01-02T05:38+00:00",
-      "image": "",
-      "tags": [
-        "World Sport"
-      ],
-      "also_covered_by": [],
-      "score": 109.22
+      "score": 113.03
     }
   ]
 }
